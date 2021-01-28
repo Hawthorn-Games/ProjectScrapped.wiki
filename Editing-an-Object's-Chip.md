@@ -4,7 +4,7 @@
 # Needs
 When the player interacts with an Editable Object a pop-up UI element will display the inside logic of the object and on what rules it’s currently operating on. The player can freely edit these rules by dragging Code Blocks from their inventory to the object’s interface and vice versa. An energy meter limits the amount of Code Blocks a certain object can have, this parameter is private to each object. The Code Blocks in the player’s inventory are automatically arranged and divided in sections. The Code Blocks in the object’s chip can be arranged by the player but they will only be “called” when they are connected to a form of input.
 # Constraints
-- This is the foundational mechanic of the game
+- This is the foundational mechanic of the game and will drive the rest of development. This needs to "work" before many other processes start
 # Features
 ## A Features (Required)
 - When the player interacts with an Editable Object it's Chip opens, along with the player's inventory
