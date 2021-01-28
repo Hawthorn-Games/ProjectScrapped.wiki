@@ -11,22 +11,10 @@ NPC Interaction can only happen when the player is nearby an interactable charac
 - Requires writing and dialogue to be written to succeed at this mechanics goals
 # Features
 ## A Features (Required)
-- The character can [[Interaction|interact]] with NPCs
-- The Player is near and clicks on an interactable NPC
-- Character’s dialogue bubble appears above their head for a few seconds
-The Player is near and clicks on an interactable anthropomorphic character
-The character turns to face the player
-2D character portrait appears on the bottom left of the screen
-Dialogue box appears next to the portrait running along the bottom of the screen
-The dialogue text appears slowly from the beginning of the line to the end
-The player character clicks on the screen during dialogue with anthropomorphic character
-The dialogue line skips the appearing transition and shows the finished line in the dialogue box
-The dialogue skips to the next line
-The player character uses the Logic Editing ability on anthropomorphic character
-The characters circuit board appears, allowing the player to edit it
+- The character can [[interact|Interaction]] with NPCs
+- Interacting with an NPC brings up a dialogue box. A portrait of the character is also displayed on screen. The NPC automatically starts speaking.
+- When the end of the phrase is reached the text stops and the game awaits input from the player
+- When the player presses the button to continue, if more phrases are present then the next one will be displayed. Otherwise the box will close.
 ## B Features (Desired)
-The player character uses the Logic Editing ability on creature character
-Small electric special effect plays on the character
-Respective Incorrect character dialogue line appears
 ## Reference
 [Hades](https://youtu.be/-2b7GGWNz54?t=643) (Minute 10:43)
