@@ -1,0 +1,1 @@
+Messages left around by the developers of the game. The player can approach and read these by interacting with them.
