@@ -12,5 +12,5 @@ Welcome to the Hawthorn-Games wiki! Here you can find everything you need to doc
 [[Interaction]]  
 [[Editing an Object's Chip]]  
 [[Archery]]  
-[[Interacting with NPCs]]  
+[[Dialogue System]]  
 [[Dynamic Camera]]  
