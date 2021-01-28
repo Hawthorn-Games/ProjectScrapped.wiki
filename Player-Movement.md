@@ -9,8 +9,8 @@ Isometric movement with the keyboard will need to be tested, as moving in an iso
 - The player’s character is able to walk in all directions by using WASD
 - The character turns towards the moving direction
 - B Features (Desired)
-- The player is also able to move the character by clicking on the ground with the cursor defined in “Environment Interaction”
+- The player is also able to move the character by clicking on the ground with the cursor defined in “[[Interaction]]”
 - The player’s character accelerates and decelerates over time before starting to run or stopping
 # Reference
-[Tunic](https://www.youtube.com/watch?v=vpNIDQ2NifE&t=80s)
+[Tunic](https://www.youtube.com/watch?v=vpNIDQ2NifE&t=80s)  
 [The Legend Of Zelda: Link’s Awakening](https://www.youtube.com/watch?v=9iTQCA7FxEQ)
