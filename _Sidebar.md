@@ -1,3 +1,3 @@
-[[Home]]
-[[Game Elements]]
+[[Home]]  
+[[Game Elements]]  
 [[Game Mechanics]]
