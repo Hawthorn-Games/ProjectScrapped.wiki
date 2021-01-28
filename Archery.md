@@ -7,7 +7,7 @@ The player’s character is able to use a bow to defend themselves in simple com
 For this mechanic we then need the ability for the player to aim a bow and shoot an arrow in the direction/location they desire, preventing them to shoot again until they recover the arrow. The arrow needs to damage enemies. 
 # Constraints
 This mechanic is not the focus of the core loop and should only provide additional combat goals on top of the puzzle-solving challenges.
-## Features
+# Features
 ## A Features (Required)
 - The player right-clicks with the mouse, the character will immediately stop in place and start aiming
 - The character aims and rotates in the direction of the player’s cursor relative to its position
