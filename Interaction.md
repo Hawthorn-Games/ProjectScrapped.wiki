@@ -9,13 +9,13 @@ The player should be able to interact with objects in the environment, especiall
 # Features
 ## A Features (Required)
 - The player has a cursor that can be moved around the screen
-- Player gets close to Object & has moused over it
-- The Object is outlined
-- Selectable sound effect plays
+    - Player gets close to Object & has moused over it
+    - The Object is outlined
+    - Selectable sound effect plays
 - Player clicks on the object
-- The player’s character turns toward the object
-- The player’s character interacts with the object
-- Interaction sound effect plays
+    - The player’s character turns toward the object
+    - The player’s character interacts with the object
+    - Interaction sound effect plays
 ## B Features (Desired)
 # Reference
 [Divinity: Original Sin II](https://www.youtube.com/watch?v=faMmAGy0ma0)
