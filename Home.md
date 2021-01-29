@@ -10,7 +10,7 @@ In this wiki is documented the design of every feature in detail for it's implem
 # Game Mechanics
 [[Player Movement]]  
 [[Interaction]]  
-[[Editing an Object's Chip]]  
+[[The Programming System]]  
 [[Archery]]  
 [[Dialogue System]]  
 [[Dynamic Camera]]  
