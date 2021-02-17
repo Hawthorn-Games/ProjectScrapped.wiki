@@ -10,7 +10,7 @@ In this wiki is documented the design of every feature in detail for it's implem
 [[Non-Player Characters]]  
 [[Developer Messages]]    
   
-# Game Mechanics
+## Game Mechanics
 [[Player Movement]]  
 [[Interaction]]  
 [[The Programming System]]  
