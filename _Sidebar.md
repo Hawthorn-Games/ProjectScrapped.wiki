@@ -1,4 +1,4 @@
 [[Home]]  
-[[Bug Reporting]]
+[[Bug Reporting]]  
 [[Game Elements]]  
 [[Game Mechanics]]
