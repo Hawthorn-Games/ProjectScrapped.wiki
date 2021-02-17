@@ -2,7 +2,8 @@ In this wiki is documented the design of every feature in detail for it's implem
 
 ## Guidelines
 [[Bug Reporting]]
-# Game Elements
+
+## Game Elements
 [[Player]]  
 [[Editable Objects]]  
 [[Code Blocks]]  
