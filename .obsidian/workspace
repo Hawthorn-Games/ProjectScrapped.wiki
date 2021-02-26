@@ -6,7 +6,8 @@
       {
         "id": "9276e56bad5ea249",
         "type": "leaf",
-        "dimension": 23.910256410256412,
+        "dimension": 47.628205128205124,
+        "active": true,
         "state": {
           "type": "markdown",
           "state": {
@@ -18,8 +19,7 @@
       {
         "id": "0b2a1cefdd49c5e5",
         "type": "leaf",
-        "dimension": 76.08974358974359,
-        "active": true,
+        "dimension": 52.371794871794876,
         "state": {
           "type": "markdown",
           "state": {
@@ -82,7 +82,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Non-Player-Characters.md",
+                "file": "Game-Mechanics.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -107,6 +107,7 @@
     "collapsed": true
   },
   "lastOpenFiles": [
+    "Game-Mechanics.md",
     "Non-Player-Characters.md",
     "Dialogue-System.md",
     "Developer-Messages.md",
@@ -114,7 +115,6 @@
     "Code-Blocks.md",
     "Area-Connections.md",
     "Archery.md",
-    "Game-Mechanics.md",
     "Player-Character.md",
     "Golems.md"
   ]
