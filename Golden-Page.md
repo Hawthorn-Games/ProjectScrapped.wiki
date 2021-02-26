@@ -1,0 +1,9 @@
+# Core Statement
+We want the player to feel as if they’re getting good at programming. We want them to go through common thought patterns that a programmer goes through but in a playful, directed and confined way.
+# Game Pillars
+## Exploration
+The player will explore the world to find new areas and items, scavenging blocks of code to progress in the adventure.
+## Logic Editing
+The player will access elements in the world such as objects, enemies or items and “re-program” them using predefined blocks of “code” that they can scavenge from the environment in order to solve gameplay scenarios. The puzzles focus on expressive multi-solution logic design.
+## Game Development Bugs
+All puzzles and mechanics must adhere to the themes of game development at the low level interactions and puzzle designs space, in that any scenarios and puzzles designed must be contextualised within the realm of actual game bugs, how they can occur and the possible ways they can be fixed.

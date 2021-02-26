@@ -10,7 +10,7 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "Archery.md",
+            "file": "Editable-Objects.md",
             "mode": "source"
           }
         }
@@ -69,7 +69,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Archery.md",
+                "file": "Editable-Objects.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -86,15 +86,15 @@
     "collapsed": true
   },
   "lastOpenFiles": [
-    "Archery.md",
-    "_Sidebar.md",
-    "Templates/Untitled.md",
-    "Code-Blocks.md",
-    "The-Programming-System.md",
-    "Dynamic-Camera.md",
     "Editable-Objects.md",
     "Dialogue-System.md",
-    "Developer-Messages.md",
-    "Bug-Reporting.md"
+    "Level Design.md",
+    "_Sidebar.md",
+    "Untitled.md",
+    "Dynamic-Camera.md",
+    "Non-Player-Characters.md",
+    "Golden-Page.md",
+    "Home.md",
+    "Game-Mechanics.md"
   ]
 }
