@@ -4,21 +4,8 @@
     "type": "split",
     "children": [
       {
-        "id": "9276e56bad5ea249",
-        "type": "leaf",
-        "dimension": 47.628205128205124,
-        "state": {
-          "type": "markdown",
-          "state": {
-            "file": "Game-Mechanics.md",
-            "mode": "preview"
-          }
-        }
-      },
-      {
         "id": "0b2a1cefdd49c5e5",
         "type": "leaf",
-        "dimension": 52.371794871794876,
         "active": true,
         "state": {
           "type": "markdown",
@@ -53,7 +40,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "Game Elem",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -99,23 +86,23 @@
               "state": {}
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "lastOpenFiles": [
     "Golems.md",
-    "unknown.png",
-    "Non-Player-Characters.md",
+    "Data-Hole.md",
+    "Home.md",
+    "General-Sections.md",
+    "_Sidebar.md",
+    "Untitled.md",
+    "Game-Elements.md",
+    "Golden-Page.md",
     "Game-Mechanics.md",
-    "Dialogue-System.md",
-    "Developer-Messages.md",
-    "Control-Scheme.md",
-    "Code-Blocks.md",
-    "Area-Connections.md",
-    "Archery.md"
+    "Interaction.md"
   ]
 }
