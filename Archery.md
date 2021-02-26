@@ -1,4 +1,3 @@
-
 # Goals
 - Accentuate the “Adventure” aspects of the game and provide simple combat challenges
 - Create more interesting interactions for the player to use with the main mechanic

@@ -1,0 +1,100 @@
+{
+  "main": {
+    "id": "732ed9a85ec2c62b",
+    "type": "split",
+    "children": [
+      {
+        "id": "9276e56bad5ea249",
+        "type": "leaf",
+        "active": true,
+        "state": {
+          "type": "markdown",
+          "state": {
+            "file": "Archery.md",
+            "mode": "source"
+          }
+        }
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "af924ea04c272b09",
+    "type": "split",
+    "children": [
+      {
+        "id": "e72427bb22753f9d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "91311849299225a0",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {}
+            }
+          },
+          {
+            "id": "08e919e178679a14",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "e649fe10fe78b798",
+    "type": "split",
+    "children": [
+      {
+        "id": "edee13b24b54e62a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f2453e5917306fda",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Archery.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "lastOpenFiles": [
+    "Archery.md",
+    "_Sidebar.md",
+    "Templates/Untitled.md",
+    "Code-Blocks.md",
+    "The-Programming-System.md",
+    "Dynamic-Camera.md",
+    "Editable-Objects.md",
+    "Dialogue-System.md",
+    "Developer-Messages.md",
+    "Bug-Reporting.md"
+  ]
+}
