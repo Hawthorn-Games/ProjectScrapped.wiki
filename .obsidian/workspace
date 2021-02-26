@@ -6,11 +6,22 @@
       {
         "id": "9276e56bad5ea249",
         "type": "leaf",
+        "state": {
+          "type": "markdown",
+          "state": {
+            "file": "Game-Mechanics.md",
+            "mode": "preview"
+          }
+        }
+      },
+      {
+        "id": "0b2a1cefdd49c5e5",
+        "type": "leaf",
         "active": true,
         "state": {
           "type": "markdown",
           "state": {
-            "file": "Controls.md",
+            "file": "Golems.md",
             "mode": "source"
           }
         }
@@ -69,13 +80,21 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Controls.md",
+                "file": "Golems.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
                 "backlinkCollapsed": false,
                 "unlinkedCollapsed": true
               }
+            }
+          },
+          {
+            "id": "fd82480770eb9d14",
+            "type": "leaf",
+            "state": {
+              "type": "advanced-tables-toolbar",
+              "state": {}
             }
           }
         ]
@@ -86,15 +105,15 @@
     "collapsed": true
   },
   "lastOpenFiles": [
-    "Untitled.md",
-    "Interaction.md",
+    "Golems.md",
+    "Editable-Objects.md",
     "Game-Mechanics.md",
-    "Game-Elements.md",
+    "Home.md",
+    "Dynamic-Camera.md",
     "Movement.md",
+    "Player-Character.md",
     "Non-Player-Characters.md",
-    "Player-Movement.md",
-    "Player Movement.md",
-    "Templates/Game Mechanic.md",
-    "Home.md"
+    "Dialogue-System.md",
+    "Developer Messages.md"
   ]
 }
