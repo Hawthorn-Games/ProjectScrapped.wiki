@@ -9,13 +9,15 @@ Now these golems sit still in the [[Lumbermill]], no longer able to audaciously 
 # Gameplay
 Golems are the primary gameplay element of the [[Lumbermill]] level. The player can access them using the [[The-Programming-System|Logic Editing]] mechanic and give them commands to make them complete puzzles.
 ## Code Blocks
+(For entire list, see [[Code-Blocks]])
+
 | Code Block       | Functionality                                                                                                                                 |
 | ---------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Flow Block Codes | Usual                                                                                                                                         |
-| Move (Forward)   | The Golem moves forward by 1 exact meter                                                                                                      |
-| Move (Backward)  | The Golem moves backward by 1 exact meter                                                                                                     |
-| Rotate (Left)    | The Golem stands in place and rotates left                                                                                                    |
-| Rotate (Right)   | The Golem stands in place and rotates right                                                                                                   |
+| Flow of con | Usual                                                                                                                                         |
+| Move (Forward)   | Usual                                                                                                      |
+| Move (Backward)  | Usual                                                                                                   |
+| Rotate (Left)    | Usual                                                                                                   |
+| Rotate (Right)   | Usual                                                                                                   |
 | Push             | If an object that can be pushed is in front of the golem, the golem will punch it. The object will move by 1 exact meter away from the golem. |
 | Pull             | The golem moves backward by 1 meter, if an object that can be pulled is in front of the golem, the golem will drag the object with him        |
 ## Details

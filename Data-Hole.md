@@ -1,6 +1,6 @@
 # Description
 # Gameplay
-A "Data-Hole" is a 1x1 meter tile on the ground that changes the colour of a golem, when this one steps on it. 
+A "Data-Hole" is a 1x1 meter tile on the ground that changes the colour of a golem when the latter steps on it.
 
 Data Holes are of a specific colour and the Golem's colour always changes to the one of the data hole.
 

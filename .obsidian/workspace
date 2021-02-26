@@ -11,7 +11,7 @@
           "type": "markdown",
           "state": {
             "file": "Golems.md",
-            "mode": "preview"
+            "mode": "source"
           }
         }
       }
@@ -86,7 +86,8 @@
               "state": {}
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -94,14 +95,14 @@
   },
   "lastOpenFiles": [
     "Golems.md",
-    "Dialogue-System.md",
-    "_Sidebar.md",
+    "Code-Blocks.md",
+    "Game-Elements.md",
+    "Game-Mechanics.md",
+    "Enemies.md",
     "Home.md",
-    "General-Sections.md",
-    "Level-Design.md",
-    "Crossroads---An-Introduction.md",
+    "Data-Hole.md",
+    "Crossroads.md",
     "Village.md",
-    "Level-Design-Rules.md",
-    "Game-Elements.md"
+    "The-Programming-System.md"
   ]
 }

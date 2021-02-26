@@ -1,0 +1,1 @@
+![[Starting_area_concept.jpg]]
