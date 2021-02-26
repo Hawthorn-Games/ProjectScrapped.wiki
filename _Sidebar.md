@@ -1,6 +1,6 @@
 [[Home]]
 [[Golden-Page]]
-[[Game Elements]]  
+[[Game-Elements]]  
 [[Game-Mechanics]]
 [[Level-Design]]
 [[Bug-Reporting]] 
