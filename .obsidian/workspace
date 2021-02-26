@@ -10,7 +10,7 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "Editable-Objects.md",
+            "file": "Controls.md",
             "mode": "source"
           }
         }
@@ -69,7 +69,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Editable-Objects.md",
+                "file": "Controls.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -86,15 +86,15 @@
     "collapsed": true
   },
   "lastOpenFiles": [
-    "Editable-Objects.md",
-    "Dialogue-System.md",
-    "Level Design.md",
-    "_Sidebar.md",
     "Untitled.md",
-    "Dynamic-Camera.md",
+    "Interaction.md",
+    "Game-Mechanics.md",
+    "Game-Elements.md",
+    "Movement.md",
     "Non-Player-Characters.md",
-    "Golden-Page.md",
-    "Home.md",
-    "Game-Mechanics.md"
+    "Player-Movement.md",
+    "Player Movement.md",
+    "Templates/Game Mechanic.md",
+    "Home.md"
   ]
 }

@@ -1,10 +1,10 @@
 # Goals
-- Allow for interesting interactions in the world
 - Allow the player to access a GameObject’s Chip and edit it’s properties
-- Allow the player to speak to NPCs and access Developer Comments
-- Restrain the amount of GameObject’s the player can access at any given moment, so as to create more interesting gameplay scenarios
+- Allow the player to speak to NPCs
+- Allow the player to access Developer Comments
+- Restrain the amount of GameObjects the player can access at any given moment, so as to create more interesting gameplay scenarios
 # Needs
-The player should be able to interact with objects in the environment, especially with Editable Objects. To do so the player will be able to control a mouse cursor, visible at all times. To interact with an object the player needs to approach it first, hover it with the mouse cursor. At this point outline will signal to the player that the object is interactable. When the player clicks on the object the player’s character interacts with the object, the action performed changes depending on the type of object the player has interacted with.
+The player should be able to interact with objects in the environment, especially with Editable Objects. To do so the player will be able to control a mouse cursor, visible at all times. To interact with an object the player needs to approach it and press the Interaction Key. At this point outline will signal to the player that the object is interactable. When the player clicks on the object the player’s character interacts with the object, the action performed changes depending on the type of object the player has interacted with.
 # Constraints 
 # Features
 ## A Features (Required)

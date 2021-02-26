@@ -2,5 +2,5 @@
 [[Golden-Page]]
 [[Game Elements]]  
 [[Game Mechanics]]
-[[Level Design]]
+[[Level-Design]]
 [[Bug Reporting]] 

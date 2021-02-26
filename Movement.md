@@ -6,11 +6,11 @@ The player controls a character, the main protagonist, using the keyboard. With 
 Isometric movement with the keyboard will need to be tested, as moving in an isometric space with WASD could prove confusing
 # Features
 ## A Features (Required)
-- The player’s character is able to walk in all directions by using WASD
+- The player’s character is able to walk in all directions using WASD
 - The character turns towards the moving direction
-- B Features (Desired)
-- The player is also able to move the character by clicking on the ground with the cursor defined in “[[Interaction]]”
-- The player’s character accelerates and decelerates over time before starting to run or stopping
+## B Features (Desired)
+- The player is also able to move the character by clicking on the ground with the cursor defined in “[[Interaction]]” (Cut after testing, as it only created confusion)
+- The player’s character accelerates and decelerates over time instead of snapping into max speed
 # Reference
 [Tunic](https://www.youtube.com/watch?v=vpNIDQ2NifE&t=80s)  
 [The Legend Of Zelda: Link’s Awakening](https://www.youtube.com/watch?v=9iTQCA7FxEQ)

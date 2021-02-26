@@ -1,4 +1,4 @@
-[[Player]]  
+[[Player-Character]]  
 [[Editable Objects]]  
 [[Code Blocks]]  
 [[Enemies]]  
