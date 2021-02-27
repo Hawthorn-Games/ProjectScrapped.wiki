@@ -10,7 +10,7 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "Golems.md",
+            "file": "Code-Blocks.md",
             "mode": "preview"
           }
         }
@@ -69,7 +69,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Golems.md",
+                "file": "Code-Blocks.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -98,7 +98,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Golems.md",
+                "file": "Code-Blocks.md",
                 "options": {
                   "collapse-filter": false,
                   "search": "",
@@ -134,15 +134,15 @@
     "width": 300
   },
   "lastOpenFiles": [
+    "Code-Blocks.md",
+    "Archery.md",
+    "Developer-Messages.md",
     "Golems.md",
     "Dialogue-System.md",
     "Dynamic-Camera.md",
-    "Code-Blocks.md",
     "Bug-Reporting.md",
     "Area-Connections.md",
-    "Archery.md",
     "Doors-&-Buttons.md",
-    "Woods.md",
-    "Village.md"
+    "Woods.md"
   ]
 }
