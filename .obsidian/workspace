@@ -10,8 +10,8 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "Golems.md",
-            "mode": "preview"
+            "file": "Dialogue-System.md",
+            "mode": "source"
           }
         }
       }
@@ -69,7 +69,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Golems.md",
+                "file": "Dialogue-System.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -94,6 +94,8 @@
     "width": 300
   },
   "lastOpenFiles": [
+    "Dialogue-System.md",
+    "Developer-Messages.md",
     "Golems.md",
     "Area-Connections.md",
     "Archery.md",
@@ -101,8 +103,6 @@
     "Control-Scheme.md",
     "Player-Character.md",
     "Game-Mechanics.md",
-    "Game-Elements.md",
-    "Home.md",
-    "Dynamic-Camera.md"
+    "Game-Elements.md"
   ]
 }
