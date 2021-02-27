@@ -3,12 +3,16 @@
 - Convey details about the world to the player
 - Help the player with hints about puzzles and mechanics
 # Needs
-When the player [[Interaction|interacts]] with an [[Non-Player-Characters|NPC]] that supports it, dialogue will start.
+When the player uses the [[Interaction]] on [[Non-Player-Characters]] that support it, dialogue will start.
 The dialogue box changes depending on the type of NPC:
 **Secondary Characters**: full dialogue is initiated, a character portrait, name and dialogue box will appear at the bottom of the screen. The player is locked into the conversation until the end of it and doesn't have control on the character anymore. 
-![Dialogue](https://imgur.com/vPBuNjK)
+
+![Dialogue_Mockup](https://user-images.githubusercontent.com/60530605/109397827-a47d5380-7930-11eb-926d-6ec88a19bcf1.png)
+
 **Tertiary Characters**:  the dialogue box will simply appear above their heads showing the entire line, the player has still control on the character. After an X amount of seconds without interaction, or when the player moves away from the character, the Dialogue Box fades away from the screen. Alternatively, if the character runs out of dialogue lines, dialogue ends and the option to interact again is shown.
-![[Dialogue_Tertiary_Mockup.png]]
+
+![Dialogue_Tertiary_Mockup](https://user-images.githubusercontent.com/60530605/109397832-b2cb6f80-7930-11eb-8b37-685a584ab926.png)
+
 # Constraints
 - Should be easy for the designers to set up dialogue, character names and portraits
 # Features

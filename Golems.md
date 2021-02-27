@@ -1,7 +1,7 @@
 # Description
 Golems are ancient creatures that the new inhabitants of the world can't fully comprehened, even though they didn't hesitate to promptly use them for their most laborious tasks. All the golems the inhabitants found are today "employed" in the local [[Lumbermill]], where they work hard to sustain the excessive wood conspumption of Lake [[Village]], but no one heard from the [[Lumbermill]] after a mysterious event seems to have made the Golems rogue.
 
-![[Golem_Isometric.png|500]]
+![Golem_Isometric](https://user-images.githubusercontent.com/60530605/109397776-608a4e80-7930-11eb-8b21-0c2497d0a3f7.png)
 
 These wonderful enemies used to have an elaborated AI, with diverse and elegant attack patterns that made the most out of the combat system, that is until (Developer Name) accidentally deleted it when trying to implement the new and shiny Lobster Enemies.
 
