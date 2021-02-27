@@ -14,7 +14,7 @@ The table below shows what objects can fall in the Geometry Holes, and where the
 
 | Object               | Position                       |
 | -------------------- | ------------------------------ |
-| [[Player-Character]] | Right next to the hole         |
+| [[Player Character]] | Right next to the hole         |
 | [[Golems]]           | Original position in the level |
 | [[Pillars]]          | Original position in the level |
 # Constraints

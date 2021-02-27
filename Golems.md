@@ -7,7 +7,7 @@ These wonderful enemies used to have an elaborated AI, with diverse and elegant 
 
 Now these golems sit still in the [[Lumbermill]], no longer able to audaciously fight the player. Instead, they could be more useful when re-programmed to actually complete their tasks and continue sustaining Lake [[Village]] with their precious Wood.
 # Gameplay
-Golems are the primary gameplay element of the [[Lumbermill]] level. The player can access them using the [[Logic-Editing|Logic Editing]] mechanic and give them commands to make them complete [[Puzzles]].
+Golems are the primary gameplay element of the [[Lumbermill]] level. The player can access them using the [[Logic Editing|Logic Editing]] mechanic and give them commands to make them complete [[Puzzles]].
 ## Code Blocks
 These are the [[Code Blocks]] available to the Golems, when editing their logic. For the entire list, see [[Code Blocks]].
 
@@ -23,7 +23,7 @@ These are the [[Code Blocks]] available to the Golems, when editing their logic.
 ## Details
 - Golems belong to a specific colour, observable in their Lumberjack shirts. Every golem of the same colour will operate on the same logic, so when a blue Golem moves, every other blue Golem moves and so on.
 - Golems can change colour when they step on a [[Data Holes]]
-- Along with [[Pillars]], Golems are the only object heavy enough to activate [[Doors-and-Buttons]]
+- Along with [[Pillars]], Golems are the only object heavy enough to activate [[Doors and Buttons]]
 
 # Extention Ideas
 - Golems could go "rogue" in specific situations and start attacking the player in classic top-down action dynamics

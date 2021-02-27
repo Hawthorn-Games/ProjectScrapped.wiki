@@ -4,31 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "62bffaf70c7962e8",
+        "id": "09f5e3705a423dd0",
         "type": "leaf",
-        "dimension": 51.746031746031754,
         "active": true,
         "state": {
           "type": "markdown",
           "state": {
-            "file": "Developer Messages.md",
+            "file": "Player Character.md",
             "mode": "source"
           }
-        },
-        "group": "9bada9e4a33a5e81"
-      },
-      {
-        "id": "09f5e3705a423dd0",
-        "type": "leaf",
-        "dimension": 48.25396825396825,
-        "state": {
-          "type": "markdown",
-          "state": {
-            "file": "Developer Messages.md",
-            "mode": "preview"
-          }
-        },
-        "group": "9bada9e4a33a5e81"
+        }
       }
     ],
     "direction": "vertical"
@@ -84,7 +69,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Developer Messages.md",
+                "file": "Player Character.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -113,7 +98,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Developer Messages.md",
+                "file": "Player Character.md",
                 "options": {
                   "collapse-filter": false,
                   "search": "",
@@ -150,15 +135,15 @@
     "collapsed": true
   },
   "lastOpenFiles": [
-    "Developer-Messages.md",
-    "Doors-and-Buttons.md",
-    "Data-Holes.md",
-    "Code-Blocks.md",
-    "Bug-Reporting.md",
-    "Area-Connections.md",
-    "Geometry Holes (Teleporters).md",
-    "Home.md",
-    "Dynamic-Camera.md",
-    "Golems.md"
+    "Player-Character.md",
+    "Non-Player-Characters.md",
+    "Logic Editing.md",
+    "Level Design Rules.md",
+    "Logic-Editing.md",
+    "Level-Design-Rules.md",
+    "Level Design.md",
+    "Level-Design.md",
+    "Golden-Page.md",
+    "Dynamic-Camera.md"
   ]
 }

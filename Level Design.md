@@ -1,4 +1,4 @@
-[[Level-Design-Rules]]  
+[[Level Design Guidelines]]  
 [[Puzzles]]  
 # Levels
 [[Crossroads]]  

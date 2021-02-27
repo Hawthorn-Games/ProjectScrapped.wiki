@@ -1,4 +1,4 @@
 [[Home]]  
-[[Golden-Page]]  
-[[Level-Design]]  
+[[Golden Page]]  
+[[Level Design]]  
 [[Bug Reporting]]  

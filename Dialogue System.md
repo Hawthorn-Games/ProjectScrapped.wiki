@@ -3,7 +3,7 @@
 - Convey details about the world to the player
 - Help the player with hints about puzzles and mechanics
 # Needs
-When the player uses the [[Interaction]] on [[Non-Player-Characters]] that support it, dialogue will start.
+When the player uses the [[Interaction]] on [[Non Player Characters]] that support it, dialogue will start.
 The dialogue box changes depending on the type of NPC:
 **Secondary Characters**: full dialogue is initiated, a character portrait, name and dialogue box will appear at the bottom of the screen. The player is locked into the conversation until the end of it and doesn't have control on the character anymore. 
 
