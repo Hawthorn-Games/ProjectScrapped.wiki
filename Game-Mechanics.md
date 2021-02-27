@@ -1,7 +1,6 @@
 [[Movement]]  
 [[Interaction]]
 [[Archery]]
-[[Area-Connections]]
 [[Logic-Editing]]
 [[Dynamic-Camera]]
 [[Dialogue-System]]

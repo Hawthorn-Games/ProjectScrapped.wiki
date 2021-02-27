@@ -10,9 +10,10 @@
 | Release Right Mouse Button | Character is aiming          | Shoot Arrow         | Aim Key         |
 
 # Dialogue
-|    Key     | Condition                                            | Result          | Name            |     |
-|:----------:| ---------------------------------------------------- | --------------- | --------------- | --- |
-|     F      | Character is speaking                                | Finish sentence | Interaction Key |     |
-|     F      | Character has finished the sentence                   | Next Line       | Interaction Key |     |
-| Left Click | Anywhere, if character is speaking           | Finish sentence |                 |     |
-| Left Click | Anywhere, if character has finished the sentence | Next Line       |                 |     |
+|    Key     | Condition                                        | Result          | Name            |
+|:----------:| ------------------------------------------------ | --------------- | --------------- |
+|     F      | Character is speaking                            | Finish sentence | Interaction Key |
+|     F      | Character has finished the sentence              | Next Line       | Interaction Key |
+| Left Click | Anywhere, if character is speaking               | Finish sentence |                 |
+| Left Click | Anywhere, if character has finished the sentence | Next Line       |                 |
+# Logic Editing
