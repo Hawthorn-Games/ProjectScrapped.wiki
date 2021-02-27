@@ -1,16 +1,18 @@
 # Basic
-|            Key             | Result       | Name            | Condition                    |
-|:--------------------------:| ------------ | --------------- | ---------------------------- |
-|             W              | Move Up      |                 |                              |
-|             S              | Move Down    |                 |                              |
-|             A              | Move Left    |                 |                              |
-|             D              | Move Right   |                 |                              |
-|             F              | Interact     | Interaction Key | Close to interactable object |
-|     Right Mouse Button     | Start aiming | Aim Key         | Character has arrow          |
-| Release Right Mouse Button | Shoot Arrow  | Aim Key         | Character is aiming          |
+|            Key             | Condition                    | Result              | Name            |
+|:--------------------------:| ---------------------------- | ------------------- | --------------- |
+|             W              |                              | Move Up             |                 |
+|             S              |                              | Move Down           |                 |
+|             A              |                              | Move Left           |                 |
+|             D              |                              | Move Right          |                 |
+|             F              | Close to interactable object | Interact            | Interaction Key |
+|  Hold Right Mouse Button   | Character has arrow          | Start charging shot | Aim Key         |
+| Release Right Mouse Button | Character is aiming          | Shoot Arrow         | Aim Key         |
 
 # Dialogue
-| Key | Result          | Name            | Condition                          |
-|:---:| --------------- | --------------- | ---------------------------------- |
-|  F  | Finish sentence | Interaction Key | Character is speaking              |
-|  F  | Next Line       | Interaction Key | Chracter has finished the sentence |
+|    Key     | Condition                                            | Result          | Name            |     |
+|:----------:| ---------------------------------------------------- | --------------- | --------------- | --- |
+|     F      | Character is speaking                                | Finish sentence | Interaction Key |     |
+|     F      | Character has finished the sentence                   | Next Line       | Interaction Key |     |
+| Left Click | Anywhere, if character is speaking           | Finish sentence |                 |     |
+| Left Click | Anywhere, if character has finished the sentence | Next Line       |                 |     |

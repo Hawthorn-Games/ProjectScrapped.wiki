@@ -10,7 +10,7 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "Golems.md",
+            "file": "Woods.md",
             "mode": "source"
           }
         }
@@ -69,7 +69,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Golems.md",
+                "file": "Woods.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -94,15 +94,15 @@
     "width": 300
   },
   "lastOpenFiles": [
-    "Golems.md",
-    "Code-Blocks.md",
-    "Game-Elements.md",
-    "Game-Mechanics.md",
-    "Enemies.md",
-    "Home.md",
-    "Data-Hole.md",
-    "Crossroads.md",
+    "Woods.md",
+    "Level-Design.md",
     "Village.md",
-    "The-Programming-System.md"
+    "Crossroads.md",
+    "Lumbermill.md",
+    "The-Programming-System.md",
+    "Developer-Messages.md",
+    "Control-Scheme.md",
+    "Code-Blocks.md",
+    "Attachments/Move_CodeBlock.png"
   ]
 }

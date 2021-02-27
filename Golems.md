@@ -11,15 +11,15 @@ Golems are the primary gameplay element of the [[Lumbermill]] level. The player 
 ## Code Blocks
 (For entire list, see [[Code-Blocks]])
 
-| Code Block       | Functionality                                                                                                                                 |
-| ---------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Flow of con | Usual                                                                                                                                         |
-| Move (Forward)   | Usual                                                                                                      |
-| Move (Backward)  | Usual                                                                                                   |
-| Rotate (Left)    | Usual                                                                                                   |
-| Rotate (Right)   | Usual                                                                                                   |
-| Push             | If an object that can be pushed is in front of the golem, the golem will punch it. The object will move by 1 exact meter away from the golem. |
-| Pull             | The golem moves backward by 1 meter, if an object that can be pulled is in front of the golem, the golem will drag the object with him        |
+| Code Block      | Functionality                                                                                                                                 |
+| --------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| Flow of control | Usual                                                                                                                                         |
+| Move (Forward)  | Usual                                                                                                                                         |
+| Move (Backward) | Usual                                                                                                                                         |
+| Rotate (Left)   | Usual                                                                                                                                         |
+| Rotate (Right)  | Usual                                                                                                                                         |
+| Push            | If an object that can be pushed is in front of the golem, the golem will punch it. The object will move by 1 exact meter away from the golem. |
+| Pull            | The golem moves backward by 1 meter, if an object that can be pulled is in front of the golem, the golem will drag the object with him        |
 ## Details
 - Golems belong to a specific colour, observable in their Lumberjack shirts. Every golem of the same colour will operate on the same logic, so when a blue Golem moves, every other blue Golem moves and so on.
 - Golems can change colour when they step on a [[Data-Hole]]
