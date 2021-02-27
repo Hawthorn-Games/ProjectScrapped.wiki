@@ -10,7 +10,7 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "Logic-Editing.md",
+            "file": "Doors-&-Buttons.md",
             "mode": "source"
           }
         }
@@ -69,7 +69,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Logic-Editing.md",
+                "file": "Doors-&-Buttons.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -98,7 +98,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Logic-Editing.md",
+                "file": "Doors-&-Buttons.md",
                 "options": {
                   "collapse-filter": false,
                   "search": "",
@@ -134,15 +134,15 @@
     "width": 300
   },
   "lastOpenFiles": [
-    "Logic-Editing.md",
-    "Code-Blocks.md",
+    "Doors-&-Buttons.md",
     "Golems.md",
-    "Home.md",
-    "Templates/Game Mechanic.md",
     "Level-Design.md",
-    "General-Sections.md",
-    "Golden-Page.md",
+    "Puzzles.md",
+    "Game-Elements.md",
+    "Home.md",
+    "Data-Holes.md",
     "Developer-Messages.md",
-    "Woods.md"
+    "Golden-Page.md",
+    "Logic-Editing.md"
   ]
 }

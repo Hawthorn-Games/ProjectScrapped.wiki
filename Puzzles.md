@@ -1,0 +1,1 @@
+Each puzzle room is distinct, separated from the others much like in the Portal games.

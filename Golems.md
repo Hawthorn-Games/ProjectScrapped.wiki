@@ -7,7 +7,7 @@ These wonderful enemies used to have an elaborated AI, with diverse and elegant 
 
 Now these golems sit still in the [[Lumbermill]], no longer able to audaciously fight the player. Instead, they could be more useful when re-programmed to actually complete their tasks and continue sustaining Lake [[Village]] with their precious Wood.
 # Gameplay
-Golems are the primary gameplay element of the [[Lumbermill]] level. The player can access them using the [[Logic-Editing|Logic Editing]] mechanic and give them commands to make them complete puzzles.
+Golems are the primary gameplay element of the [[Lumbermill]] level. The player can access them using the [[Logic-Editing|Logic Editing]] mechanic and give them commands to make them complete [[Puzzles]].
 ## Code Blocks
 (For entire list, see [[Code-Blocks]])
 

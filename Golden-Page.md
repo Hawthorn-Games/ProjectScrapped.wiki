@@ -7,3 +7,5 @@ The player will explore the world to find new areas and items, scavenging blocks
 The player will access elements in the world such as objects, enemies or items and “re-program” them using predefined blocks of “code” that they can scavenge from the environment in order to solve gameplay scenarios. The puzzles focus on expressive multi-solution logic design.
 ## Game Development Bugs
 Puzzles and mechanics must adhere to the themes of game development at the low level interactions and puzzle designs space, in that any scenarios and puzzles designed must be contextualised within the realm of actual game bugs, how they can occur and the possible ways they can be fixed.
+# Notes
+Check out the [First Flayable Playthrough](https://www.youtube.com/watch?v=ESpHL-Bgc0g) for a demonstration of the Gameplay Mechanics.

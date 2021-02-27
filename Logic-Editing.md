@@ -1,4 +1,5 @@
-# No
+# Notes
+Check out the [First Flayable Playthrough](https://www.youtube.com/watch?v=ESpHL-Bgc0g) for a first implementation of the Logic Editing mechanic!
 # Goals
 - Allow the player to solve gameplay scenarios by editing the behaviour of game objects in a way that replicates basic programming patterns. A successful system would encourage lateral thinking, an iterative process and a feeling of improvement and optimisation.
 - Create the feeling of “editing the game” through an engine interface
