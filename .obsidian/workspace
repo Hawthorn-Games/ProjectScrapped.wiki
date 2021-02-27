@@ -10,7 +10,7 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "Dialogue-System.md",
+            "file": "Non-Player-Characters.md",
             "mode": "source"
           }
         }
@@ -69,7 +69,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Dialogue-System.md",
+                "file": "Non-Player-Characters.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -93,15 +93,15 @@
     "width": 300
   },
   "lastOpenFiles": [
+    "Non-Player-Characters.md",
+    "Golems.md",
+    "Golden-Page.md",
     "Dialogue-System.md",
     "interact.md",
     "Logic-Editing.md",
     "Level-Design-Rules.md",
     "The-Programming-System.md",
-    "Non-Player-Characters.md",
     "Home.md",
-    "Area-Connections.md",
-    "Archery.md",
-    "Templates/Game Mechanic.md"
+    "Area-Connections.md"
   ]
 }
