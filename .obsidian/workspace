@@ -10,7 +10,7 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "Doors-and-Buttons.md",
+            "file": "Code-Blocks.md",
             "mode": "source"
           }
         }
@@ -69,7 +69,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Doors-and-Buttons.md",
+                "file": "Code-Blocks.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -98,7 +98,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Doors-and-Buttons.md",
+                "file": "Code-Blocks.md",
                 "options": {
                   "collapse-filter": false,
                   "search": "",
@@ -134,15 +134,15 @@
     "width": 300
   },
   "lastOpenFiles": [
+    "Code-Blocks.md",
+    "Bug-Reporting.md",
+    "Area-Connections.md",
+    "Archery.md",
     "Doors-&-Buttons.md",
     "Woods.md",
     "Village.md",
     "Puzzles.md",
     "Player-Character.md",
-    "Non-Player-Characters.md",
-    "Lumbermill.md",
-    "Logic-Editing.md",
-    "Level-Design-Rules.md",
-    "Level-Design.md"
+    "Non-Player-Characters.md"
   ]
 }
