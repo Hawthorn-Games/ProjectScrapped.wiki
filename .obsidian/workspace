@@ -11,7 +11,7 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "Geometry Holes (Teleporters).md",
+            "file": "Developer Messages.md",
             "mode": "source"
           }
         },
@@ -24,7 +24,7 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "Geometry Holes (Teleporters).md",
+            "file": "Developer Messages.md",
             "mode": "preview"
           }
         },
@@ -84,7 +84,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Geometry Holes (Teleporters).md",
+                "file": "Developer Messages.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -113,7 +113,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Geometry Holes (Teleporters).md",
+                "file": "Developer Messages.md",
                 "options": {
                   "collapse-filter": false,
                   "search": "",
@@ -150,15 +150,15 @@
     "collapsed": true
   },
   "lastOpenFiles": [
+    "Developer-Messages.md",
+    "Doors-and-Buttons.md",
+    "Data-Holes.md",
+    "Code-Blocks.md",
+    "Bug-Reporting.md",
+    "Area-Connections.md",
     "Geometry Holes (Teleporters).md",
     "Home.md",
-    "Doors-and-Buttons.md",
     "Dynamic-Camera.md",
-    "Golems.md",
-    "Pillars.md",
-    "_Sidebar.md",
-    "General-Sections.md",
-    "Game-Elements.md",
-    "Editable-Objects.md"
+    "Golems.md"
   ]
 }

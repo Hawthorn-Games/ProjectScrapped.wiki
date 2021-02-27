@@ -6,7 +6,7 @@ Each Editable Object has an “Energy Meter”, the amount of Energy used increa
 [[Golems]]
 
 Associated Elements:  
-[[Code-Blocks]]
+[[Code Blocks]]
 
 Associated features:  
 [[Interaction]]  
