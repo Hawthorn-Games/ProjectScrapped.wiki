@@ -6,14 +6,29 @@
       {
         "id": "636b8199ee530604",
         "type": "leaf",
+        "dimension": 50.87301587301587,
         "active": true,
         "state": {
           "type": "markdown",
           "state": {
-            "file": "Dialogue-System.md",
+            "file": "Bug-Reporting.md",
             "mode": "source"
           }
-        }
+        },
+        "group": "3f95391778365e8b"
+      },
+      {
+        "id": "7887c7fa6046530c",
+        "type": "leaf",
+        "dimension": 49.12698412698413,
+        "state": {
+          "type": "markdown",
+          "state": {
+            "file": "Bug-Reporting.md",
+            "mode": "preview"
+          }
+        },
+        "group": "3f95391778365e8b"
       }
     ],
     "direction": "vertical"
@@ -69,7 +84,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Dialogue-System.md",
+                "file": "Bug-Reporting.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -86,23 +101,22 @@
               "state": {}
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
     "width": 300
   },
   "lastOpenFiles": [
-    "Dialogue-System.md",
-    "Attachments/Village_Concept_coloured.jpg",
-    "Attachments/Tertiary_Dialogue_Mockup.png",
-    "Developer-Messages.md",
-    "Golems.md",
+    "Bug-Reporting.md",
     "Area-Connections.md",
     "Archery.md",
-    "Crossroads.md",
-    "Control-Scheme.md",
-    "Player-Character.md"
+    "_Sidebar.md",
+    "Village.md",
+    "General-Sections.md",
+    "Game-Mechanics.md",
+    "Data-Hole.md",
+    "Game-Elements.md",
+    "Home.md"
   ]
 }

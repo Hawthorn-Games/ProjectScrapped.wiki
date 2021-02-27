@@ -17,8 +17,9 @@ This mechanic is not the focus of the core loop and should only provide addition
 - The player is not able to shoot again until they recover the arrow
 - To gain back the arrow the player either walks up to it or can recall it by keeping the right mouse button pressed.
 ## B Features (Desired)
-- The player can access the chip of objects from a distance by shooting the arrow at them. Maybe a power up?
+-
 # Reference
 - [Titan Souls](https://www.youtube.com/watch?v=boNYezi1RR0)
 # Extention Ideas
 - We still need to understand how the arrow interacts with gameplay elements. This being a secondary mechanic, it has been pushed down in the project backlog
+- The player can access the chip of objects from a distance by shooting the arrow at them. Maybe a power up?
