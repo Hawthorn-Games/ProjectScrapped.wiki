@@ -1,20 +1,23 @@
 # Goals
-- The primary goal of the NPC dialogue system is to deepen the player's interaction with not only the characters themselves but the world and it’s objects, while using the system to support the core mechanic. This should give the players more insight and a stronger connection to the world at large through the relationships they build with the characters that also serve as exposition.
-- This will be the primary way the story of our narrative and world is told, through it’s characters.
-- This system will also highlight our teams key strengths, that being writing, concept art and systems design.
-- Each usable character within a puzzle will have a bespoke use within an area of the game, creating a “Thomas was alone” feel to each character by giving them unique advantages.
+- Create an emotional connection between the player and fictional characters 
+- Convey details about the world to the player
+- Help the player with hints about puzzles and mechanics
 # Needs
-NPC Interaction can only happen when the player is nearby an interactable character. If the character is just a world inhabitant then a dialogue box will simply appear above their gameobjects head showing their dialogue. If the character is important or key to gameplay/plot then when interacted a 2D character portrait will appear at the bottom left of the screen with their speech appearing next to the character portrait. If the character is important then the player will also be able to edit the characters chipset and access their behaviour such as speaking, movement, speed etc to use characters in puzzles.
+When the player [[Interaction|interacts]] with an [[Non-Player-Characters|NPC]] that supports it, dialogue will start.
+The dialogue box changes depending on the type of NPC:
+**Secondary Characters**:  the dialogue box will simply appear above their heads showing the entire line, the player has still control on the character. After an X amount of seconds, or when the player moves away from the character, 
+**Tertiary Characters**: full dialogue is initiated, a character portrait, name and dialogue box will appear at the bottom of the screen. The player is locked into the conversation until the end of it and doesn't have control on the character anymore. 
 # Constraints
-- Requires core mechanic to be fully functional and somewhat polished
-- Requires several characters to be integrated and usable within the game
-- Requires writing and dialogue to be written to succeed at this mechanics goals
+- Requires dialogue to be written
+- 
 # Features
+For more context refer to the dialogue chapter in the [[Control-Scheme]] page.
 ## A Features (Required)
-- The character can [[interact|Interaction]] with NPCs
-- Interacting with an NPC brings up a dialogue box. A portrait of the character is also displayed on screen. The NPC automatically starts speaking.
+- Interacting with a NPC brings up a dialogue box. A box portrait and name of the character are also displayed on screen. The NPC automatically starts speaking.
 - When the end of the phrase is reached the text stops and the game awaits input from the player
-- When the player presses the button to continue, if more phrases are present then the next one will be displayed. Otherwise the box will close.
+- The player can press anywhere on screen or press the interaction key to advance the dialogue. If more lines need to be spoken then the next line will be displayed. Otherwise the dialogue will end and the overlay UI elements will disappear.
 ## B Features (Desired)
 ## Reference
+### Full Dialogue System
 [Hades](https://youtu.be/-2b7GGWNz54?t=643) (Minute 10:43)
+### Tertiary NPCs Dialogue System

@@ -10,7 +10,7 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "Woods.md",
+            "file": "Dialogue-System.md",
             "mode": "source"
           }
         }
@@ -69,7 +69,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Woods.md",
+                "file": "Dialogue-System.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -86,23 +86,22 @@
               "state": {}
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
     "width": 300
   },
   "lastOpenFiles": [
-    "Woods.md",
-    "Level-Design.md",
-    "Village.md",
-    "Crossroads.md",
-    "Lumbermill.md",
+    "Dialogue-System.md",
+    "interact.md",
+    "Logic-Editing.md",
+    "Level-Design-Rules.md",
     "The-Programming-System.md",
-    "Developer-Messages.md",
-    "Control-Scheme.md",
-    "Code-Blocks.md",
-    "Attachments/Move_CodeBlock.png"
+    "Non-Player-Characters.md",
+    "Home.md",
+    "Area-Connections.md",
+    "Archery.md",
+    "Templates/Game Mechanic.md"
   ]
 }

@@ -1,7 +1,7 @@
 [[Player-Character]]  
+[[Code-Blocks]]  
 [[Editable-Objects]] 
 [[Golems]]
 [[Data-Hole]]
-[[Code-Blocks]]  
 [[Non-Player-Characters]]  
 [[Developer-Messages]]
