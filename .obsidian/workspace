@@ -6,14 +6,29 @@
       {
         "id": "62bffaf70c7962e8",
         "type": "leaf",
+        "dimension": 51.746031746031754,
+        "state": {
+          "type": "markdown",
+          "state": {
+            "file": "Home.md",
+            "mode": "preview"
+          }
+        },
+        "group": "9bada9e4a33a5e81"
+      },
+      {
+        "id": "09f5e3705a423dd0",
+        "type": "leaf",
+        "dimension": 48.25396825396825,
         "active": true,
         "state": {
           "type": "markdown",
           "state": {
-            "file": "Code-Blocks.md",
-            "mode": "preview"
+            "file": "Home.md",
+            "mode": "source"
           }
-        }
+        },
+        "group": "9bada9e4a33a5e81"
       }
     ],
     "direction": "vertical"
@@ -69,7 +84,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Code-Blocks.md",
+                "file": "Home.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -98,7 +113,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Code-Blocks.md",
+                "file": "Home.md",
                 "options": {
                   "collapse-filter": false,
                   "search": "",
@@ -131,18 +146,19 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "lastOpenFiles": [
-    "Code-Blocks.md",
-    "Archery.md",
-    "Developer-Messages.md",
-    "Golems.md",
+    "Home.md",
+    "Game-Mechanics.md",
+    "Player-Character.md",
     "Dialogue-System.md",
-    "Dynamic-Camera.md",
-    "Bug-Reporting.md",
-    "Area-Connections.md",
-    "Doors-&-Buttons.md",
-    "Woods.md"
+    "Archery.md",
+    "Village.md",
+    "Logic-Editing.md",
+    "Lumbermill.md",
+    "Golems.md",
+    "Editable-Objects.md"
   ]
 }
