@@ -14,3 +14,4 @@ Suggested solution: doors will connect different areas. When the player walks in
 - When the new scene is loaded, a fade to colour transition plays before giving control back to the player
 - After the fade to colour transition is finished, an animation of the character walking out of the door is played before giving control back to the player
 # Reference
+- [The Legend of Zelda](https://www.youtube.com/watch?v=Zh7s9QOvgbw&list=PLDgypNs3MY2Rqu00nnDUU_C3_fL2auXCk) (Minute 0:38)

@@ -4,25 +4,14 @@
     "type": "split",
     "children": [
       {
-        "id": "0b2a1cefdd49c5e5",
-        "type": "leaf",
-        "state": {
-          "type": "markdown",
-          "state": {
-            "file": "Game-Mechanics.md",
-            "mode": "source"
-          }
-        }
-      },
-      {
         "id": "636b8199ee530604",
         "type": "leaf",
         "active": true,
         "state": {
           "type": "markdown",
           "state": {
-            "file": "Archery.md",
-            "mode": "source"
+            "file": "Golems.md",
+            "mode": "preview"
           }
         }
       }
@@ -80,7 +69,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Archery.md",
+                "file": "Golems.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -105,6 +94,8 @@
     "width": 300
   },
   "lastOpenFiles": [
+    "Golems.md",
+    "Area-Connections.md",
     "Archery.md",
     "Crossroads.md",
     "Control-Scheme.md",
@@ -112,8 +103,6 @@
     "Game-Mechanics.md",
     "Game-Elements.md",
     "Home.md",
-    "Dynamic-Camera.md",
-    "Data-Hole.md",
-    "Bug-Reporting.md"
+    "Dynamic-Camera.md"
   ]
 }

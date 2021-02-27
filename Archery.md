@@ -21,3 +21,4 @@ This mechanic is not the focus of the core loop and should only provide addition
 # Reference
 - [Titan Souls](https://www.youtube.com/watch?v=boNYezi1RR0)
 # Extention Ideas
+- We still need to understand how the arrow interacts with gameplay elements. This being a secondary mechanic, it has been pushed down in the project backlog
