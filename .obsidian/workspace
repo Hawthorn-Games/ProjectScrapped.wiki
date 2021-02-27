@@ -4,31 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "636b8199ee530604",
+        "id": "62bffaf70c7962e8",
         "type": "leaf",
-        "dimension": 50.87301587301587,
         "active": true,
         "state": {
           "type": "markdown",
           "state": {
-            "file": "Bug-Reporting.md",
+            "file": "Logic-Editing.md",
             "mode": "source"
           }
-        },
-        "group": "3f95391778365e8b"
-      },
-      {
-        "id": "7887c7fa6046530c",
-        "type": "leaf",
-        "dimension": 49.12698412698413,
-        "state": {
-          "type": "markdown",
-          "state": {
-            "file": "Bug-Reporting.md",
-            "mode": "preview"
-          }
-        },
-        "group": "3f95391778365e8b"
+        }
       }
     ],
     "direction": "vertical"
@@ -84,7 +69,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Bug-Reporting.md",
+                "file": "Logic-Editing.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -102,21 +87,62 @@
             }
           }
         ]
+      },
+      {
+        "id": "bf4faa1cb51b089e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "02d70e03d1c6a1cf",
+            "type": "leaf",
+            "state": {
+              "type": "localgraph",
+              "state": {
+                "file": "Logic-Editing.md",
+                "options": {
+                  "collapse-filter": false,
+                  "search": "",
+                  "localJumps": 1,
+                  "localBacklinks": true,
+                  "localForelinks": true,
+                  "localInterlinks": true,
+                  "showTags": false,
+                  "showAttachments": false,
+                  "hideUnresolved": false,
+                  "collapse-color-groups": true,
+                  "colorGroups": [],
+                  "collapse-display": true,
+                  "showArrow": false,
+                  "textFadeMultiplier": -3,
+                  "nodeSizeMultiplier": 1,
+                  "lineSizeMultiplier": 1,
+                  "collapse-forces": true,
+                  "centerStrength": 0.518713248970312,
+                  "repelStrength": 10,
+                  "linkStrength": 1,
+                  "linkDistance": 250,
+                  "scale": 0.5087618855792596,
+                  "close": true
+                }
+              }
+            }
+          }
+        ]
       }
     ],
     "direction": "horizontal",
     "width": 300
   },
   "lastOpenFiles": [
-    "Bug-Reporting.md",
-    "Area-Connections.md",
-    "Archery.md",
-    "_Sidebar.md",
-    "Village.md",
+    "Logic-Editing.md",
+    "Code-Blocks.md",
+    "Golems.md",
+    "Home.md",
+    "Templates/Game Mechanic.md",
+    "Level-Design.md",
     "General-Sections.md",
-    "Game-Mechanics.md",
-    "Data-Hole.md",
-    "Game-Elements.md",
-    "Home.md"
+    "Golden-Page.md",
+    "Developer-Messages.md",
+    "Woods.md"
   ]
 }

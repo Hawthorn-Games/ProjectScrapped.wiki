@@ -10,27 +10,13 @@ When the logic of an Editable Object calls an “Action” Code Block, the Objec
 
 # Code Block List
 ## Flow Of Control
-### For Loop
-**Energy use**: -
-**Description**: the player can insert other Code Blocks inside a For Loop to repeat them for the number of times specified in the For Loop itself
-**Variables**: 
-- Repeats (Open input, only accepts int)
+| Name     | Energy Use | Description                                                                                                                       | Variables            |
+| -------- | ---------- | --------------------------------------------------------------------------------------------------------------------------------- | -------------------- |
+| For Loop | -          | the player can insert other Code Blocks inside a For Loop to repeat them for the number of times specified in the For Loop itself | Repeats (Open Input) |
 ## Actions
-### Wait
-**Energy Use**: -
-**Description**: the object won't do anything for that call
-### Move
-**Energy use**: - 
-**Description**: the object will move 1m in the specified direction
-**Variables**: 
-- Forward
-- Backward
-### Rotate
-**Energy use**: - 
-**Description**: the object will stand in place and rotate in the specified direction. The default options, selectable from a drop-down menu, are "Left" and "Right".
-**Variables**: 
-- Left
-- Right
-### Push/Pull
-**Energy Use**: - 
-**Description**: each object implement it's own version of the Push/Pull block
+| Name      | Energy Use | Description                                                          | Variables         |
+| --------- | ---------- | -------------------------------------------------------------------- | ----------------- |
+| Wait      | -          | the object doesn't do anything for this call                         |                   |
+| Move      | -          | The object will move in the specified direction                      | Forward, Backward |
+| Rotate    | -          | the object will stand in place and rotate in the specified direction | Left, Right       |
+| Push/Pull | -          | Object Specific                                                      | Push, Pull        |
