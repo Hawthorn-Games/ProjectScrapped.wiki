@@ -4,6 +4,6 @@
 [[Editable-Objects]]  
 [[Golems]]  
 [[Data-Holes]]  
-[[Doors-&-Buttons]]  
+[[Doors-and-Buttons]]  
 [[Developer-Messages]]  
 [[Area-Connections]]  
