@@ -10,7 +10,7 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "Code-Blocks.md",
+            "file": "Dialogue-System.md",
             "mode": "source"
           }
         }
@@ -69,7 +69,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Code-Blocks.md",
+                "file": "Dialogue-System.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -98,7 +98,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Code-Blocks.md",
+                "file": "Dialogue-System.md",
                 "options": {
                   "collapse-filter": false,
                   "search": "",
@@ -134,6 +134,8 @@
     "width": 300
   },
   "lastOpenFiles": [
+    "Dialogue-System.md",
+    "Dynamic-Camera.md",
     "Code-Blocks.md",
     "Bug-Reporting.md",
     "Area-Connections.md",
@@ -141,8 +143,6 @@
     "Doors-&-Buttons.md",
     "Woods.md",
     "Village.md",
-    "Puzzles.md",
-    "Player-Character.md",
-    "Non-Player-Characters.md"
+    "Puzzles.md"
   ]
 }
