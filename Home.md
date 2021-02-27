@@ -1,5 +1,24 @@
 In this wiki is documented the design of every feature in detail for it's implementation in the game. Although an initial design is provided for each feature, every page acts as a personal space for you to document ideas, notes, iterations and so on.
 
-![[General-Sections]]  
-![[Game-Elements]]  
-![[Game-Mechanics]]  
+# General 
+[[Golden-Page]]  
+[[Control-Scheme]]  
+[[Level-Design]]  
+[[Bug-Reporting]]  
+# Game Objects
+[[Player-Character]]   
+[[Non-Player-Characters]]  
+[[Code-Blocks]]  
+[[Editable-Objects]]  
+[[Golems]]  
+[[Data-Holes]]  
+[[Doors-and-Buttons]]  
+[[Developer-Messages]]  
+[[Area-Connections]]  
+# Game Mechanics
+[[Movement]]    
+[[Interaction]]  
+[[Archery]]  
+[[Logic-Editing]]  
+[[Dynamic-Camera]]  
+[[Dialogue-System]]  

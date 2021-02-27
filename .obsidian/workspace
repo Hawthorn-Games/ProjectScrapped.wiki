@@ -7,11 +7,12 @@
         "id": "62bffaf70c7962e8",
         "type": "leaf",
         "dimension": 51.746031746031754,
+        "active": true,
         "state": {
           "type": "markdown",
           "state": {
-            "file": "Home.md",
-            "mode": "preview"
+            "file": "General-Sections.md",
+            "mode": "source"
           }
         },
         "group": "9bada9e4a33a5e81"
@@ -20,11 +21,10 @@
         "id": "09f5e3705a423dd0",
         "type": "leaf",
         "dimension": 48.25396825396825,
-        "active": true,
         "state": {
           "type": "markdown",
           "state": {
-            "file": "Home.md",
+            "file": "General-Sections.md",
             "mode": "source"
           }
         },
@@ -84,7 +84,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Home.md",
+                "file": "General-Sections.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -113,7 +113,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Home.md",
+                "file": "General-Sections.md",
                 "options": {
                   "collapse-filter": false,
                   "search": "",
@@ -150,15 +150,15 @@
     "collapsed": true
   },
   "lastOpenFiles": [
-    "Home.md",
+    "General-Sections.md",
+    "Game-Elements.md",
+    "Dynamic-Camera.md",
+    "Editable-Objects.md",
     "Game-Mechanics.md",
+    "Home.md",
     "Player-Character.md",
     "Dialogue-System.md",
     "Archery.md",
-    "Village.md",
-    "Logic-Editing.md",
-    "Lumbermill.md",
-    "Golems.md",
-    "Editable-Objects.md"
+    "Village.md"
   ]
 }
