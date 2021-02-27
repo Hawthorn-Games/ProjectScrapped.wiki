@@ -11,7 +11,7 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "General-Sections.md",
+            "file": "_Sidebar.md",
             "mode": "source"
           }
         },
@@ -24,7 +24,7 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "General-Sections.md",
+            "file": "_Sidebar.md",
             "mode": "source"
           }
         },
@@ -84,7 +84,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "General-Sections.md",
+                "file": "_Sidebar.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -113,7 +113,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "General-Sections.md",
+                "file": "_Sidebar.md",
                 "options": {
                   "collapse-filter": false,
                   "search": "",
@@ -150,6 +150,7 @@
     "collapsed": true
   },
   "lastOpenFiles": [
+    "_Sidebar.md",
     "General-Sections.md",
     "Game-Elements.md",
     "Dynamic-Camera.md",
@@ -158,7 +159,6 @@
     "Home.md",
     "Player-Character.md",
     "Dialogue-System.md",
-    "Archery.md",
-    "Village.md"
+    "Archery.md"
   ]
 }
