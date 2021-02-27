@@ -1,4 +1,4 @@
-[[Golden-Page]]
-[[Control-Scheme]]
-[[Level-Design]]
-[[Bug-Reporting]]
+[[Golden-Page]]  
+[[Control-Scheme]]  
+[[Level-Design]]  
+[[Bug-Reporting]]  

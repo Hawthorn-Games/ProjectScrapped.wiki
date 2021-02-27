@@ -1,7 +1,7 @@
-[[Level-Design-Rules]]
-[[Puzzles]]
+[[Level-Design-Rules]]  
+[[Puzzles]]  
 # Levels
-[[Crossroads]]
-[[Village]]
-[[Woods]]
-[[Lumbermill]]
+[[Crossroads]]  
+[[Village]]  
+[[Woods]]  
+[[Lumbermill]]  
