@@ -12,6 +12,8 @@ In this wiki is documented the design of every feature in detail for it's implem
 [[Editable-Objects]]  
 [[Golems]]  
 [[Data-Holes]]  
+[[Pillars]]
+[[Geometry Holes (Teleporters)]]
 [[Doors-and-Buttons]]  
 [[Developer-Messages]]  
 [[Area-Connections]]  
