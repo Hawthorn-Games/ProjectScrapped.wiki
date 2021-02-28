@@ -2,10 +2,10 @@ In this wiki is documented the design of every feature in detail for it's implem
 
 # General 
 [[Golden Page]]
-[[Feedback]]
 [[Control Scheme]]  
 [[Level Design]]  
 [[Bug Reporting]]
+[[Feedback]]
 # Game Objects
 [[Player Character]]   
 [[Non Player Characters]]  

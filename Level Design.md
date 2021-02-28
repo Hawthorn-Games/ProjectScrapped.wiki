@@ -1,5 +1,6 @@
-[[Level Design Guidelines]]  
-[[Puzzles]]  
+[[Isometric Guidelines]]  
+[[World Design]]
+[[Puzzles]]
 # Levels
 [[Crossroads]]  
 [[Village]]  

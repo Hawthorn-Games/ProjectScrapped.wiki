@@ -10,7 +10,7 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "Feedback.md",
+            "file": "World Design.md",
             "mode": "source"
           }
         }
@@ -69,7 +69,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Feedback.md",
+                "file": "World Design.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -99,7 +99,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Feedback.md",
+                "file": "World Design.md",
                 "options": {
                   "collapse-filter": false,
                   "search": "",
@@ -136,15 +136,15 @@
     "collapsed": true
   },
   "lastOpenFiles": [
-    "Feedback.md",
-    "Home.md",
+    "World Design.md",
+    "Level Design.md",
+    "Level Design Guidelines.md",
     "Logic Editing.md",
+    "Home.md",
+    "Feedback.md",
     "Golems.md",
     "Developer Messages.md",
     "Data Holes.md",
-    "Crossroads.md",
-    "Bug Reporting.md",
-    "Area Connections.md",
-    "Control Scheme.md"
+    "Crossroads.md"
   ]
 }
