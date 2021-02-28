@@ -10,23 +10,10 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "Golems.md",
+            "file": "Feedback.md",
             "mode": "source"
           }
-        },
-        "group": "2457ebfee919024f"
-      },
-      {
-        "id": "686aaf4a4508a821",
-        "type": "leaf",
-        "state": {
-          "type": "markdown",
-          "state": {
-            "file": "Golems.md",
-            "mode": "preview"
-          }
-        },
-        "group": "2457ebfee919024f"
+        }
       }
     ],
     "direction": "vertical"
@@ -82,7 +69,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Golems.md",
+                "file": "Feedback.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -112,7 +99,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Golems.md",
+                "file": "Feedback.md",
                 "options": {
                   "collapse-filter": false,
                   "search": "",
@@ -145,18 +132,19 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "lastOpenFiles": [
+    "Feedback.md",
+    "Home.md",
+    "Logic Editing.md",
     "Golems.md",
     "Developer Messages.md",
     "Data Holes.md",
     "Crossroads.md",
     "Bug Reporting.md",
     "Area Connections.md",
-    "Control Scheme.md",
-    "Control-Scheme.md",
-    "Player-Character.md",
-    "Non-Player-Characters.md"
+    "Control Scheme.md"
   ]
 }
