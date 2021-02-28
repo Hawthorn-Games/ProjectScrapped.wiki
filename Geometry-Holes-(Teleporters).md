@@ -18,7 +18,7 @@ The table below shows what objects can fall in the Geometry Holes, and where the
 | [[Golems]]           | Original position in the level |
 | [[Pillars]]          | Original position in the level |
 # Constraints
-- No Gameplay Object can fall on top of another Gameplay Object
+- No Gameplay Object can fall on top of another Gameplay Object. This needs to be considered: if for example any one of the [[Golems]] falls into a Geometry Hole but their original position is now obstructed with another Golem or Pillar, the Golem should search for a tile right next to the original one until it finds one that is empty
 # Reference
 ## Pokemon
 ![Pokemon_Hole](https://i.imgur.com/OEYIM8S.gif)
