@@ -7,4 +7,4 @@ Mechanics related to the Player Character:
 [[Interaction]]  
 [[Archery]]  
 
-For more information on the exact control scheme, visit the [[Control-Scheme]] page.
+For more information on the exact control scheme, visit the [[Control Scheme]] page.

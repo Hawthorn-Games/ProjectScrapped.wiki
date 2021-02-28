@@ -19,7 +19,7 @@ The dialogue box changes depending on the type of NPC:
 ## A Features (Required)
 - Interacting with a NPC brings up a dialogue box. A box portrait and name of the character are also displayed on screen. The NPC automatically starts speaking.
 - When the end of the phrase is reached the text stops and the game awaits input from the player
-- The player can press anywhere on screen or press the interaction key to advance the dialogue, for more context refer to the dialogue chapter in the [[Control-Scheme]] page. If more lines need to be spoken then the next line will be displayed. Otherwise the dialogue will end and the overlay UI elements will disappear.
+- The player can press anywhere on screen or press the interaction key to advance the dialogue, for more context refer to the dialogue chapter in the [[Control Scheme]] page. If more lines need to be spoken then the next line will be displayed. Otherwise the dialogue will end and the overlay UI elements will disappear.
 ## B Features (Desired)
 ## Reference
 ### Full Dialogue System

@@ -2,7 +2,7 @@ In this wiki is documented the design of every feature in detail for it's implem
 
 # General 
 [[Golden Page]]  
-[[Control-Scheme]]  
+[[Control Scheme]]  
 [[Level Design]]  
 [[Bug Reporting]]  
 # Game Objects
