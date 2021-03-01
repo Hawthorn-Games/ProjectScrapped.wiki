@@ -14,6 +14,7 @@ The player can access golems in Engine Mode. Do UI sketches before documenting.
 When the player is in a puzzle and they press the Engine Mode Key, the camera blends to an higher, zoomed out position to let the player get a better view of the puzzle. The camera is also detached from the [[Player Character]] and the player is able to pan across the room using the default Movement Keys.
 ### Main Menu
 The player can use the Engine Interface as a Main Menu.
+
 ## B Features (Desired)
 ### [[Logic Editing]]
 #### Accessing single objects
@@ -21,6 +22,12 @@ When the player enters Engine Mode, [[Editable Objects]] are highlighted. The pl
 # Constraints
 # Reference
 ## Unity Engine Interface
+### Entire Engine UI  
+![Engine Mode example](https://user-images.githubusercontent.com/60530605/109557708-5bfc9c00-7ad0-11eb-9cf8-79e5406dfbd8.png)
+### Save Game / Quit Game
+![SaveGame](https://user-images.githubusercontent.com/60530605/109557403-fd372280-7acf-11eb-921d-369142542218.png)
+### Resume/Pause Buttons  
+![PlayStop](https://user-images.githubusercontent.com/60530605/109557506-1c35b480-7ad0-11eb-9d21-1a76d6461d6d.png)
 # Extention Ideas
 - **Asset Placement**: the player is able to drag and drop assets from the Asset Tab to the world.
 - **Property Editing**: the player is able to edit various properties of the object like texture, collision, mass or other settings.
