@@ -3,7 +3,7 @@ Golems are ancient creatures that the new inhabitants of the world can't fully c
 
 ![Golem_Isometric|400](https://user-images.githubusercontent.com/60530605/109397776-608a4e80-7930-11eb-8b21-0c2497d0a3f7.png)
 
-These wonderful enemies used to have an elaborated AI, with diverse and elegant attack patterns that made the most out of the combat system, that is until (Developer Name) accidentally deleted it when trying to implement the new and shiny Lobster Enemies.
+These once powerful enemies used to have an elaborated AI with diverse and elegant attack patterns that made the most out of the combat system, that is until (Developer Name) accidentally deleted it when trying to implement the new and shiny Lobster Enemies.
 
 Now these golems sit still in the [[Lumbermill]], no longer able to audaciously fight the player. Instead, they could be more useful when re-programmed to actually complete their tasks and continue sustaining Lake [[Village]] with their precious Wood.
 # Gameplay
