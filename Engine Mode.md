@@ -4,9 +4,20 @@
 - Improve the UX by allowing the player an holistic approach to[[Logic Editing]]
 # Needs
 ## Initial Design
-The player can enter "Engine Mode" by pressing the Engine Mode key on the keyboard, specified in the [[Control Scheme]] page. In this mode the player will get access to an **heavily** simplified version of a Game Engine User Interface, where they will able to perform various actions depending on context. For the purposes
+The player can enter "Engine Mode" by pressing the Engine Mode Key on the keyboard, specified in the [[Control Scheme]] page. In this mode the player will get access to an **heavily** simplified version of a Game Engine User Interface, where they will able to perform various actions depending on context.
+# Features
+## A Features (Required)
 ### [[Logic Editing]]
-The player 
+#### Accessing Golems Chips
+The player can access golems in Engine Mode. Do UI sketches before documenting.
+#### Dynamic Camera
+When the player is in a puzzle and they press the Engine Mode Key, the camera blends to an higher, zoomed out position to let the player get a better view of the puzzle. The camera is also detached from the [[Player Character]] and the player is able to pan across the room using the default Movement Keys.
+### Main Menu
+The player can use the Engine Interface as a Main Menu.
+## B Features (Desired)
+### [[Logic Editing]]
+#### Accessing single objects
+When the player enters Engine Mode, [[Editable Objects]] are highlighted. The player can click on any of them and when they do a tab showing the Chip of the object is displayed. The player can now edit the Chip of the single object, rather than their Class.
 # Constraints
 # Reference
 ## Unity Engine Interface

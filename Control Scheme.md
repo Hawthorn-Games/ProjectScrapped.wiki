@@ -3,6 +3,7 @@ Some pages in this wiki will be referring to keys generically, like "Interaction
 
 | Action          | Key                |
 | --------------- | ------------------ |
+| Movement Keys   | WASD               |
 | Interaction Key | F                  |
 | Aim Key         | Right Mouse Button |
 | Engine Mode     | TAB                |

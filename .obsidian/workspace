@@ -132,19 +132,18 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "lastOpenFiles": [
     "Engine Mode.md",
+    "Editable Objects.md",
+    "Dynamic Camera.md",
     "Control Scheme.md",
     "Logic Editing.md",
     "Game Engine UI.md",
     "Home.md",
     "Interaction.md",
     "Level Design.md",
-    "World Design.md",
-    "Level Design Guidelines.md",
-    "Feedback.md"
+    "World Design.md"
   ]
 }
