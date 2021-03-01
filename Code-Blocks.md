@@ -16,7 +16,7 @@ When the logic calls an “Action” Code Block, the [[Editable Objects]] will p
 ## Actions
 | Name      | Energy Use | Description                                                          | Variables         |
 | --------- | ---------- | -------------------------------------------------------------------- | ----------------- |
-| Wait      | -          | the object doesn't do anything for this call                         |                   |
-| Move      | -          | The object will move in the specified direction                      | Forward, Backward |
-| Rotate    | -          | the object will stand in place and rotate in the specified direction | Left, Right       |
-| Push/Pull | -          | Object Specific                                                      | Push, Pull        |
+| Wait      | -          | The object doesn't do anything for this call                         |                   |
+| Move      | -          | The object moves in a straight line the specified direction                      | Forward, Backward |
+| Rotate    | -          | the object stands in place and rotate in the specified direction | Left, Right       |
+| Push/Pull | -          | Object Specific, see [[Golems]]                                                      | Push, Pull        |
