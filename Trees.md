@@ -1,9 +1,10 @@
 # Description
 Trees are a gameplay object that the [[Golems]] can chop in order to produce Logs. 
 ## Details
-| Parameter | Value   |
-| --------- | ------- |
-| Size      | 1m x 1m |
+| Parameter           | Value   |
+| ------------------- | ------- |
+| Size                | 1m x 1m |
+| Block other objects | Yes        |
 ## Functions implementation
 | Function | Implementation                                                                                     |
 | -------- | -------------------------------------------------------------------------------------------------- |

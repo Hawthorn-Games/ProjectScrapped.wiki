@@ -11,23 +11,20 @@ Golems are the primary gameplay element of the [[Lumbermill]] level. The player 
 ## Golem Colours
 Golems belong to a specific colour, observable in their Lumberjack shirts. Every golem of the same colour will operate on the same logic, so when a blue Golem moves, every other blue Golem moves and so on. Golems can change colour when they step on [[Data Holes]].
 ## Details
-| Parameter | Value           |
-| --------- | --------------- |
-| Size      | 1 x 1m          |
-| Push/Pull | Usual Behaviour |
-## Action Implementation
+| Parameter           | Value  |
+| ------------------- | ------ |
+| Size                | 1 x 1m |
+| Block other objects | Yes    | 
+## Available Code Blocks
 These are the [[Code Blocks]] available to the Golems when editing their logic, along with their implementation. For the entire list, see [[Code Blocks]].
 
-| Code Block      | Implementation                                                                                                                               |
-| --------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
-| Flow of control | Usual Behaviour                                                                                                                                  |
-| Move (Forward)  | Usual Behaviour                                                                                                                                       |
-| Move (Backward) | Usual Behaviour                                                                                                                                       |
-| Rotate (Left)   | Usual Behaviour                                                                                                                                       |
-| Rotate (Right)  | Usual Behaviour                                                                                                                                       |
-| Push            | If an object that is pushable is in front of the golem, the golem will punch it. The object will move by 1 exact meter away from the golem. |
-| Pull            | The golem moves backward by 1 meter, if an object that is pushable is in front of the golem, the golem will drag the object with him.       |
-| Chop            | The golem performs a strong swing. This action can currently be used on: [[Trees]]                                                          |
+| Code Block | Implementation                                                                                                                              |
+| ---------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Move       | Usual Behaviour                                                                                                                             |
+| Rotate     | Usual Behaviour                                                                                                                             |
+| Push       | If an object that is pushable is in front of the golem, the golem will punch it. The object will move by 1 exact meter away from the golem. |
+| Pull       | The golem moves backward by 1 meter, if an object that is pushable is in front of the golem, the golem will drag the object with him.       |
+| Chop       | The golem performs a strong swing, hitting whatever is in front itself                                                                      |
 
 
 # Extention Ideas

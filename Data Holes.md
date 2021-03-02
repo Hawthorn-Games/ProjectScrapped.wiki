@@ -2,9 +2,10 @@
 # Gameplay
 A tile on the ground that changes the colour of [[Golems]] that step on it. Data Holes are of a specific colour and the [[Golems]]' colour always changes to the one of the data hole.
 ## Details
-| Parameter | Value |
-| --------- | ----- |
-| Size      | 1m x 1m      |
+| Parameter           | Value   |
+| ------------------- | ------- |
+| Size                | 1m x 1m |
+| Block other objects | No        |
 
 
 # Extension Ideas
