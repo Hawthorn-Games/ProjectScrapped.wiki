@@ -5,4 +5,8 @@ Pillars are inanimate, heavy objects unmovable by the player. They can be used t
 | Parameter           | Value                     |
 | ------------------- | ------------------------- |
 | Size                | default 1m x 1m, can vary |
-| Block other objects | Yes                          |
+| Block other objects | Yes                       |
+## Function Implementation
+| Function  | Implementation  |
+| --------- | --------------- |
+| Push/Pull | Usual Behaviour |

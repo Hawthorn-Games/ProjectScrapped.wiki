@@ -1,4 +1,6 @@
 [[Home]]  
 [[Golden Page]]  
-[[Level Design]]  
-[[Bug Reporting]]  
+[[Control Scheme]]
+[[Levels]]
+[[Bug Reporting]]
+[[Feedback]]

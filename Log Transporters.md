@@ -7,3 +7,7 @@
 | ------------------- | ------- |
 | Size                | 1m x 1m |
 | Block other objects | Yes     |
+## Function Implementation
+| Function  | Implementation  |
+| --------- | --------------- |
+| Push/Pull | Usual Behaviour |
