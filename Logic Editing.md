@@ -7,7 +7,7 @@ Check out the [First Flayable Playthrough](https://www.youtube.com/watch?v=ESpHL
 ## Initial Design
 When the player interacts with [[Editable Objects]], a pop-up UI element displays the inside logic of the objects and on what rules they are currently operating on. The player can freely edit these rules by dragging [[Code Blocks]] from their inventory to the object’s interface and vice versa. An energy meter limits the amount of [[Code Blocks]] a certain object can have, this parameter is private to each object. The [[Code Blocks]] in the player’s inventory are automatically arranged and divided in sections. The [[Code Blocks]] in the object’s chip can be arranged by the player but they will only be “called” when they are connected to a form of input.
 ## V0.1.1.0
-The [[Code-Blocks]] will not need to be connected to any form of input, they will connect automatically as long as they are in the object's chip
+The [[Code Blocks]] will not need to be connected to any form of input, they will connect automatically as long as they are in the object's chip
 ## V0.1.2.0
 We are switching to an holistic "[[Engine Mode]]", from which the player can open every object's chip. The player won't be interacting with objects directly anymore. 
 # Constraints

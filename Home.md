@@ -21,7 +21,8 @@ In this wiki is documented the design of every feature in detail for it's implem
 # Game Mechanics
 [[Movement]]    
 [[Interaction]]  
-[[Archery]]  
-[[Logic Editing]]  
-[[Dynamic Camera]]  
+[[Engine Mode]]  
+[[Logic Editing]]
+[[Gaining Access to an Editable Object]]
 [[Dialogue System]]  
+[[Archery]]  

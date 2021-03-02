@@ -1,25 +1,29 @@
 # Goals
 - An "all in one" UI tool: main menu, pause menu, gameplay interactions
+	- Create a system that is easily extendible to accomodate new mechanics
 - Reinforce the idea of the player "editing the game"
-- Improve the UX by allowing the player an holistic approach to[[Logic Editing]]
+- Improve the UX by allowing the player an holistic approach to [[Logic Editing]]
 # Needs
 ## Initial Design
-The player can enter "Engine Mode" by pressing the Engine Mode Key on the keyboard, specified in the [[Control Scheme]] page. In this mode the player will get access to an **heavily** simplified version of a Game Engine User Interface, where they will able to perform various actions depending on context.
+The player can enter "Engine Mode" by pressing the Engine Mode Key on the keyboard, specified in the [[Control Scheme]] page. In this mode the player will get access to an **heavily** simplified version of a Game Engine User Interface, where they will able to perform various actions depending on context from accessing the main menu to logic editing.
 # Features
 ## A Features (Required)
 ### [[Logic Editing]]
-#### Accessing Golems Chips
-The player can access golems in Engine Mode. Do UI sketches before documenting.
+#### Object Class
+The player can access classes in Engine Mode. A new class shows up when the player gets access to it ([[Gaining Access to an Editable Object]]). Do UI sketches before documenting.
 #### Dynamic Camera
 When the player is in a puzzle and they press the Engine Mode Key, the camera blends to an higher, zoomed out position to let the player get a better view of the puzzle. The camera is also detached from the [[Player Character]] and the player is able to pan across the room using the default Movement Keys.
-### Main Menu
-The player can use the Engine Interface as a Main Menu.
-
+### Main/Pause Menu
+The player can use the Engine Interface as a Main and Pause Menu
 ## B Features (Desired)
 ### [[Logic Editing]]
-#### Accessing single objects
+#### Accessing single instances of Classes
 When the player enters Engine Mode, [[Editable Objects]] are highlighted. The player can click on any of them and when they do a tab showing the Chip of the object is displayed. The player can now edit the Chip of the single object, rather than their Class.
 # Constraints
+- Can't cover the game too much
+- Must not feel hard to learn
+- Should not feel crowded
+- Should allow for easier accessing of [[Editable Objects]], not extra steps to take
 # Reference
 ## Unity Engine Interface
 ### Entire Engine UI  
