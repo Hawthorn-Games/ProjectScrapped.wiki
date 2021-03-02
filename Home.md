@@ -2,32 +2,40 @@ In this wiki is documented the design of every feature in detail for it's implem
 
 # General 
 Visit any of these pages for general info about the game or the development process
-[[Golden Page]]  
+- [[Golden Page]]  
 - [[Control Scheme]]  
-- [[Level Design]]  
 - [[Bug Reporting]]  
 - [[Feedback]]  
 # Characters
-- [[Player Character]]
+Visit any of these pages if you're interested in learning about how character work, including the Player Controller and the NPCs
+- [[Player Character]]  
 	- [[Movement]]    
 	- [[Interaction]]  
 - [[Non Player Characters]]  
 	- [[Dialogue System]]  
 # Main Mechanic
+The pages below describe everything related to the Engine Mode and Core Mechanic, including the Code Blocks present and the way they work
 - [[Engine Mode]]  
-- [[Logic Editing]]
+- [[Logic Editing]]  
 	- [[Code Blocks]]  
-	- [[Editable Objects]] 
+	- [[Editable Objects]]  
 	- [[Gaining Access to an Editable Object]] 
 	- [[Golems]]  
+# Level Design
+Level Design guides, puzzle mechanics and objects, levels and other related elements
+- [[Isometric Guidelines]]  
+- [[World Design]]  
+- [[Puzzle Design]]  
+- [[Area Connections]]  
+- [[Levels]]  
 ## Puzzle Elements
-- [[Log Transporters]]
-- [[Trees]]
+- [[Doors and Buttons]]  
 - [[Data Holes]]  
 - [[Pillars]]  
 - [[Geometry Holes (Teleporters)]]  
-- [[Doors and Buttons]]  
+- [[Log Transporters]]  
+- [[Trees]]   
 # Other Mechanics
-[[Developer Messages]]  
-[[Area Connections]]  
-[[Archery]]  
+Miscellanea stuff, ideas for extensions and so on
+- [[Developer Messages]]  
+- [[Archery]]  

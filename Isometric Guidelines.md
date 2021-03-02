@@ -4,6 +4,6 @@ The world will be built on a 1m x 1m grid, using blocks of the same size and hei
 # Angled Camera
 However, to create more interesting looking scenarios, the camera will be pivoted 45° degrees around the player as shown in the image below.
 ![|600](https://lh3.googleusercontent.com/K-Rz9RNtbeLjr2Nu1uMFTSQ6_P2Sud7EnY6Sd-VJJcWsESrdpKjZ_uOA3pEir6p6MMW4b-NMAYWFwg1IKiIm2qOB6vOfIjKNn8oqb4rKGltPJt7oOb1TPWtD7KIvDo0FNGK-vUJh)
-# Perspective Do’s and Dont’s
+# Perspective Dos and Don'ts
 If verticality is included in the level layers that are at a higher elevation must not get between the camera and the player. To mitigate the risk of this happening higher levels will be built on the opposite side of the player compared to where the camera is.
 ![|600](https://lh4.googleusercontent.com/RnUGuDEQ4k5XxWyDPGdRwgxtT3GoXPylYch9RCtbWySdiKQ07FnUd53Ff8r_J55YAh1i3ai-silyDgY_OPBuBAonX5tvnc-hnObxaKj9_1Ep45Yi7sn601A-iVtKF1cwsBA5QZ1c)
