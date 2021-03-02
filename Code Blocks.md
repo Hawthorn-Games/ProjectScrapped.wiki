@@ -24,8 +24,10 @@ When the logic calls an “Action” Code Block, the [[Editable Objects]] will p
 | Chop      | -          | Object Specific, see [[Golems]]                                  | -                 |
 
 ## Object Implementations
-| Parameter         | Objects                                       |
-| ----------------- | --------------------------------------------- |
-| Pushable/Pullable | [[Golems]], [[Pillars]], [[Log Transporters]] |
-| Choppable         | [[Trees]]                                     |
-| Placeable         | [[Log Transporters]]                          |
+| Object               | Pushable/Pullable | Choppable | Placeable |
+| -------------------- | ----------------- | --------- | --------- |
+| [[Golems]]           | X                 |           |           |
+| [[Pillars]]          | X                 |           |           |
+| [[Trees]]            |                   | X         |           |
+| [[Log Transporters]] | X                 |           | X         |
+| [[Logs]]             | X                 | X         |           |
