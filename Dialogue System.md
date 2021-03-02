@@ -23,6 +23,8 @@ The dialogue box changes depending on the type of NPC:
 - The player can press anywhere on screen or press the interaction key to advance the dialogue, specified in the [[Control Scheme]] page. If more lines need to be spoken then the next line will be displayed. Otherwise the dialogue will end and the overlay UI elements will disappear.
 ### Multi-Character Dialogue
 - Two character can be speaking to each other, meaning that the designers can change the portrait, the name and the voice of the character speaking without ending the dialogue by assigning an ID to the speaker. 
+### Triggering Admin Access
+- The designers are able to trigger the unlocking of a new prefab when the dialogue ends (see [[Gaining Access to an Editable Object]]).
 ## B Features (Desired)
 ### Dynamic Camera
 - When dialogue starts the camera gently zooms in the two characters interacting. The camera then goes back to its original place when dialogue ends.

@@ -10,18 +10,24 @@ Now these golems sit still in the [[Lumbermill]], no longer able to audaciously 
 Golems are the primary gameplay element of the [[Lumbermill]] level. The player can access them using the [[Logic Editing|Logic Editing]] mechanic and give them commands to make them complete [[Puzzles]]. Along with [[Pillars]], Golems are the only object heavy enough to activate [[Doors and Buttons]]
 ## Golem Colours
 Golems belong to a specific colour, observable in their Lumberjack shirts. Every golem of the same colour will operate on the same logic, so when a blue Golem moves, every other blue Golem moves and so on. Golems can change colour when they step on [[Data Holes]]
+## Details
+| Parameter | Value   |
+| --------- | ------- |
+| Size      | 1m x 1m |
 ## Code Blocks
 These are the [[Code Blocks]] available to the Golems, when editing their logic. For the entire list, see [[Code Blocks]].
 
-| Code Block      | Functionality                                                                                                                                                                                           |
-| --------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Flow of control | Usual                                                                                                                                                                                                   |
-| Move (Forward)  | Usual                                                                                                                                                                                                   |
-| Move (Backward) | Usual                                                                                                                                                                                                   |
-| Rotate (Left)   | Usual                                                                                                                                                                                                   |
-| Rotate (Right)  | Usual                                                                                                                                                                                                   |
-| Push            | If an object that can be pushed is in front of the golem, the golem will punch it. The object will move by 1 exact meter away from the golem. This action can currently be used on: [[Pillars]], Golems |
-| Pull            | The golem moves backward by 1 meter, if an object that can be pulled is in front of the golem, the golem will drag the object with him. This action can currently be used on: [[Pillars]], Golems       |
+| Code Block      | Functionality                                                                                                                               |
+| --------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Flow of control | Usual                                                                                                                                       |
+| Move (Forward)  | Usual                                                                                                                                       |
+| Move (Backward) | Usual                                                                                                                                       |
+| Rotate (Left)   | Usual                                                                                                                                       |
+| Rotate (Right)  | Usual                                                                                                                                       |
+| Push            | If an object that is pushable is in front of the golem, the golem will punch it. The object will move by 1 exact meter away from the golem. |
+| Pull            | The golem moves backward by 1 meter, if an object that is pushable is in front of the golem, the golem will drag the object with him.       |
+| Chop            | The golem performs a strong swing. This action can currently be used on: [[Trees]]                                                          |
+
 
 # Extention Ideas
 - Golems could go "rogue" in specific situations and start attacking the player in classic top-down action dynamics

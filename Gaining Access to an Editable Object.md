@@ -7,10 +7,8 @@ The player is able to use [[Logic Editing]] on [[Editable Objects]] to edit thei
 # Constraints
 # Features
 ## A Features (Required)
-### Prompts
 - The action can be prompted from the [[Dialogue System]]
 ## B Features (Desired)
-### Polish
 - The character plays a specific animation when they gain access to [[Editable Objects]]
 - A cheerful tune is played along with the animation
 - VFXs highlight the character's cheerfulness

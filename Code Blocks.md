@@ -1,5 +1,5 @@
 # Gameplay
-Code Blocks are the nodes that the player can use to reprogram the behaviour of [[Editable Objects]]. These are available in the player’s inventory. They are a finite resource, the player can’t “spawn” an infinite amount of Code Blocks from their belt, if they need a specific Code Block and they don’t have it they will need to scavenge it from [[Editable Objects]]. Each Code Block has a different impact on the energy use of [[Editable Objects]] depending on their “complexity”. Code Blocks are grouped into 3 different categories.
+Code Blocks are the nodes that the player can use to reprogram the behaviour of [[Editable Objects]]. These are available in the player’s inventory. They are a finite resource, the player can’t “spawn” an infinite amount of Code Blocks from their belt, if they need a specific Code Block and they don’t have it they will need to scavenge it from [[Editable Objects]]. Each Code Block has a different impact on the energy use of [[Editable Objects]] depending on their “complexity”. Code Blocks are grouped into three different categories.
 
 ## 1. Variables/Tags
 This category of Code Blocks is used to define entities within the world such as “Enemy X”, “Character Y”, “Player” so that an Editable Object is aware of those entities and modifies its behaviour accordingly. (Example: “| If  ⇒  Enemy X ⇒  Engage ⇒   Shoot  | If  ⇒  Player ⇒  Disengage |”)
@@ -10,13 +10,22 @@ When the logic calls an “Action” Code Block, the [[Editable Objects]] will p
 
 # Code Block List
 ## Flow Of Control
-| Name     | Energy Use | Description                                                                                                                       | Variables            |
-| -------- | ---------- | --------------------------------------------------------------------------------------------------------------------------------- | -------------------- |
-| For Loop | -          | the player can insert other Code Blocks inside a For Loop to repeat them for the number of times specified in the For Loop itself | Repeats (Open Input) |
+| Name     | Energy Use | Description                                                                                                                       | Variables                                              |
+| -------- | ---------- | --------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------ |
+| For Loop | -          | The player can insert other Code Blocks inside a For Loop to repeat them for the number of times specified in the For Loop itself | Repeats (Open Input)                                   |
+| If/Else  | -          | The player can choose whether to run code inside an If block, depending on wethere the statement is true or false                 | ==Probably needs more consideration, its own section== |
 ## Actions
-| Name      | Energy Use | Description                                                          | Variables         |
-| --------- | ---------- | -------------------------------------------------------------------- | ----------------- |
-| Wait      | -          | The object doesn't do anything for this call                         |                   |
-| Move      | -          | The object moves in a straight line the specified direction                      | Forward, Backward |
+| Name      | Energy Use | Description                                                      | Variables         |
+| --------- | ---------- | ---------------------------------------------------------------- | ----------------- |
+| Wait      | -          | The object doesn't do anything for this call                     | -                 |
+| Move      | -          | The object moves in a straight line the specified direction      | Forward, Backward |
 | Rotate    | -          | the object stands in place and rotate in the specified direction | Left, Right       |
-| Push/Pull | -          | Object Specific, see [[Golems]]                                                      | Push, Pull        |
+| Push/Pull | -          | Object Specific, see [[Golems]]                                  | Push, Pull        |
+| Chop      | -          | Object Specific, see [[Golems]]                                  | -                 |
+
+## Object Implementations
+| Parameter         | Objects                 |
+| ----------------- | ----------------------- |
+| Pushable/Pullable | [[Golems]], [[Pillars]] |
+| Choppable         | [[Trees]]               |
+| Placeable         | [[Log Transporters]]    |
