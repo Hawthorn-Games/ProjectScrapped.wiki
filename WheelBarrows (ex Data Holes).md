@@ -17,5 +17,4 @@ These are the ways in which the object reacts when the following actions are per
 | Change   | The Wheelbarrow changes the colour of the [[Golems]] that interact with it to the color of the Wheelbarrow itself |
 
 # Extension Ideas
-- The "narrative dressing" of this object is not yet defined and is likely to change in the future
-- The player could acces data holes to change their colour. This could add a bit more thought and liberty into the planning process of each puzzle
+- The player could acces Wheelbarrows in [[Engine Mode]] to change their colour. This could add a bit more thought and liberty into the planning process of each puzzle.
