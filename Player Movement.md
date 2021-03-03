@@ -9,7 +9,7 @@ Isometric movement with the keyboard will need to be tested, as moving in an iso
 - The player’s character is able to walk in all directions using WASD
 - The character turns towards the moving direction
 ## B Features (Desired)
-- The player is also able to move the character by clicking on the ground with the cursor defined in “[[Interaction]]” (Cut after testing, as it only created confusion)
+- The player is also able to move the character by clicking on the ground with the cursor defined in “[[Player Interaction]]” (Cut after testing, as it only created confusion)
 - The player’s character accelerates and decelerates over time instead of snapping into max speed
 # Reference
 [Tunic](https://www.youtube.com/watch?v=vpNIDQ2NifE&t=80s)  

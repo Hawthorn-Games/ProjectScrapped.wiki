@@ -6,8 +6,8 @@
 - [[Feedback]]  
 # Characters
 - [[Player Character]]  
-	- [[Movement]]    
-	- [[Interaction]]  
+	- [[Player Movement]]    
+	- [[Player Interaction]]  
 - [[Non Player Characters]]  
 	- [[Dialogue System]]  
 # Main Mechanic

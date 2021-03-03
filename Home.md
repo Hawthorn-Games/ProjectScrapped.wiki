@@ -9,8 +9,8 @@ Visit any of these pages for general info about the game or the development proc
 # Characters
 Visit any of these pages if you're interested in learning about how character work, including the Player Controller and the NPCs
 - [[Player Character]]  
-	- [[Movement]]    
-	- [[Interaction]]  
+	- [[Player Movement]]    
+	- [[Player Interaction]]  
 - [[Non Player Characters]]  
 	- [[Dialogue System]]  
 # Main Mechanic

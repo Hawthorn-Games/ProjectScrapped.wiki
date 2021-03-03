@@ -5,6 +5,6 @@ These are the larger than life heroes that will aid the player on their journey.
 
 # Tertiary Characters
 ## Description
-Secondariy NPCs of all types can be found all throughout the world. The only way of interaction with secondary NPCs for the player is through [[Dialogue System]].
+Tertiary NPCs of all types can be found all throughout the world. The only way of interaction with secondary NPCs for the player is through [[Dialogue System]].
 # Extention Ideas
 - To breath more life into characters that would otherwise appear still, we could have them automatically following the player with their heads when the player gets close to them.
