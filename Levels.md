@@ -1,4 +1,0 @@
-- [[Crossroads]]  
-- [[Village]]  
-- [[Woods]]  
-- [[Lumbermill]]

@@ -10,7 +10,7 @@ The player can enter "Engine Mode" by pressing the Engine Mode Key on the keyboa
 ## A Features (Required)
 ### [[Logic Editing]]
 #### Object Class
-==The player can access classes in Engine Mode. A new class shows up when the player gets access to it ([[Gaining Access to an Editable Object]]). Do UI sketches before documenting.==
+>The player can access classes in Engine Mode. A new class shows up when the player gets access to it ([[Gaining Access to an Editable Object]]). Do UI sketches before documenting.
 #### Dynamic Camera
 When the player is in a puzzle and they press the Engine Mode Key, the camera blends to an higher, zoomed out position to let the player get a better view of the puzzle. The camera is also detached from the [[Player Character]] and the player is able to pan across the room using the default Movement Keys.
 ### Main/Pause Menu

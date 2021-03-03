@@ -22,7 +22,11 @@
 - [[World Design]]  
 - [[Puzzle Design]]  
 - [[Area Connections]]  
-- [[Levels]]  
+## Levels
+- [[Crossroads]]  
+- [[Village]]  
+- [[Woods]]  
+- [[Lumbermill]]
 ## Puzzle Elements
 - [[Doors and Buttons]]  
 - [[WheelBarrows (ex Data Holes)]]  

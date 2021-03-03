@@ -27,7 +27,11 @@ Level Design guides, puzzle mechanics and objects, levels and other related elem
 - [[World Design]]  
 - [[Puzzle Design]]  
 - [[Area Connections]]  
-- [[Levels]]  
+## Levels
+- [[Crossroads]]  
+- [[Village]]  
+- [[Woods]]  
+- [[Lumbermill]]
 ## Puzzle Elements
 - [[Doors and Buttons]]  
 - [[WheelBarrows (ex Data Holes)]]  
