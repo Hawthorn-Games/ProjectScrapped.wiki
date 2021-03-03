@@ -22,12 +22,14 @@ When the logic calls an “Action” Code Block, the [[Editable Objects]] will p
 | Rotate    | -          | the object stands in place and rotate in the specified direction | Left, Right       |
 | Push/Pull | -          | Object Specific, see [[Golems]]                                  | Push, Pull        |
 | Chop      | -          | Object Specific, see [[Golems]]                                  | -                 |
+| Change    | -          | Object Specific, see [[Golems]]                                  |                   |
 
 ## Object Implementations
-| Object               | Pushable/Pullable | Choppable | Placeable |
-| -------------------- | ----------------- | --------- | --------- |
-| [[Golems]]           | X                 |           |           |
-| [[Pillars]]          | X                 |           |           |
-| [[Trees]]            |                   | X         |           |
-| [[Log Transporters]] | X                 |           | X         |
-| [[Logs]]             | X                 | X         |           |
+| Object                           | Push/Pull | Chop | Place | Change |
+| -------------------------------- | --------- | ---- | ----- | ------ |
+| [[Golems]]                       | X         |      |       | X      |
+| [[Pillars]]                      | X         |      |       |        |
+| [[Trees]]                        |           | X    |       |        |
+| [[Log Transporters]]             | X         |      | X     |        |
+| [[Logs]]                         | X         | X    |       |        |
+| [[WheelBarrows (ex Data Holes)]] | X         |      |       | X      |

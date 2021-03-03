@@ -30,9 +30,9 @@ Level Design guides, puzzle mechanics and objects, levels and other related elem
 - [[Levels]]  
 ## Puzzle Elements
 - [[Doors and Buttons]]  
-- [[Data Holes]]  
+- [[WheelBarrows (ex Data Holes)]]  
 - [[Pillars]]  
-- [[Geometry Holes (Teleporters)]]  
+- [[Geometry Holes (ex Teleporters)]]  
 - [[Trees]]  
 - [[Logs]] 
 - [[Log Transporters]]  
