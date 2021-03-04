@@ -13,7 +13,24 @@ When the logic calls an “Action” Code Block, the [[Editable Objects]] will p
 | Name     | Energy Use | Description                                                                                                                       | Variables                                              |
 | -------- | ---------- | --------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------ |
 | For Loop | -          | The player can insert other Code Blocks inside a For Loop to repeat them for the number of times specified in the For Loop itself | Repeats (Open Input)                                   |
-| If/Else  | -          | The player can choose whether to run code inside an If block, depending on wethere the statement is true or false                 | ==Probably needs more consideration, its own section== |
+| If/Else  | -          | The player can choose whether to run code inside an If block, depending on wethere the statement is true or false                 | Facing [Object], Can [Perform Action] |
+### If/Else specifics
+- **Facing [Object]**
+	- Empty Space
+	- Golem
+	- Geomtry Hole
+	- Wheelbarrow
+	- Pillar
+	- Tree
+	- Log
+	- Log Transporter
+	- Log Intakes
+- **Can [Perform Action]**
+	- Move
+		- Forward
+		- Backward
+		- Right
+		- Left
 ## Actions
 | Name      | Energy Use | Description                                                      | Variables         |
 | --------- | ---------- | ---------------------------------------------------------------- | ----------------- |
@@ -22,9 +39,11 @@ When the logic calls an “Action” Code Block, the [[Editable Objects]] will p
 | Rotate    | -          | the object stands in place and rotate in the specified direction | Left, Right       |
 | Push/Pull | -          | Object Specific, see [[Golems]]                                  | Push, Pull        |
 | Chop      | -          | Object Specific, see [[Golems]]                                  | -                 |
-| Change    | -          | Object Specific, see [[Golems]]                                  |                   |
+| Change    | -          | Object Specific, see [[Golems]]                                  | -                 |
 
 ## Object Implementations
+The table below shows what actions can (or need) to be executed on what objects. Visit the object's pages to read about the specific implementations of such functions.
+
 | Object                           | Push/Pull | Chop | Place | Change |
 | -------------------------------- | --------- | ---- | ----- | ------ |
 | [[Golems]]                       | X         |      |       | X      |
