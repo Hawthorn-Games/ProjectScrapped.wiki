@@ -1,13 +1,22 @@
 # Description
 "Log Transporters" are gameplay elements that the player can use to create conveyor lines, useul for maximing the Log output of the [[Lumbermill]].
 - When [[Trees]] are chopped in a tile that is adjacent to a Log Transporter, [[Logs]] will automatically appear on the Log Transporter and will start moving towards the [[Lumbermill]] Input. 
-- 
+- When a Log Transporter receives [[Logs]], it looks for another connected Log Transporter to pass the [[Logs]] to. If it finds one, the [[Logs]] are trasported to the other Log Transporter and the cycle is repeated.  
+- When a line of connected Log Transporters is formed, a single Log can be automatically transported through a long stretch of the puzzle
+![straightTransporter|700](https://user-images.githubusercontent.com/60530605/110039140-b5670400-7d38-11eb-8ef3-fd52fe709d34.gif)
+![angledTransporter|650](https://user-images.githubusercontent.com/60530605/110039176-c283f300-7d38-11eb-9a5c-a6260941515a.gif)
+
 ## Details
 | Parameter           | Value   |
 | ------------------- | ------- |
 | Size                | 1m x 1m |
 | Block other objects | Yes     |
+
 ## Function Implementation
 | Function  | Implementation  |
 | --------- | --------------- |
 | Push/Pull | Usual Behaviour |
+
+# Other Features
+## Dynamic Mesh
+- The Log Transporters are a single Blueprint with a mesh that updates automatically depending on which sides are connected to another Log Transporter

@@ -39,7 +39,8 @@ Level Design guides, puzzle mechanics and objects, levels and other related elem
 - [[Geometry Holes (ex Teleporters)]]  
 - [[Trees]]  
 - [[Logs]] 
-- [[Log Transporters]]  
+- [[Log Transporters]] 
+- [[Log Intakes]] 
 # Other Mechanics
 Miscellanea stuff, ideas for extensions and so on
 - [[Developer Messages]]  
