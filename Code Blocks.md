@@ -36,7 +36,7 @@ When the logic calls an “Action” Code Block, the [[Editable Objects]] will p
 | --------- | ---------- | ---------------------------------------------------------------- | ----------------- |
 | Wait      | -          | The object doesn't do anything for this call                     | -                 |
 | Move      | -          | The object moves in a straight line the specified direction      | Forward, Backward |
-| Rotate    | -          | the object stands in place and rotate in the specified direction | Left, Right       |
+| Rotate    | -          | The object stands in place and rotate in the specified direction | Left, Right       |
 | Push/Pull | -          | Object Specific, see [[Golems]]                                  | Push, Pull        |
 | Chop      | -          | Object Specific, see [[Golems]]                                  | -                 |
 | Change    | -          | Object Specific, see [[Golems]]                                  | -                 |

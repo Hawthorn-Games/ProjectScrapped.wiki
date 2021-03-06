@@ -21,26 +21,28 @@ The pages below describe everything related to the Engine Mode and Core Mechanic
 	- [[Editable Objects]]  
 	- [[Gaining Access to an Editable Object]] 
 	- [[Golems]]  
+# Puzzle Design
+Below are the page dedicated to the puzzle design and all the puzzle elements in the game
+- [[Puzzle Design]]  
+	 - [[Doors and Buttons]]  
+	- [[WheelBarrows (ex Data Holes)]]  
+	- [[Pillars]]  
+	- [[Geometry Holes (ex Teleporters)]]  
+	- [[Trees]]  
+	- [[Logs]] 
+	- [[Log Transporters]] 
+	- [[Log Intakes]] 
 # Level Design
-Level Design guides, puzzle mechanics and objects, levels and other related elements
+Level Design guides, levels and other related elements
 - [[Isometric Guidelines]]  
 - [[World Design]]  
-- [[Puzzle Design]]  
-- [[Area Connections]]  
-## Levels
-- [[Crossroads]]  
-- [[Village]]  
-- [[Woods]]  
-- [[Lumbermill]]
-## Puzzle Elements
-- [[Doors and Buttons]]  
-- [[WheelBarrows (ex Data Holes)]]  
-- [[Pillars]]  
-- [[Geometry Holes (ex Teleporters)]]  
-- [[Trees]]  
-- [[Logs]] 
-- [[Log Transporters]] 
-- [[Log Intakes]] 
+- [[Area Connections]]
+- [[Doors 2.0]]  
+- Levels
+	- [[Crossroads]]  
+	- [[Village]]  
+	- [[Woods]]  
+	- [[Lumbermill]]
 # Other Mechanics
 Miscellanea stuff, ideas for extensions and so on
 - [[Developer Messages]]  

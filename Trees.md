@@ -1,5 +1,5 @@
 # Description
-Trees are a gameplay object that the [[Golems]] can chop in order to produce Logs. 
+Trees are a gameplay object that the [[Golems]] can chop in order to produce [[Logs]]. 
 ## Details
 | Parameter           | Value   |
 | ------------------- | ------- |
@@ -8,4 +8,4 @@ Trees are a gameplay object that the [[Golems]] can chop in order to produce Log
 ## Functions implementation
 | Function | Implementation                                                                                                                                                                                                                   |
 | -------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Chop     | When a tree is chopped, two things can happen: if the tree is next to [[Log Transporters]], a [[Logs]] will appear on the transporter. If no transporters are close, the [[Logs]] will appear as a physical object on the ground |
+| Chop     | When a tree is chopped, two things can happen: if the tree is next to [[Log Transporters]], [[Logs]] will appear on the transporter. If no transporters are close, the [[Logs]] will appear as a physical object on the ground |
