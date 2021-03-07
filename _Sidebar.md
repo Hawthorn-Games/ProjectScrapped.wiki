@@ -17,24 +17,27 @@
 	- [[Editable Objects]]  
 	- [[Gaining Access to an Editable Object]] 
 	- [[Golems]]  
+# Puzzle Design
+- [[Puzzle Infrastructure]]  
+- Puzzle Elements
+	 - [[Doors and Buttons]]  
+	- [[WheelBarrows (ex Data Holes)]]  
+	- [[Pillars]]  
+	- [[Geometry Holes (ex Teleporters)]]  
+	- [[Tree Stumps]]  
+	- [[Logs]] 
+	- [[Log Transporters]] 
+	- [[Log Intakes]] 
 # Level Design
 - [[Isometric Guidelines]]  
 - [[World Design]]  
-- [[Puzzle Infrastructure]]  
-- [[Area Connections]]  
-## Levels
-- [[Crossroads]]  
-- [[Village]]  
-- [[Woods]]  
-- [[Lumbermill]]
-## Puzzle Elements
-- [[Doors and Buttons]]  
-- [[WheelBarrows (ex Data Holes)]]  
-- [[Pillars]]  
-- [[Geometry Holes (ex Teleporters)]]  
-- [[Tree Stumps]]  
-- [[Logs]] 
-- [[Log Transporters]]  
+- [[Area Connections]]
+- [[Efficiency Doors]]  
+- Levels
+	- [[Crossroads]]  
+	- [[Village]]  
+	- [[Woods]]  
+	- [[Lumbermill]]
 # Other Mechanics
 - [[Developer Messages]]  
 - [[Archery]]  

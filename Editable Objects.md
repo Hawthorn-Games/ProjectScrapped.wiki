@@ -1,4 +1,4 @@
-# Description
+# Overview
 These are the objects that the player can access through their Chips and edit the logic of. 
  # Gameplay
  Every object's logice can be edited through the [[Engine Mode]] in two ways:
