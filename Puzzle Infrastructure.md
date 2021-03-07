@@ -1,6 +1,6 @@
 # General Design 
-Each puzzle area is distinct, separated from the others much like in the Portal games. The only difference is that these puzzles e
-## Efficiency
+Each puzzle area is distinct, separated from the others much like in the Portal games. The only difference is that these puzzles exist in the same "level" and don't require the player to progress linearly to find them.
+## Efficiency Score
 Solving a puzzle awards the player with an "Efficiency Score", calculated by how many Action [[Code Blocks]] are used in the [[Golems]] of that puzzle. The Efficiency Score of that puzzle is added to the total Efficiency Score that the player has accumulated so far A puzzle is considered "solved" differently, depending on wether it is in the [[Woods]] or in the [[Lumbermill]].
 - A puzzle in the [[Woods]] is considered complete when every button in the area is pressed.
 - A puzzle in the [[Lumbermill]] is considered complete when the player puts enough [[Logs]] in the [[Log Intakes]] present in that area

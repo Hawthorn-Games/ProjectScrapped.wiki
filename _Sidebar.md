@@ -32,7 +32,7 @@
 - [[WheelBarrows (ex Data Holes)]]  
 - [[Pillars]]  
 - [[Geometry Holes (ex Teleporters)]]  
-- [[Trees]]  
+- [[Tree Stumps]]  
 - [[Logs]] 
 - [[Log Transporters]]  
 # Other Mechanics

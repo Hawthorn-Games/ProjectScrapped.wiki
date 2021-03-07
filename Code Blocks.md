@@ -49,7 +49,7 @@ The table below shows what objects "accept" certain actions to be executed on th
 | -------------------------------- | --------- | ---- | ----- | ------ |
 | [[Golems]]                       | X         |      |       | X      |
 | [[Pillars]]                      | X         |      |       |        |
-| [[Trees]]                        |           | X    |       |        |
+| [[Tree Stumps]]                        |           | X    |       |        |
 | [[Log Transporters]]             | X         | X     | X     |        |
 | [[Logs]]                         | X         | X    |       |        |
 | [[WheelBarrows (ex Data Holes)]] | X         |      |       | X      |

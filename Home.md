@@ -29,7 +29,7 @@ Below are the page dedicated to the puzzle design and all the puzzle elements in
 	- [[WheelBarrows (ex Data Holes)]]  
 	- [[Pillars]]  
 	- [[Geometry Holes (ex Teleporters)]]  
-	- [[Trees]]  
+	- [[Tree Stumps]]  
 	- [[Logs]] 
 	- [[Log Transporters]] 
 	- [[Log Intakes]] 
