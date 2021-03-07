@@ -15,7 +15,7 @@ Golems belong to a specific colour, observable in their Lumberjack shirts. Every
 | ------------------- | ------ |
 | Size                | 1 x 1m |
 | Block other objects | Yes    | 
-## Available Code Blocks
+## Available [[Code Blocks]]
 These are the [[Code Blocks]] available to the Golems when editing their logic, along with their implementation. For the entire list, see [[Code Blocks]].
 
 | Code Block | Implementation                                                                                                                              |

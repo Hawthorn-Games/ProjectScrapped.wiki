@@ -15,7 +15,7 @@ We are switching to an holistic "[[Engine Mode]]", from which the player can ope
 # Reference
 [Dreams (PS4)](https://www.youtube.com/watch?v=2PEKbFi-aWo&t=298s) (Opening Chips displays their internal logic)  
 [Glitchspace](https://www.youtube.com/watch?v=YVHuoW42c_E) (Opening Chips displays their internal logic)  
-[Rabbids Coding](https://www.youtube.com/watch?v=0SpiiPRYjWo&t=1484s) (Code Blocks that are arranged to give commands to objects)  
-[Scratch](https://scratch.mit.edu/projects/editor/?tutorial=getStarted) (Engine with Code Blocks that can be arranged to give commands)  
+[Rabbids Coding](https://www.youtube.com/watch?v=0SpiiPRYjWo&t=1484s) ([[Code Blocks]] that are arranged to give commands to objects)  
+[Scratch](https://scratch.mit.edu/projects/editor/?tutorial=getStarted) (Engine with [[Code Blocks]] that can be arranged to give commands)  
 # Extentions Ideas
 - When the player imparts a new action to [[Golems]], a UI overlay is displayed on the ground that previews their entire programming
