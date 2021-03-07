@@ -1,5 +1,7 @@
-# Description
+# Overview
 Closed doors are the current placeholder goal for the player in each puzzle. These doors only open when all the buttons in the room are pressed.
+
+![image|600](https://user-images.githubusercontent.com/60530605/110259000-56ee8f80-7f9d-11eb-8bfa-b58f63f09748.png)
 
 For more details on puzzle design visit the [[Puzzle Infrastructure]] page.
 # Gameplay

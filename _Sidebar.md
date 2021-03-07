@@ -5,7 +5,7 @@
 - [[Bug Reporting]]  
 - [[Feedback]]  
 # Characters
-- [[Player Character]]  
+- [[Inley]]  
 	- [[Player Movement]]    
 	- [[Player Interaction]]  
 - [[Non Player Characters]]  

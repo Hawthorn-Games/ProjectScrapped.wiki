@@ -8,13 +8,13 @@ Visit any of these pages for general info about the game or the development proc
 - [[Feedback]]  
 # Characters
 Visit any of these pages if you're interested in learning about how character work, including the Player Controller and the NPCs
-- [[Player Character]]  
+- [[Inley]]  
 	- [[Player Movement]]    
 	- [[Player Interaction]]  
 - [[Non Player Characters]]  
 	- [[Dialogue System]]  
 # Main Mechanic
-The pages below describe everything related to the Engine Mode and Core Mechanic, including the Code Blocks present and the way they work
+The pages below describe everything related to the Engine Mode and Core Mechanic, including the Code Blocks and the way they work
 - [[Engine Mode]]  
 - [[Logic Editing]]  
 	- [[Code Blocks]]  

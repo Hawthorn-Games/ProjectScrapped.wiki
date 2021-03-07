@@ -1,4 +1,3 @@
-
 # Goals
 - Implement a way for the character to travel between the [[Levels]], seamlessly
 # Needs

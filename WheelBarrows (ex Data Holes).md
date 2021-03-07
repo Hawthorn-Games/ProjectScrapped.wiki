@@ -1,6 +1,12 @@
-# Description
+# Overview
+An object that allows [[Golems]] to use the "Change" [[Code Blocks]].
+
+![image|600](https://user-images.githubusercontent.com/60530605/110258975-2f97c280-7f9d-11eb-9b95-943bfb4c401c.png)
+
+![image|600](https://user-images.githubusercontent.com/60530605/110258961-1727a800-7f9d-11eb-93f4-76da8976bf8f.png)
+
 # Gameplay
-An object that allows [[Golems]] to use the "Change" [[Code Blocks]]. Wheelbarrows are of a specific colour and the [[Golems]]' colour always changes to the one of the Wheelbarrow.
+Wheelbarrows are placed around the level by designers to create more depth in the way the player solves puzzles. They are of a specific color, set by the designers. When [[Golems]] are in front of a Wheelbarrow, they can use the "Change" [[Code Blocks]] to change their color to the one of the Wheelbarrow.
 ## Details
 | Parameter           | Value   |
 | ------------------- | ------- |

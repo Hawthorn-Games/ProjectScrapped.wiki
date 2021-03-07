@@ -1,4 +1,4 @@
-# Description
+# Overview
 The Lumbermill is the final area of the Vertical Slice, just after the [[Woods]]. 
 # Gameplay
 # Notes

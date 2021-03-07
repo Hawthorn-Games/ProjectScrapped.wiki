@@ -11,4 +11,6 @@ The camera is placed in a top down view, angled 45° around the character on the
 - The player can enter [[Engine Mode]] by pressing the Engine Mode Key, this will allow them to use the [[Logic Editing]] mechanic
 - The player is able to attack using the [[Archery]] system  
 ## Inley's Expressions
-Inley's face is a texture painted on top of her head. The designers should be able to switch between textures. 
+Inley's face is a texture painted on top of her head. This will allow us to "switch" her face depending on the situation. This will mostly be useful in the [[Dialogue System]] and in cutscenes.
+
+![image|700](https://user-images.githubusercontent.com/60530605/110259089-cd8b8d00-7f9d-11eb-8998-89a2eb069648.png)

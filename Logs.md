@@ -1,4 +1,4 @@
-# Description
+# Overview
 The ultimate goal of the [[Golems]]	in the [[Lumbermill]] is to chop [[Tree Stumps]] to gain Logs and bring them to the [[Lumbermill]]'s walls, either by hand or by placing/moving [[Log Transporters]].
 # Gameplay
 A log spawns when [[Tree Stumps]] are chopped by [[Golems]].

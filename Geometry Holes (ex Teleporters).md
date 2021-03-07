@@ -1,5 +1,7 @@
-# Description
-The developers of the game being so incompetent, they carelessly placed the floor without the dignity of making sure every bit of geometry was consistent. Now the game is littered with holes on the floor that send anything that falls in them in a perpetual dive. That is until its position is reset by int overflowing the Y coordinate, ending up at the top of the map falling down towards the level again.
+# Overview
+These are literal holes on the ground left by the ""developers"" of Project Scrapped. When an object falls through these holes that object will clip through the map and start falling down the level, eventually overflowing the Y axis and spawning back at the top.
+They are a "bug" that the player can use to teleport [[Golems]] and other objects.
+
 # Gameplay
 
 The Holes function as follows:
@@ -7,11 +9,11 @@ The Holes function as follows:
 - That object is teleported to another location (depending on the object)
 - The object can be seen falling from the sky onto the floor again in the specified location
 ## Positions
-The table below shows what objects can fall in the Geometry Holes, and where they're teleported
+The table below shows what objects can fall in the Geometry Holes and where they're teleported
 
 | Object               | Position                       |
 | -------------------- | ------------------------------ |
-| [[Player Character]] | Right next to the hole         |
+| [[Inley]] | Right next to the hole         |
 | [[Golems]]           | Original position in the level |
 | [[Pillars]]          | Original position in the level |
 ## Details
@@ -20,7 +22,7 @@ The table below shows what objects can fall in the Geometry Holes, and where the
 | Size                | Variable:1m x 1m, 2m x 2m |
 | Block other objects | No                        |
 # Constraints
-- No Gameplay Object can fall on top of another Gameplay Object. This needs to be considered: if for example any one of the [[Golems]] falls into a Geometry Hole but their original position is now obstructed with another Golem or Pillar, the Golem should search for a tile right next to the original one until it finds one that is empty
+- No Gameplay Object can fall on top of another Gameplay Object. This needs to be considered: if for example any one of the [[Golems]] falls into a Geometry Hole but their original position is now obstructed by another Golem or Pillar, the Golem should search for a tile right next to the original one until it finds one that is empty
 # Reference
 ## Pokemon
 ![Pokemon_Hole](https://i.imgur.com/OEYIM8S.gif)

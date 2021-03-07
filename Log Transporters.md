@@ -1,4 +1,4 @@
-# Description
+# Overview
 "Log Transporters" are gameplay elements that the player can use to create conveyor lines, useul for maximing the Log output of the [[Lumbermill]].
 # Gameplay
 - When [[Tree Stumps]] are chopped in a tile that is adjacent to a Log Transporter, [[Logs]] will automatically appear on the Log Transporter

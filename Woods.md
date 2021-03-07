@@ -1,4 +1,4 @@
-# Description
+# Overview
 The Woods are an intermediary area that connects the [[Village]] to the [[Lumbermill]] and the player will travel through the Woods in an attempt to reach the latter.
 ![image](https://user-images.githubusercontent.com/60530605/110221454-3d2d4980-7ec4-11eb-96bf-a41a2a1f215c.png)
 # Gameplay
