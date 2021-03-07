@@ -1,5 +1,5 @@
 # Description
-Closed doors to open and surpass are the current placeholder goal for the player in each puzzle. These doors only open when all the buttons in the room are pressed.
+Closed doors are the current placeholder goal for the player in each puzzle. These doors only open when all the buttons in the room are pressed.
 
 For more details on puzzle design visit the [[Puzzle Design]] page.
 # Gameplay

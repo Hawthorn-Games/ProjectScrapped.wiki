@@ -38,17 +38,18 @@ When the logic calls an “Action” Code Block, the [[Editable Objects]] will p
 | Move      | -          | The object moves in a straight line the specified direction      | Forward, Backward |
 | Rotate    | -          | The object stands in place and rotate in the specified direction | Left, Right       |
 | Push/Pull | -          | Object Specific, see [[Golems]]                                  | Push, Pull        |
-| Chop      | -          | Object Specific, see [[Golems]]                                  | -                 |
-| Change    | -          | Object Specific, see [[Golems]]                                  | -                 |
+| Hit       | -          | Object Specific, see [[Golems]]                                  | -                 |
+| Place     | -          | Object Specific, see [[Golems]]                                  | -                 |
+| Change Color    | -          | Object Specific, see [[Golems]]                                  | -                 |
 
-## Object Implementations
-The table below shows what actions can (or need) to be executed on what objects. Visit the object's pages to read about the specific implementations of such functions.
+### Object Implementations
+The table below shows what objects "accept" certain actions to be executed on them. Visit the object's pages to read about the specific implementations of such functions.
 
-| Object                           | Push/Pull | Chop | Place | Change |
+| Object                           | Push/Pull | Hit | Place | Change Color |
 | -------------------------------- | --------- | ---- | ----- | ------ |
 | [[Golems]]                       | X         |      |       | X      |
 | [[Pillars]]                      | X         |      |       |        |
 | [[Trees]]                        |           | X    |       |        |
-| [[Log Transporters]]             | X         |      | X     |        |
+| [[Log Transporters]]             | X         | X     | X     |        |
 | [[Logs]]                         | X         | X    |       |        |
 | [[WheelBarrows (ex Data Holes)]] | X         |      |       | X      |

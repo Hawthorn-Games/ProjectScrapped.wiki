@@ -15,25 +15,30 @@ Golems belong to a specific colour, observable in their Lumberjack shirts. Every
 | ------------------- | ------ |
 | Size                | 1 x 1m |
 | Block other objects | Yes    | 
-## Available [[Code Blocks]]
+## Available Code Blocks
 These are the [[Code Blocks]] available to the Golems when editing their logic, along with their implementation. For the entire list, see [[Code Blocks]].
 
-| Code Block | Implementation                                                                                                                              |
-| ---------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
-| Move       | Usual Behaviour                                                                                                                             |
-| Rotate     | Usual Behaviour                                                                                                                             |
-| Push       | If an object that is pushable is in front of the golem, the golem will punch it. The object will move by 1 exact meter away from the golem. |
-| Pull       | The golem moves backward by 1 meter, if an object that is pushable is in front of the golem, the golem will drag the object with him.       |
-| Chop       | The golem performs a strong swing, hitting whatever is in front itself                                                                      |
-| Change     | The golem changes its color to the one of the object in front of itself                                                                                                                                            |
+| Code Block   | Implementation                                                                                                                              |
+| ------------ | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Move         | Usual Behaviour                                                                                                                             |
+| Rotate       | Usual Behaviour                                                                                                                             |
+| Push         | If an object that is pushable is in front of the golem, the golem will punch it. The object will move by 1 exact meter away from the golem. |
+| Pull         | The golem moves backward by 1 meter, if an object that is pushable is in front of the golem, the golem will drag the object with him.       |
+| Hit          | The golem performs a strong swing with its axe, hitting anything in front itself                                                                      |
+| Place        | A [[Log Transporters]] spawns in front of the Golem                                                                                         |
+| Change Color | The golem changes its color to the one of the object in front of itself                                                                     |
 
 ## Function Implementation
 These are the ways in which the object reacts when the following actions are performed on it
 
-| Function | Implementation                                                                                                     |
-| -------- | ------------------------------------------------------------------------------------------------------------------ |
-| Push     | Usual Behaviour                                                                                                    |
-| Pull     | Usual Behaviour                                                                                                    |
-| Change   | When a golem uses the action "Change" on another golem, they exchange their shirt basically swapping their colours |
+| Function     | Implementation                                                                                                           |
+| ------------ | ------------------------------------------------------------------------------------------------------------------------ |
+| Push         | Usual Behaviour                                                                                                          |
+| Pull         | Usual Behaviour                                                                                                          |
+| Change Color | When a golem uses the action "Change Color" on another golem, they exchange their shirt basically swapping their colours |
+## Visual references
+### Golem using the "Place" node
+![GolemPlaceAction](https://user-images.githubusercontent.com/60530605/110246025-c93f7f80-7f5d-11eb-83d9-06b193e975de.gif)
+
 # Extention Ideas
 - Golems could go "rogue" in specific situations and start attacking the player in classic top-down action dynamics

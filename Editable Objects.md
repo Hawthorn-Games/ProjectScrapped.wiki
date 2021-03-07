@@ -6,12 +6,3 @@ These are the objects that the player can access through their Chips and edit th
  - By clicking on the object instance in the scene, this will edit only that instance and not the entire class
  
 Each Editable Object has an “Energy Meter”, the amount of Energy used increases every time a [[Code Blocks]] are added to the Editable Object’s Chip. The more energy the object is using, the slower it will be in executing it’s code. The Energy used can’t go over a certain amount, when that happens the player won’t be able to add any more [[Code Blocks]] to that Editable Object.
-# Types
-[[Golems]]
-
-Associated Elements:  
-[[Code Blocks]]
-
-Associated features:  
-[[Player Interaction]]  
-[[Logic Editing]]

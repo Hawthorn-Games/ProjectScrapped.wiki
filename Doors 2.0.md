@@ -1,8 +1,9 @@
 # Goals
-- To close the hardest puzzles behind "skill checks"
-- To funnel exploration towards the intended areas
-- To encourage the player to be efficient in their programming
+- Close the hardest puzzles behind "skill checks"
+- Funnel exploration towards the intended areas
+- Encourage the player to be efficient in their programming
 # Needs
+
 # Constraints
 - Should be easy for the designers to set these doors up. Ideally, they can be dragged in from the asset folder and all the designer needs to do is specify the required Efficiency Level in the apposite field in the Details tab. 
 # Features

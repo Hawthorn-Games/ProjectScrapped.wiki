@@ -21,6 +21,7 @@
 | Function  | Implementation  |
 | --------- | --------------- |
 | Push/Pull | Usual Behaviour |
+| Hit       | The Log Transporter disappears in a puff of smoke                |
 
 # Other Features
 ## Dynamic Mesh
