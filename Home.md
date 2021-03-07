@@ -23,7 +23,8 @@ The pages below describe everything related to the Engine Mode and Core Mechanic
 	- [[Golems]]  
 # Puzzle Design
 Below are the page dedicated to the puzzle design and all the puzzle elements in the game
-- [[Puzzle Design]]  
+- [[Puzzle Infrastructure]]  
+- Puzzle Elements
 	 - [[Doors and Buttons]]  
 	- [[WheelBarrows (ex Data Holes)]]  
 	- [[Pillars]]  
@@ -37,7 +38,7 @@ Level Design guides, levels and other related elements
 - [[Isometric Guidelines]]  
 - [[World Design]]  
 - [[Area Connections]]
-- [[Doors 2.0]]  
+- [[Efficiency Doors]]  
 - Levels
 	- [[Crossroads]]  
 	- [[Village]]  

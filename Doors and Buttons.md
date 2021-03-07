@@ -1,7 +1,7 @@
 # Description
 Closed doors are the current placeholder goal for the player in each puzzle. These doors only open when all the buttons in the room are pressed.
 
-For more details on puzzle design visit the [[Puzzle Design]] page.
+For more details on puzzle design visit the [[Puzzle Infrastructure]] page.
 # Gameplay
 Each puzzle room is distinct and clearly divided from the others, much like in Portal.
 - In each room, a closed door prevents the player from making progress.

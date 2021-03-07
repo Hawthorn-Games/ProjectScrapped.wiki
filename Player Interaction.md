@@ -10,7 +10,7 @@ The player can approach an object in the world and press the Interaction Key (se
 | ------------------------- | ------------------------- | ----------------- |
 | [[Non Player Characters]] | Start [[Dialogue System]] |                   |
 | [[Editable Objects]]      | Start [[Logic Editing]]   | (Outdated design) |
-| [[Doors 2.0]]             | Try to open Door          |                   |
+| [[Efficiency Doors]]             | Try to open Door          |                   |
 | [[Developer Messages]]    | Read message              | Non priority                  |
 # Constraints
 - The object thas is currently selected needs to be clear. How does the player select what they want, if many interactable objects are close to each other?

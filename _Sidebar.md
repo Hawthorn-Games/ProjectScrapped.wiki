@@ -20,7 +20,7 @@
 # Level Design
 - [[Isometric Guidelines]]  
 - [[World Design]]  
-- [[Puzzle Design]]  
+- [[Puzzle Infrastructure]]  
 - [[Area Connections]]  
 ## Levels
 - [[Crossroads]]  
