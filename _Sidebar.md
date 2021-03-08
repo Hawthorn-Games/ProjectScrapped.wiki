@@ -20,7 +20,7 @@
 # Puzzle Design
 - [[Puzzle Infrastructure]]  
 - Puzzle Elements
-	 - [[Doors and Buttons]]  
+	 - [[Buttons]]  
 	- [[WheelBarrows (ex Data Holes)]]  
 	- [[Pillars]]  
 	- [[Geometry Holes (ex Teleporters)]]  

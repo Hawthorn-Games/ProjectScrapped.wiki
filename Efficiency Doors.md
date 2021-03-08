@@ -3,13 +3,18 @@
 - Funnel exploration towards the intended areas
 - Encourage the player to be efficient in their programming
 # Needs
+The player can use the [[Player Interaction]] mechanic on these doors. Depending on their Efficiency Score (see [[Puzzle Infrastructure]]), two things will happen:
+- If the player doesn't have the required Efficiency Score a message is displayed, telling the player that they need to raise their score before being able to open the door
+- If the player's Efficiency Score is high enough the door simply opens
 
+The Efficiency Score required by the door can be easily modified by the designers using the Details Tab.
+## Details
+| Parameter           | Value                                                 |
+| ------------------- | ----------------------------------------------------- |
+| Size                | 1m wide x 2m tall (Normal), 4m wide x 4m tall (Large) |
+| Block other objects | Yes                                                      |
 # Constraints
 - Should be easy for the designers to set these doors up. Ideally, they can be dragged in from the asset folder and all the designer needs to do is specify the required Efficiency Level in the apposite field in the Details tab. 
-# Features
-## A Features (Required)
-- The player can use the [[Player Interaction]] mechanic on these doors
-## B Features (Desired)
 # Reference
 ## Super Mario 64
 In Super Mario 64 most levels are locked behind specific doors that require the player to collect Stars in order to open them. This encourages (and sometimes forces) the player to collect more Stars in previous levels before moving forward to new areas. If the player tries to open a door before collecting the required Stars, a message warns them about the requirement.

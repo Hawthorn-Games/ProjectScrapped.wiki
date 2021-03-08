@@ -22,3 +22,4 @@ We are switching to an holistic "[[Engine Mode]]", from which the player can ope
 [Scratch](https://scratch.mit.edu/projects/editor/?tutorial=getStarted) (Engine with [[Code Blocks]] that can be arranged to give commands)  
 # Extentions Ideas
 - When the player imparts a new action to [[Golems]], a UI overlay is displayed on the ground that previews their entire programming
+- The player can save snippets of codes that they created as their own [[Code Blocks]] for later re-use

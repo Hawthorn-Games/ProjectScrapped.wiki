@@ -25,7 +25,7 @@ The pages below describe everything related to the Engine Mode and Core Mechanic
 Below are the page dedicated to the puzzle design and all the puzzle elements in the game
 - [[Puzzle Infrastructure]]  
 - Puzzle Elements
-	 - [[Doors and Buttons]]  
+	 - [[Buttons]]  
 	- [[WheelBarrows (ex Data Holes)]]  
 	- [[Pillars]]  
 	- [[Geometry Holes (ex Teleporters)]]  
