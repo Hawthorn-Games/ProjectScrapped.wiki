@@ -1,6 +1,5 @@
 # Bug Reporting Template
-## Title
-Type - Build Number
+## [Version] [Severity] [Tags] Title
 ### Description
 A detailed description of the bug
 ### Steps to Reproduce
