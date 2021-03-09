@@ -2,6 +2,10 @@
 - Close the hardest puzzles behind "skill checks"
 - Funnel exploration towards the intended areas
 - Encourage the player to be efficient in their programming
+
+![DoorLocked|500](https://user-images.githubusercontent.com/60530605/110516670-cd0c0700-8101-11eb-8453-d611d9e91d48.png)
+![DoorOpen|500](https://user-images.githubusercontent.com/60530605/110516696-d72e0580-8101-11eb-9d84-090ad540b00a.png)
+
 # Needs
 The player can use the [[Player Interaction]] mechanic on these doors. Depending on their Efficiency Score (see [[Puzzle Infrastructure]]), two things will happen:
 - If the player doesn't have the required Efficiency Score a message is displayed, telling the player that they need to raise their score before being able to open the door
