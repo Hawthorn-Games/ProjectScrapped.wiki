@@ -5,7 +5,6 @@ The Woods are an intermediary area that connects the [[Village]] to the [[Lumber
 Puzzles will be first shown to the player in the Woods. This area will act as a tutorial for the main mechanic and as introduction to the gameplay elements like [[Golems]], which will then be properly expanded in the more elaborated [[Lumbermill]] puzzles.
 ## Puzzles
 ### Overview
-
 | ID  | Name        |
 | --- | ----------- |
 | 1   | Simple Move |
