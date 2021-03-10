@@ -35,7 +35,6 @@ Below are the page dedicated to the puzzle design and all the puzzle elements in
 	- [[Log Intakes]] 
 # Level Design
 Level Design guides, levels and other related elements
-- [[Isometric Guidelines]]  
 - [[World Design]]  
 - [[Area Connections]]
 - [[Efficiency Doors]]  

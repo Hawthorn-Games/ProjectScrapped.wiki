@@ -29,7 +29,6 @@
 	- [[Log Transporters]] 
 	- [[Log Intakes]] 
 # Level Design
-- [[Isometric Guidelines]]  
 - [[World Design]]  
 - [[Area Connections]]
 - [[Efficiency Doors]]  
