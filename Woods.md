@@ -17,3 +17,13 @@ Puzzles will be first shown to the player in the Woods. This area will act as a 
 | 8   |             |
 
 ### 1. Simple Move
+
+
+# Characters
+## Test
+- Location:
+- Purpose
+
+| ID  | Dialogue |  Mood   | 
+| --- | -------- | --- |
+| 1   |          |     |
