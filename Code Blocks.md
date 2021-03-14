@@ -9,14 +9,17 @@ Code Blocks are the nodes that the player can use to reprogram the behaviour of 
 | Name     | Energy Use | Description                                                                                                                       | Variables                                              |
 | -------- | ---------- | --------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------ |
 | For Loop | -          | The player can insert other Code Blocks inside a For Loop to repeat them for the number of times specified in the For Loop itself | Repeats (Open Input)                                   |
-| If/Else  | -          | The player can choose whether to run code inside an If block, depending on wethere the statement is true or false                 | Facing [Object], Can [Perform Action] |
+| If/Else  | -          | The player can choose whether to run code inside an If block, depending on wethere the statement is true or false                 | Facing [Tag], Above [Object], Can [Perform Action] |
 ### If/Else specifics
 - **Facing [Tag]**
 	- Empty Space
 	- Pushable/Pullable
 	- Hittable
 	- Placeable
-	- Colored (Golems, Wheelbarrows)
+	- Color (Golems, Wheelbarrows)
+- **Above [Object]**
+	- Empty Space
+	- Button 
 - **Can [Perform Action]**
 	- Move
 		- Forward
