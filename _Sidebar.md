@@ -10,7 +10,7 @@
 	- [[Player Interaction]]  
 - [[Non Player Characters]]  
 	- [[Dialogue System]]  
-# Main Mechanic
+# Engine Mode
 - [[Engine Mode]]  
 - [[Logic Editing]]  
 	- [[Code Blocks]]  

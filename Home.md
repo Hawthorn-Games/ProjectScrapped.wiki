@@ -13,7 +13,7 @@ Visit any of these pages if you're interested in learning about how character wo
 	- [[Player Interaction]]  
 - [[Non Player Characters]]  
 	- [[Dialogue System]]  
-# Main Mechanic
+# Engine Mode
 The pages below describe everything related to the Engine Mode and Core Mechanic, including the Code Blocks and the way they work
 - [[Engine Mode]]  
 - [[Logic Editing]]  
