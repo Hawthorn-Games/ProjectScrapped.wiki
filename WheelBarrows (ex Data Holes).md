@@ -16,10 +16,11 @@ Wheelbarrows are placed around the level by designers to create more depth in th
 ## Function Implementation
 These are the ways in which the object reacts when the following actions are performed on it
 
-| Function | Implementation                                     |
-| -------- | -------------------------------------------------- |
-| Push     | Usual Behaviour                                    |
-| Pull     | Usual Behaviour                                    |
+| Function | Implementation                                                                                                    |
+| -------- | ----------------------------------------------------------------------------------------------------------------- |
+| Push     | Usual Behaviour                                                                                                   |
+| Pull     | Usual Behaviour                                                                                                   |
+| Grab     | Usual Behaviour                                                                                                                  |
 | Change   | The Wheelbarrow changes the colour of the [[Golems]] that interact with it to the color of the Wheelbarrow itself |
 
 # Extension Ideas

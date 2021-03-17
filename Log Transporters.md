@@ -20,10 +20,11 @@
 | Block other objects | Yes     |
 
 ## Function Implementation
-| Function  | Implementation  |
-| --------- | --------------- |
-| Push/Pull | Usual Behaviour |
-| Hit       | The Log Transporter disappears in a puff of smoke                |
+| Function  | Implementation                                    |
+| --------- | ------------------------------------------------- |
+| Push/Pull | Usual Behaviour                                   |
+| Hit       | The Log Transporter disappears in a puff of smoke |
+| Grab      | Usual Behaviour                                                  |
 
 # Other Features
 ## Dynamic Mesh

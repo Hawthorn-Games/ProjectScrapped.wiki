@@ -24,7 +24,9 @@ These are the [[Code Blocks]] available to the Golems when editing their logic, 
 | Rotate       | Usual Behaviour                                                                                                                             |
 | Push         | If an object that is pushable is in front of the golem, the golem will punch it. The object will move by 1 exact meter away from the golem. |
 | Pull         | The golem moves backward by 1 meter, if an object that is pushable is in front of the golem, the golem will drag the object with him.       |
-| Hit          | The golem performs a strong swing with its axe, hitting anything in front itself                                                                      |
+| Grab         | The golem grabs any object that is in front of it and locks it into its arms.                                                               |
+| Release      | If the golem is grabbing an object, the object is release                                                                                                                                            |
+| Hit          | The golem performs a strong swing with its axe, hitting anything in front itself                                                            |
 | Place        | A [[Log Transporters]] spawns in front of the Golem                                                                                         |
 | Change Color | The golem changes its color to the one of the object in front of itself                                                                     |
 
@@ -35,6 +37,7 @@ These are the ways in which the object reacts when the following actions are per
 | ------------ | ------------------------------------------------------------------------------------------------------------------------ |
 | Push         | Usual Behaviour                                                                                                          |
 | Pull         | Usual Behaviour                                                                                                          |
+| Grab         | When a golem is grabbed by another Golem, the Golem that is being grabbed can't perform any other action until it is released                                                                                                                         |
 | Change Color | When a golem uses the action "Change Color" on another golem, they exchange their shirt basically swapping their colours |
 ## Visual references
 ### Golem using the "Place" node

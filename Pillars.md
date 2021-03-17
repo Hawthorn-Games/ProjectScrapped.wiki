@@ -15,3 +15,4 @@ The table below describes how this object reacts when an action is used on it
 | Function  | Implementation  |
 | --------- | --------------- |
 | Push/Pull | Usual Behaviour |
+| Grab      | Usual Behaviour |

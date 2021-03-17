@@ -27,24 +27,25 @@ Code Blocks are the nodes that the player can use to reprogram the behaviour of 
 		- Right
 		- Left
 ## Actions
-| Name      | Energy Use | Description                                                      | Variables         |
-| --------- | ---------- | ---------------------------------------------------------------- | ----------------- |
-| Wait      | -          | The object doesn't do anything for this call                     | -                 |
-| Move      | -          | The object moves in a straight line the specified direction      | Forward, Backward |
-| Rotate    | -          | The object stands in place and rotate in the specified direction | Left, Right       |
-| Push/Pull | -          | Object Specific, see [[Golems]]                                  | Push, Pull        |
-| Hit       | -          | Object Specific, see [[Golems]]                                  | -                 |
-| Place     | -          | Object Specific, see [[Golems]]                                  | -                 |
-| Change Color    | -          | Object Specific, see [[Golems]]                                  | -                 |
+| Name         | Energy Use | Description                                                      | Variables         |
+| ------------ | ---------- | ---------------------------------------------------------------- | ----------------- |
+| Wait         | -          | The object doesn't do anything for this call                     | -                 |
+| Move         | -          | The object moves in a straight line the specified direction      | Forward, Backward |
+| Rotate       | -          | The object stands in place and rotate in the specified direction | Left, Right       |
+| Push/Pull    | -          | Object Specific, see [[Golems]]                                  | Push, Pull        |
+| Grab/Release         | -          | Object Specific, see [[Golems]]                                  | -                 |
+| Hit          | -          | Object Specific, see [[Golems]]                                  | -                 |
+| Place        | -          | Object Specific, see [[Golems]]                                  | -                 |
+| Change Color | -          | Object Specific, see [[Golems]]                                  | -                 |
 
 ### Object Implementations
 The table below shows what objects "accept" certain actions to be executed on them. Visit the object's pages to read about the specific implementations of such functions.
 
-| Object                           | Push/Pull | Hit | Place | Change Color |
-| -------------------------------- | --------- | ---- | ----- | ------ |
-| [[Golems]]                       | X         |      |       | X      |
-| [[Pillars]]                      | X         |      |       |        |
-| [[Tree Stumps]]                        |           | X    |       |        |
-| [[Log Transporters]]             | X         | X     | X     |        |
-| [[Logs]]                         | X         | X    |       |        |
-| [[WheelBarrows (ex Data Holes)]] | X         |      |       | X      |
+| Object                           | Grab | Push/Pull | Hit | Place | Change Color |
+| -------------------------------- | ---- | --------- | --- | ----- | ------------ |
+| [[Golems]]                       | X    | X         |     |       | X            |
+| [[Pillars]]                      | X    | X         |     |       |              |
+| [[Tree Stumps]]                  |      |           | X   |       |              |
+| [[Log Transporters]]             | X    | X         | X   | X     |              |
+| [[Logs]]                         | X    | X         | X   |       |              |
+| [[WheelBarrows (ex Data Holes)]] | X    | X         |     |       | X            |

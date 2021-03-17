@@ -1,1 +1,2 @@
-Messages left around by the developers of the game. The player can approach and read these by using the [[Player Interaction]] mechanic.
+# Overview
+Messages left around by the developers of the game. The player can approach and read these by using the [[Player Interaction]] mechanic. Reading a Developer Message is much like starting Dialogue with a character using the [[Dialogue System]]

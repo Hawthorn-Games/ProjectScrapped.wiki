@@ -11,4 +11,5 @@ A log spawns when [[Tree Stumps]] are chopped by [[Golems]].
 | Function  | Implementation                                                                                                                                                                                   |
 | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | Push/Pull | Usual Behaviour. If pushed against [[Log Transporters]], the Log will appear on the Log transporter it has been pushed against. If pushed against [[Log Intakes]], the Log will be dropped in it |
-| Hit      | The Log disappears in a puff of white smoke                                                                                                                                                      |
+| Grab      | Usual Behaviour. If pushed against [[Log Transporters]], the Log will appear on the Log transporter it has been pushed against. If pushed against [[Log Intakes]], the Log will be dropped in it |
+| Hit       | The Log disappears in a puff of white smoke                                                                                                                                                      |
