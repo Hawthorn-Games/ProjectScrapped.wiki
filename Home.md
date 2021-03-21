@@ -20,6 +20,7 @@ The pages below describe everything related to the Engine Mode and Core Mechanic
 	- [[Code Blocks]]  
 	- [[Editable Objects]]  
 	- [[Gaining Access to an Editable Object]] 
+	- [[Gaining Access to Code Blocks]]
 	- [[Golems]]  
 # Puzzle Design
 Below are the page dedicated to the puzzle design and all the puzzle elements in the game

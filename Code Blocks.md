@@ -9,9 +9,9 @@ Code Blocks are the nodes that the player can use to reprogram the behaviour of 
 | Name     | Energy Use | Description                                                                                                                       | Variables                                              |
 | -------- | ---------- | --------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------ |
 | For Loop | -          | The player can insert other Code Blocks inside a For Loop to repeat them for the number of times specified in the For Loop itself | Repeats (Open Input)                                   |
-| If/Else  | -          | The player can choose whether to run code inside an If block, depending on wethere the statement is true or false                 | Facing [Tag], Above [Object], Can [Perform Action] |
+| If/Else  | -          | The player can choose whether to run code inside an If block, depending on wethere the statement is true or false                 | Facing [Tag], Next To [Tag], Above [Object], Can [Perform Action] |
 ### If/Else specifics
-- **Facing [Tag]**
+- **Facing/NextTo [Tag]**
 	- Empty Space
 	- Pushable/Pullable
 	- Hittable
@@ -33,7 +33,7 @@ Code Blocks are the nodes that the player can use to reprogram the behaviour of 
 | Move         | -          | The object moves in a straight line the specified direction      | Forward, Backward |
 | Rotate       | -          | The object stands in place and rotate in the specified direction | Left, Right       |
 | Push/Pull    | -          | Object Specific, see [[Golems]]                                  | Push, Pull        |
-| Grab/Release         | -          | Object Specific, see [[Golems]]                                  | -                 |
+| Grab/Release | -          | Object Specific, see [[Golems]]                                  | -                 |
 | Hit          | -          | Object Specific, see [[Golems]]                                  | -                 |
 | Place        | -          | Object Specific, see [[Golems]]                                  | -                 |
 | Change Color | -          | Object Specific, see [[Golems]]                                  | -                 |
