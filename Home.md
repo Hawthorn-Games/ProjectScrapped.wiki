@@ -43,6 +43,14 @@ Level Design guides, levels and other related elements
 	- [[Village]]  
 	- [[Woods]]  
 	- [[Lumbermill]]
+# Tutorial
+Everything that is needed to know for the design & implementation of the tutorial
+- [[Research]]
+- [[Tutorial Design]]
+	- [[Tutorial Start]]
+	- Stage 2
+	- Stage 3
+	- Tutorial Finish
 # Other Mechanics
 Miscellanea stuff, ideas for extensions and so on
 - [[Developer Messages]]  
