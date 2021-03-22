@@ -16,7 +16,7 @@ The dialogue box will simply appear above the character's head showing the entir
 ![Dialogue_Tertiary_Mockup|800](https://user-images.githubusercontent.com/60530605/109397832-b2cb6f80-7930-11eb-8b37-685a584ab926.png)
 
 # Constraints
-- Should be easy for the designers to set up dialogue, character names and portraits
+- Should be easy for the designers to set up dialogue, character names, portraits, facial imags, animations and objectives from the puzzle manager
 # Features
 ## A Features (Required)
 ### Basic integration
@@ -36,6 +36,23 @@ The dialogue box will simply appear above the character's head showing the entir
 - The player can jump to the end of the phrase by pressing the Interaction Key
 ### Animation
 - Insteand of just popping up, the dialogue box enters the screen with an animation. It can slide from the bottom or the side of the screen, for example.
+
+
+## Improvements
+### Animation
+- For improved player feedback the NPC should also perform animations depending on their mood and dialogue shown on each of the dialogue lines. This should be opened up to the designers
+### Face Image
+- The face image of the NPC changing depending on the dialogue line should be opened up to the designers for them to use.
+### Puzzle State Specific Dialogue
+- The dialogue shown on a character should depend on the current state of the puzzle (Complete: Incomplete) to provide more feedback to the player regarding the completion of puzzles. An NPC's dialogue at the start of the puzzle should indicate the reason for completion, and after the puzzle should indicate congratulations to the player and let them know the world state has changed.
+### NPC Pathing
+- After a puzzle is complete an NPC should be able to walk from point a to point b respective to their reason for being in the puzzle area (e.g NPC is trying to get accross a bridge, so after puzzle completion they should move accross the bridge.)
+### Dialogue Skipping 
+- The dialogue line should not be skipped if it is not finished, instead it should just speed up to reach the end sooner. The dialogue should also be skipped by pressing F and there should be no exit button for the dialogue
+### Writing Speed Increased
+- The speed of the writing appearing should be increased
+### Camera zoom in 
+- The rotation of the camera should not change when zooming in.
 ## Reference
 ### Full Dialogue System
 [Hades](https://youtu.be/-2b7GGWNz54?t=643) (Minute 10:43)
