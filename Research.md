@@ -14,22 +14,23 @@ This will serve as a collation of research into tutorialisation and how to creat
 
 ## Tutorials That Don't Talk Down To You - Context Sensitive Design - Extra Credits
 ### Main Point
-This video delves into context sensitive design, in which the tutorial is custom tailored to each player through only occuring when and if the players need it. Fo example, if a player is constantly dying then a tutorial should appear to help them out, rather than front loading a tutorial and having the player forget the information.
+This video delves into context sensitive design, in which the tutorial is custom tailored to each player through only occuring when and if the players need it. For example, if a player is constantly dying then a tutorial should appear to help them out, rather than front loading a tutorial and having the player forget the information.
 
 ### Uses in our Game
-This is very complicated to do, let alone get right. Especially for systems driven games, having to account for every variable is time consuming and possibly not even within scop. But we can implement various elements into our onboarding to help out players.
+This is very complicated to do, let alone get right. Especially for systems driven games, having to account for every variable is time consuming and possibly not even within scope. But we can implement various elements into our onboarding to help out players.
 
 By setting a timer on each puzzle and having a popup appear, or NPC have a unique dialogue line that occurs to help the player out whenever they are stuck would be incredibly helpful to certain players that might need it. Below is a list of areas that could benefit from context sensitive design:
--Puzzle Time
--Amount of times a puzzle has reset
--Not having enough Nodes for a specific puzzle
--Player trying to access Golems not within the puzzle
--Every element in the game (When data holes are introduced, multi-golem editing etc)
+
+- Puzzle Time
+- Amount of times a puzzle has reset
+- Not having enough Nodes for a specific puzzle
+- Player trying to access Golems not within the puzzle
+- Every element in the game (When data holes are introduced, multi-golem editing etc)
 
 ## The New Player Experience - Hooks, Tutorials, Rewards - Extra Credits
 This vide primarily consolidated and reinforces all of the information from the previous two videos above.
 
-The one key difference is the point about the reward. The tutorial will naturally be the dip in the interest curve directly after the hook, and thats okay. But then the player must be greatly rewarded for making it through. The two types of rewards ar detailed below.
+The one key difference is the point about the reward. The tutorial will naturally be the dip in the interest curve directly after the hook, and thats okay. But then the player must be greatly rewarded for making it through. The two types of rewards are detailed below.
 
 | Point of Advice                        | Takeaways                                                                                                                               | Uses in our Game                                                                                                                                                                                                             | Requirements                                                                                                                                                                                         |
 | -------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

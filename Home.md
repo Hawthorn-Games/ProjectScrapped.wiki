@@ -48,9 +48,7 @@ Everything that is needed to know for the design & implementation of the tutoria
 - [[Research]]
 - [[Tutorial Design]]
 	- [[Tutorial Start]]
-	- Stage 2
-	- Stage 3
-	- Tutorial Finish
+	- 
 # Other Mechanics
 Miscellanea stuff, ideas for extensions and so on
 - [[Developer Messages]]  
