@@ -1,5 +1,6 @@
 # Tutorial Puzzle 2
-
+The second tutorial puzzle builds on top of the previous puzzle. Once the player arrives in the new puzzle zone the player will be required to access a Golems logic chip and edit it's broken logic after testing it and seeing where it goes wrong. Then placing the right chip in the right place to fix their logic before moving on. This will help consolidate knowledge that the player can edit pre-programmed Golems logic and that they can use the play and stop button functionality to test Golems behaviour before moving on.
 # Tutorial Flow
+![Tutorial_Puzzle2|1000](https://user-images.githubusercontent.com/66440295/112323801-061fac00-8caa-11eb-9825-52d52739c419.png)
 
 # StoryBoard
