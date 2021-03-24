@@ -3,5 +3,8 @@ The second tutorial puzzle builds on top of the previous puzzle. Once the player
 # Tutorial Flow
 ![Tutorial_Puzzle2|1000](https://user-images.githubusercontent.com/66440295/112324319-91993d00-8caa-11eb-8ec6-d392bbd0c4d0.png)
 
-
+# Puzzle
+![image](https://user-images.githubusercontent.com/66440295/112370636-89a2c280-8cd5-11eb-8f10-a8121180eeac.png)
+Black Line: Indicates original Pre-programmed path
+Green Line: Indicates new path the player must code
 # StoryBoard

@@ -29,7 +29,7 @@ This will start at the beginning of the Demo, just after the player has loaded i
 	- Efficiency Score
 	- Doors Require Scores to Open
 
-First Puzzle - Player merely needs to move the charecter around, move the camera in edit mode and then access a Golems chip in edit mode, be shown it's chip is pre-programmed, and press play.
+First Puzzle - Player merely needs to move the charecter around, move the camera in edit mode and then access a Golems chip in edit mode, be shown it's chip is pre-programmed, and press play. While the player isn't necessarily coding the Golems, this puzzle is framed towards teaching the mindset and use of the mechanic within the world itself. That being that each action in a Golems chip is executed sequentially, one after each other, not all at once, which might be a common assumption for new players.
 
 Second Puzzle - Player needs to access a different colour of golem, and then play the logic to see where it is going wrong. Then access edit mode, press stop and use the Drag and Drop functionality to move the correct action node - turn- to the correct spot so the Golem can reach the button.
 
@@ -52,6 +52,6 @@ This will primarily be used to teach looping behaviour such as FOR Loops and IF 
 ## Context Sensitive Design - Adaptive Hints
 This will detail all of the contextually sensitive hints and tips that we want to appear during gameplay to help tailor the tutorial to the specific players experience and to  make it as onobtrusive as possible for the player and to give them an opt out. These will appear during gameplay when certain conditions are met to try and encourage the player to try something different or approache the puzzle in a different perspective through a hint popup that will appear either on the right of the screen or spatially from the object that it is referencing. These hints will appear as little UI popups containing text and a small image of the character giving the hint framed with a UI element background to make the text readable.
 
-| Adaptive Hint | Conditions To Be Met (Context) | Hint Text | Popup Location |
-| ------------- | ------------------------------ | --------- | -------------- |
-|               |                                |           |                |
+| Adaptive Hint | Conditions To Be Met (Context) | Hint Text | Puzzle ID | Popup Location |
+| ------------- | ------------------------------ | --------- | --------- | -------------- |
+|               |                                |           |           |                |
