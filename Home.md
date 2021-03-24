@@ -51,8 +51,6 @@ Everything that is needed to know for the design & implementation of the tutoria
 	- [[Tutorial Puzzle 1]]
 	- [[Tutorial Puzzle 2]]
 	- [[Tutorial Puzzle 3]]
-	- [[Tutorial Puzzle 4]]
-	- [[Tutorial Puzzle 5]]
 # Other Mechanics
 Miscellanea stuff, ideas for extensions and so on
 - [[Developer Messages]]  
