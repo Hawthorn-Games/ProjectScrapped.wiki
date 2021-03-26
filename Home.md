@@ -24,8 +24,8 @@ The pages below describe everything related to the Engine Mode and Core Mechanic
 	- [[Golems]]  
 # Puzzle Design
 Below are the page dedicated to the puzzle design and all the puzzle elements in the game
+- [[Puzzle Research]]
 - [[Puzzle Infrastructure]]  
-- Puzzle Elements
 	 - [[Buttons]]  
 	- [[WheelBarrows (ex Data Holes)]]  
 	- [[Pillars]]  
@@ -36,18 +36,18 @@ Below are the page dedicated to the puzzle design and all the puzzle elements in
 	- [[Log Intakes]] 
 # Level Design
 Level Design guides, levels and other related elements
-- [[World Design]]  
+- [[World Design]] 
+ 	- [[Crossroads]]  
+	- [[Village]]  
+	- [[Woods]]  
+	- [[Lumbermill]] 
 - [[Area Connections]]
 - [[Efficiency Doors]]  
 - [[Environmental Interactions]]
-- Levels
-	- [[Crossroads]]  
-	- [[Village]]  
-	- [[Woods]]  
-	- [[Lumbermill]]
+
 # Tutorial
 Everything that is needed to know for the design & implementation of the tutorial
-- [[Research]]
+- [[Tutorial Research]]
 - [[Tutorial Design]]
 	- [[Tutorial Puzzle 1]]
 	- [[Tutorial Puzzle 2]]
