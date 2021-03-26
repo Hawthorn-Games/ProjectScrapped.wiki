@@ -24,7 +24,7 @@ The pages below describe everything related to the Engine Mode and Core Mechanic
 	- [[Golems]]  
 # Puzzle Design
 Below are the page dedicated to the puzzle design and all the puzzle elements in the game
-- [[Puzzle Research]]
+- [[Puzzle Design Research]]
 - [[Puzzle Infrastructure]]  
 	 - [[Buttons]]  
 	- [[WheelBarrows (ex Data Holes)]]  
