@@ -39,11 +39,19 @@ Level Design guides, levels and other related elements
 - [[World Design]]  
 - [[Area Connections]]
 - [[Efficiency Doors]]  
+- [[Environmental Interactions]]
 - Levels
 	- [[Crossroads]]  
 	- [[Village]]  
 	- [[Woods]]  
 	- [[Lumbermill]]
+# Tutorial
+Everything that is needed to know for the design & implementation of the tutorial
+- [[Research]]
+- [[Tutorial Design]]
+	- [[Tutorial Puzzle 1]]
+	- [[Tutorial Puzzle 2]]
+	- [[Tutorial Puzzle 3]]
 # Other Mechanics
 Miscellanea stuff, ideas for extensions and so on
 - [[Developer Messages]]  
