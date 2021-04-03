@@ -5,4 +5,5 @@ This page includes a list of ideas for environment interactions to include in ou
 | Object Name | Desctiption                                                                                        | Extra Notes                      |
 | ----------- | -------------------------------------------------------------------------------------------------- | -------------------------------- |
 | Shortcut    | An object that the player can interact with to create shortcuts by sliding it down elevated places | Can only be interacted with once |
-| Campfire    | A campfire that the player can turn on and off                                                                                         |                                  |
+| Campfire    | The player can turn the fire on and off                                                            |                                  |
+| Brazier     | The player can turn the fire on and off                                                            |                                  |

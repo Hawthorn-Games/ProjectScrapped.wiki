@@ -1,5 +1,8 @@
 # Overview
 This page serves as a guideline for the creation of puzzles as described in the [[Puzzle Infrastructure]] and using the puzzle elements.
+# Rabbids Coding
+- Puzzles in Rabbids Coding are incredibly basic in layout and require the player to build very simple logic. The puzzle in the image below is the fourth one before the end of the game and simply teaches the player to check for conditions instead of doing actions every time using if statement. 
+![image|900](https://user-images.githubusercontent.com/60530605/112668657-add9dd00-8e56-11eb-8c0e-079d5841beef.png)
 # [What Makes a Good Puzzle? - YouTube](https://www.youtube.com/watch?v=zsjC6fa_YBg)
 | Point of Advice                        | Takeaways                                                                                                                                                                                                              | Uses within our Game                                                                                                                | Requirements                                                                                                                             |
 | -------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
