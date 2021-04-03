@@ -19,7 +19,6 @@
 	- [[Golems]]  
 # Puzzle Design
 - [[Puzzle Infrastructure]]  
-- Puzzle Elements
 	 - [[Buttons]]  
 	- [[WheelBarrows (ex Data Holes)]]  
 	- [[Pillars]]  
@@ -29,14 +28,19 @@
 	- [[Log Transporters]] 
 	- [[Log Intakes]] 
 # Level Design
-- [[World Design]]  
-- [[Area Connections]]
-- [[Efficiency Doors]]  
-- Levels
+- [[World Design]] 
 	- [[Crossroads]]  
 	- [[Village]]  
 	- [[Woods]]  
-	- [[Lumbermill]]
+	- [[Lumbermill]] 
+- [[Area Connections]]
+- [[Efficiency Doors]]  
+# Tutorial
+- [[Tutorial Research]]
+- [[Tutorial Design]]
+	- [[Tutorial Puzzle 1]]
+	- [[Tutorial Puzzle 2]]
+	- [[Tutorial Puzzle 3]]
 # Other Mechanics
 - [[Developer Messages]]  
 - [[Archery]]  
