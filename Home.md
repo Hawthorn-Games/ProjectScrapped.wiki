@@ -52,6 +52,7 @@ Everything that is needed to know for the design & implementation of the tutoria
 	- [[Tutorial Puzzle 1]]
 	- [[Tutorial Puzzle 2]]
 	- [[Tutorial Puzzle 3]]
+- [[Adaptive Hint System]]
 # Other Mechanics
 Miscellanea stuff, ideas for extensions and so on
 - [[Developer Messages]]  
