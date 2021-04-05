@@ -21,12 +21,13 @@ The pages below describe everything related to the Engine Mode and Core Mechanic
 	- [[Editable Objects]]  
 	- [[Gaining Access to an Editable Object]] 
 	- [[Gaining Access to Code Blocks]]
-	- [[Golems]]  
 # Puzzle Design
 Below are the page dedicated to the puzzle design and all the puzzle elements in the game
 - [[Puzzle Design Research]]
 - [[Puzzle Infrastructure]]  
-	 - [[Buttons]]  
+	- [[Golems]]
+		- [[Restoring Golems]]
+	- [[Buttons]]  
 	- [[WheelBarrows (ex Data Holes)]]  
 	- [[Pillars]]  
 	- [[Geometry Holes (ex Teleporters)]]  
@@ -34,8 +35,6 @@ Below are the page dedicated to the puzzle design and all the puzzle elements in
 	- [[Logs]] 
 	- [[Log Transporters]] 
 	- [[Log Intakes]] 
-- Other Puzzle Mechanics
-	- [[Restoring Golems]]
 # Level Design
 Level Design guides, levels and other related elements
 - [[World Design]] 
