@@ -42,7 +42,7 @@ Level Design guides, levels and other related elements
 	- [[Woods]]  
 	- [[Lumbermill]] 
 - [[Area Connections]]
-- [[Efficiency Doors]]  
+- [[Challenge Doors]]  
 - [[Environmental Interactions]]
 
 # Tutorial

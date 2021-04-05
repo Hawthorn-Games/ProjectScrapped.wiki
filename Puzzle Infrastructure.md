@@ -5,7 +5,7 @@ Solving a puzzle awards the player with an "Efficiency Score", calculated by how
 - A puzzle in the [[Woods]] is considered complete when every button in the area is pressed.
 - A puzzle in the [[Lumbermill]] is considered complete when the player puts enough [[Logs]] in the [[Log Intakes]] present in that area
 
-[[Efficiency Doors]] open once the player's efficiency score has reached a certain amount!
+[[Challenge Doors]] open once the player's efficiency score has reached a certain amount!
 
 # Reference
 [Opus Magnum](https://www.youtube.com/watch?v=Uj689znjxpg) (Open-Ended puzzle design where the player turns inputs and manipulates them into different outputs in the most efficient way possible)

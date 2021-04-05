@@ -34,13 +34,14 @@
 	- [[Woods]]  
 	- [[Lumbermill]] 
 - [[Area Connections]]
-- [[Efficiency Doors]]  
+- [[Challenge Doors]]  
 # Tutorial
 - [[Tutorial Research]]
 - [[Tutorial Design]]
 	- [[Tutorial Puzzle 1]]
 	- [[Tutorial Puzzle 2]]
 	- [[Tutorial Puzzle 3]]
+- [[Adaptive Hint System]]
 # Other Mechanics
 - [[Developer Messages]]  
 - [[Archery]]  
