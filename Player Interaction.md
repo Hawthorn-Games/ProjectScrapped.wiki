@@ -15,7 +15,8 @@ The player can approach an object in the world and press the Interaction Key (se
 - The object thas is currently selected needs to be clear. How does the player select what they want, if many interactable objects are close to each other?
 # Features
 ## A Features (Required)
-
+- A popup informs the player when an interaction is possible
 ## B Features (Desired)
 # Reference
-[Divinity: Original Sin II](https://www.youtube.com/watch?v=faMmAGy0ma0)
+## World to the West
+<iframe width="560" height="315" src="https://www.youtube.com/embed/e1olgt39Jjs?start=60" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>

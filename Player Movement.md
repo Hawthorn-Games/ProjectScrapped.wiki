@@ -12,5 +12,8 @@ Isometric movement with the keyboard will need to be tested, as moving in an iso
 - The player is also able to move the character by clicking on the ground with the cursor defined in “[[Player Interaction]]” (Cut after testing, as it only created confusion)
 - The player’s character accelerates and decelerates over time instead of snapping into max speed
 # Reference
-[Tunic](https://www.youtube.com/watch?v=vpNIDQ2NifE&t=80s)  
-[The Legend Of Zelda: Link’s Awakening](https://www.youtube.com/watch?v=9iTQCA7FxEQ)
+## Tunic
+<iframe width="560" height="315" src="https://www.youtube.com/embed/vpNIDQ2NifE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+## The Legend Of Zelda: Link’s Awakening
+<iframe width="560" height="315" src="https://www.youtube.com/embed/9iTQCA7FxEQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>

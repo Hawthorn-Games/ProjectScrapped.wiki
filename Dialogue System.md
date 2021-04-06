@@ -36,10 +36,6 @@ The dialogue box will simply appear above the character's head showing the entir
 - The player can jump to the end of the phrase by pressing the Interaction Key
 ### Animation
 - Insteand of just popping up, the dialogue box enters the screen with an animation. It can slide from the bottom or the side of the screen, for example.
-
-
-## Improvements
-### Animation
 - For improved player feedback the NPC should also perform animations depending on their mood and dialogue shown on each of the dialogue lines. This should be opened up to the designers
 ### Face Image
 - The face image of the NPC changing depending on the dialogue line should be opened up to the designers for them to use.
@@ -49,12 +45,11 @@ The dialogue box will simply appear above the character's head showing the entir
 - After a puzzle is complete an NPC should be able to walk from point a to point b respective to their reason for being in the puzzle area (e.g NPC is trying to get accross a bridge, so after puzzle completion they should move accross the bridge.)
 ### Dialogue Skipping 
 - The dialogue line should not be skipped if it is not finished, instead it should just speed up to reach the end sooner. The dialogue should also be skipped by pressing F and there should be no exit button for the dialogue
-### Writing Speed Increased
-- The speed of the writing appearing should be increased
-### Camera zoom in 
-- The rotation of the camera should not change when zooming in.
-## Reference
-### Full Dialogue System
-[Hades](https://youtu.be/-2b7GGWNz54?t=643) (Minute 10:43)
-### Tertiary NPCs Dialogue System
-[World to the West](https://www.youtube.com/watch?v=e1olgt39Jjs&list=PLGKJJhcJXlNwcSxUD972UZSaYJ8R62RRd) (Minute 1:03)
+# Reference
+## Full Dialogue System
+### Hades
+<iframe width="560" height="315" src="https://www.youtube.com/embed/-2b7GGWNz54?start=643" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+## Tertiary NPCs Dialogue System
+### World To The West
+<iframe width="560" height="315" src="https://www.youtube.com/embed/e1olgt39Jjs?start=3" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>

@@ -5,7 +5,7 @@
 - Improve the UX by allowing the player an holistic approach to [[Logic Editing]]
 # Needs
 ## Initial Design
-The player can enter "Engine Mode" by pressing the Engine Mode Key on the keyboard, specified in the [[Control Scheme]] page. In this mode the player will get access to an **heavily** simplified version of a Game Engine User Interface, where they will able to perform various actions depending on context from accessing the main menu to logic editing.
+The player can enter "Engine Mode" by pressing the Engine Mode Key on the keyboard, specified in the [[Control Scheme]] page. In this mode the player will get access to an simplified version of a Game Engine User Interface, where they will able to perform various actions depending on context from accessing the main menu to logic editing.
 # Features
 ## A Features (Required)
 ### [[Logic Editing]]
