@@ -7,7 +7,7 @@ In this page is collected all major feedback given to us from mentors, players a
 - The [[Logic Editing]] process could be made more dynamic and immediate. How can we "require one less step" from the player? 
 - A mentor thought they had to look at the shadow of [[Golems]] to predict where they were and where they would move next. Another player reported of not understanding which tile [[Golems]] were standing on and one of the reasons, among others, was their shadow obstructing the grid. 
 ## Miscellanea
-- The learning curve in the first playable was too steep, the difficulty jumps between [[Puzzle Infrastructure]] were perceived as too large  
+- The learning curve in the first playable was too steep, the difficulty jumps between [[Puzzle Design]] were perceived as too large  
 - A player traced a connection between our game's puzzle structure and Portal, referring to the puzzle being [[Buttons]] oriented.
 - A player expressed appreciation towards the camera angle but raised concerns about its practicality in a puzzle game. "I was confused as [[Golems]] moved and the camera angle didn't help in the correct reading of what was going on"
 # v0.1.4.0 (Pre-Alpha)

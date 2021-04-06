@@ -7,7 +7,7 @@
 ![DoorOpen|500](https://user-images.githubusercontent.com/60530605/110516696-d72e0580-8101-11eb-9d84-090ad540b00a.png)
 
 # Needs
-The player can use the [[Player Interaction]] mechanic on these doors. Depending on their Efficiency Score (see [[Puzzle Infrastructure]]), two things will happen:
+The player can use the [[Player Interaction]] mechanic on these doors. Depending on their Efficiency Score (see [[Puzzle Design]]), two things will happen:
 - If the player doesn't have the required Efficiency Score a message is displayed, telling the player that they need to raise their score before being able to open the door
 - If the player's Efficiency Score is high enough the door simply opens
 

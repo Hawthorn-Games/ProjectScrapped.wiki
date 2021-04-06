@@ -21,8 +21,8 @@
 	- [[Gaining Access to a new Code Block]] 
 	- [[Editable Objects]] 
 # Puzzle Design
-- [[Puzzle Design Research]]
-- [[Puzzle Infrastructure]]  
+- [[Puzzle Research]]
+- [[Puzzle Design]]  
 	- [[Golems]]
 		- [[Restoring Golems]]
 	- [[Buttons]]  

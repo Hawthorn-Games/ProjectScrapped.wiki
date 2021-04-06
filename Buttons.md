@@ -7,7 +7,7 @@ The [[Woods]] are full of these ancient mechanisms and the inhabitants of the [[
 # Gameplay
 Buttons are placed in the level by the designers to create puzzles. In each "puzzle" in the [[Woods]] one or more buttons are present, the goal of the puzzle is to press every button using as little [[Code Blocks]] as possible.
 
-When every button in the area is pressed the puzzle is considered "Solved", awarding Efficiency Points to the player. See [[Puzzle Infrastructure]] for more details.
+When every button in the area is pressed the puzzle is considered "Solved", awarding Efficiency Points to the player. See [[Puzzle Design]] for more details.
 ## Button Details
 | Parameter           | Value   |
 | ------------------- | ------- |

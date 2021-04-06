@@ -18,7 +18,7 @@
 	- [[Gaining Access to a new Code Block]] 
 	- [[Golems]]  
 # Puzzle Design
-- [[Puzzle Infrastructure]]  
+- [[Puzzle Design]]  
 	 - [[Buttons]]  
 	- [[WheelBarrows]]  
 	- [[Pillars]]  
