@@ -11,6 +11,9 @@ Solving a puzzle awards the player with a Grade (S, A, B or C). The Grade is giv
 
 After the puzzle is completed, the player will receive a certain amount of "Efficiency Score" depending on their Grade: the higher the grade, the more Efficiency Score they receive. The Efficiency Score of that puzzle is added to the total Efficiency Score that the player has accumulated so far.
 
+![image|350](https://user-images.githubusercontent.com/60530605/113751774-2d439800-9704-11eb-940c-77af4902cbf2.png)
+
+
 The player can then use the Efficiency Score to open [[Challenge Doors]].
 
 # Reference

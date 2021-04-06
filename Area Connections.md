@@ -1,5 +1,5 @@
 # Goals
-- Implement a way for the character to travel between the Levels, seamlessly
+- Implement a way for the character to travel between different Areas
 # Needs
 Suggested solution: doors will connect different areas. When the player walks inside a door that is connected to another area the screen goes black. After loading the next area the black screen will fade to the game view again and an animation plays with the character walking out of the respective door.
 # Constraints

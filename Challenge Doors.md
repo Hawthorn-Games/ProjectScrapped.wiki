@@ -9,9 +9,11 @@
 # Needs
 The player can use the [[Player Interaction]] mechanic on these doors. Depending on their Efficiency Score (see [[Puzzle Design]]), two things will happen:
 - If the player doesn't have the required Efficiency Score a message is displayed, telling the player that they need to raise their score before being able to open the door
-- If the player's Efficiency Score is high enough the door simply opens
+- If the player's Efficiency Score is high enough the door opens, removing the amount required to open the door from the total Efficiency Score of the player
 
-The Efficiency Score required by the door can be easily modified by the designers using the Details Tab.
+When the Player gets close to a Challenge Door a UI popup displays the Efficiency Score needed to open the Challenge Door.
+
+The Efficiency Score required by the door can be modified by the designers using the Details Tab on a door by door basis.
 ## Details
 | Parameter           | Value                                                 |
 | ------------------- | ----------------------------------------------------- |
