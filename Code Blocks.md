@@ -50,4 +50,4 @@ The table below shows what objects "accept" certain actions to be executed on th
 | [[Tree Stumps]]                  |      |           | X   |       |              |
 | [[Log Transporters]]             | X    | X         | X   | X     |              |
 | [[Logs]]                         | X    | X         | X   |       |              |
-| [[WheelBarrows (ex Data Holes)]] | X    | X         |     |       | X            |
+| [[WheelBarrows]] | X    | X         |     |       | X            |

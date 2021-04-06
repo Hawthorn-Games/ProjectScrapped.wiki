@@ -9,7 +9,7 @@ Now these golems sit still in the [[Lumbermill]], no longer able to audaciously 
 # Gameplay
 Golems are the primary gameplay element of the [[Lumbermill]] level. The player can access them using the [[Logic Editing|Logic Editing]] mechanic and give them commands to make them complete [[Puzzle Infrastructure]]. Along with [[Pillars]], Golems are the only object heavy enough to activate [[Buttons]].
 ## Golem Colours
-Golems belong to a specific colour, observable in their Lumberjack shirts. Every golem of the same colour will operate on the same logic, so when a blue Golem moves, every other blue Golem moves and so on. Golems can change colour when they interact with [[WheelBarrows (ex Data Holes)]].
+Golems belong to a specific colour, observable in their Lumberjack shirts. Every golem of the same colour will operate on the same logic, so when a blue Golem moves, every other blue Golem moves and so on. Golems can change colour when they interact with [[WheelBarrows]].
 ## Details
 | Parameter           | Value  |
 | ------------------- | ------ |

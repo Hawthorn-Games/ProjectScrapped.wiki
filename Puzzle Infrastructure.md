@@ -1,7 +1,9 @@
 # Overview
 Each puzzle area is distinct, separated from the others much like in the Portal games. The only difference is that these puzzles exist in the same "level" and don't require the player to progress linearly to find them.
-## Efficiency Score
-Solving a puzzle awards the player with an "Efficiency Score", calculated by how many Action [[Code Blocks]] are used in the [[Golems]] of that puzzle. The Efficiency Score of that puzzle is added to the total Efficiency Score that the player has accumulated so far. A puzzle is considered "solved" in various ways, depending on wether it is in the [[Woods]] or in the [[Lumbermill]]:
+## Puzzle Grades & Efficiency Score
+Solving a puzzle awards the player with a Grade, which can be either S, A, B or C. The Grade is given depending on how "efficient" the player has been in solving the puzzle by calculating what type of and how many Code Blocks were used, and how many cycles it the [[Golems]] to complete the Puzzle.
+![image](https://user-images.githubusercontent.com/60530605/113715040-f314cf00-96e0-11eb-9ac9-ab0c0e05d115.png)
+The Efficiency Score of that puzzle is added to the total Efficiency Score that the player has accumulated so far. A puzzle is considered "solved" in various ways, depending on wether it is in the [[Woods]] or in the [[Lumbermill]]:
 - A puzzle in the [[Woods]] is considered complete when every button in the area is pressed.
 - A puzzle in the [[Lumbermill]] is considered complete when the player puts enough [[Logs]] in the [[Log Intakes]] present in that area
 

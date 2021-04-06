@@ -1,5 +1,5 @@
 # Overview
-The Woods are an intermediary area that connects the [[Village]] to the [[Lumbermill]] and the player will travel through the Woods in an attempt to reach the latter.
+The Woods are an intermediary area that connects the [[Village]] to the [[Lumbermill]] and the player will travel through them in an attempt to reach the latter.
 ![image](https://user-images.githubusercontent.com/60530605/110221454-3d2d4980-7ec4-11eb-96bf-a41a2a1f215c.png)
 # Gameplay
 Puzzles will be first shown to the player in the Woods. This area will act as a tutorial for the main mechanic and as introduction to the gameplay elements like [[Golems]], which will then be properly expanded in the more elaborated [[Lumbermill]] puzzles.
@@ -27,11 +27,3 @@ Puzzles will be first shown to the player in the Woods. This area will act as a 
 | 18  | Holes in the ground     | ![image](https://user-images.githubusercontent.com/60530605/113475397-5f879800-946d-11eb-8321-b55e679eb021.png) | Western Mountains |
 | 19  | N/A                     | ![image](https://user-images.githubusercontent.com/60530605/113475423-8c3baf80-946d-11eb-9b0a-ff2fc810cbed.png) | Lower Ruins       |
 | 20  | The Final Puzzle        | ![image](https://user-images.githubusercontent.com/60530605/113475434-9eb5e900-946d-11eb-8d39-84380ced471d.png) | Upper Ruins       |
-# Characters
-## Test
-- Location:
-- Purpose
-
-| ID  | Dialogue |  Mood   | 
-| --- | -------- | --- |
-| 1   |          |     |
