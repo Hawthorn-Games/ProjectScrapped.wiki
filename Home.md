@@ -44,7 +44,6 @@ Level Design guides, levels and other related elements
 	- [[Lumbermill]] 
 - [[Area Connections]]
 - [[Challenge Doors]]  
-- [[Environmental Interactions]]
 
 # Tutorial
 Everything that is needed to know for the design & implementation of the tutorial

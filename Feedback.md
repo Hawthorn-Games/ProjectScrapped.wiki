@@ -10,3 +10,22 @@ In this page is collected all major feedback given to us from mentors, players a
 - The learning curve in the first playable was too steep, the difficulty jumps between [[Puzzle Infrastructure]] were perceived as too large  
 - A player traced a connection between our game's puzzle structure and Portal, referring to the puzzle being [[Buttons]] oriented.
 - A player expressed appreciation towards the camera angle but raised concerns about its practicality in a puzzle game. "I was confused as [[Golems]] moved and the camera angle didn't help in the correct reading of what was going on"
+# v0.1.4.0 (Pre-Alpha)
+- Scope down, there's no need to have the whole game planned out
+- Put care into the few puzzles that we already have 
+- Half an hour of gameplay, but new players don't have any idea of what they are doing
+- "I don't know if what I'm doing something wrong or this is broken"
+- [[Non Player Characters]] not reacting to puzzles being completed was weird for players
+- No feedback at all to what the player is doing
+- Its hard to understand what the update is for and no one used it
+- Its more of a puzzle game that uses concepts from programming rather than a game that wants to teach programming
+- If we focus on UX and don't add anything else we would be onto a winner
+- Check autonauts, as its similar to ours
+- Hyperluminal is willing to help us test iterations over UX
+- Telling the player what to do is not as powerful. There is "too much text" and less people can get into it the more text is required to play
+- Improve the context of actions
+- The reason why people would be playing our game is because they don't know what they're doing, so we need to help them understand what they're doing
+- Add a timer that tells the player how long is left until [[Golems]] make their next action
+- The states are confusing: you should either be in play mode or edit mode
+- Building content is easy, but getting the execution of ideas right is the hard part
+- No one cares about our 3 hour experience, if its crap. Better to have a 15 minute kickass game

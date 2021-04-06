@@ -27,9 +27,3 @@ Some pages in this wiki will be referring to keys generically, like "Interaction
 |     F      | Character has finished the sentence              | Next Line       |
 | Left Click | Anywhere, if character is speaking               | Finish sentence |
 | Left Click | Anywhere, if character has finished the sentence | Next Line       |
-
-# Logic Editing
-| Key | Condition | Result |
-| --- | --------- | ------ |
-|     |           |        |
-
