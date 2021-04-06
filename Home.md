@@ -19,7 +19,7 @@
 - [[Logic Editing]]  
 	- [[Code Blocks]]  
 	- [[Editable Objects]]  
-	- [[Gaining Access to an Editable Object]] 
+	- [[Gaining Access to a Code Block]] 
 	- [[Gaining Access to Code Blocks]]
 # Puzzle Design
 - [[Puzzle Design Research]]

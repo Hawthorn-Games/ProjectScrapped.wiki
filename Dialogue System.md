@@ -26,7 +26,7 @@ The dialogue box will simply appear above the character's head showing the entir
 ### Multi-Character Dialogue
 - Two character can be speaking to each other, meaning that the designers can change the portrait, the name and the voice of the character speaking without ending the dialogue by assigning an ID to the speaker. 
 ### Triggering Admin Access
-- The designers are able to trigger the unlocking of a new prefab when the dialogue ends (see [[Gaining Access to an Editable Object]]).
+- The designers are able to trigger the unlocking of a new prefab when the dialogue ends (see [[Gaining Access to a Code Block]]).
 ## B Features (Desired)
 ### Dynamic Camera
 - When dialogue starts the camera gently zooms in the two characters interacting. The camera then goes back to its original place when dialogue ends.

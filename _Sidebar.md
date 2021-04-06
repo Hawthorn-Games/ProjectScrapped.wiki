@@ -15,7 +15,7 @@
 - [[Logic Editing]]  
 	- [[Code Blocks]]  
 	- [[Editable Objects]]  
-	- [[Gaining Access to an Editable Object]] 
+	- [[Gaining Access to a Code Block]] 
 	- [[Golems]]  
 # Puzzle Design
 - [[Puzzle Infrastructure]]  
