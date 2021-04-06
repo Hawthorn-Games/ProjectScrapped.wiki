@@ -1,11 +1,9 @@
-# Notes
-Check out the [First Flayable Playthrough](https://www.youtube.com/watch?v=ESpHL-Bgc0g) for a first implementation of the Logic Editing mechanic!
 # Goals
 - Allow the player to solve gameplay scenarios by editing the behaviour of game objects in a way that replicates basic programming patterns. A successful system would encourage lateral thinking, an iterative process and a feeling of improvement and optimisation.
 - Create the feeling of “editing the game” through an engine interface
 # Needs
 ## Initial Design
-When the player interacts with [[Editable Objects]], a pop-up UI element displays the inside logic of the objects and on what rules they are currently operating on. The player can freely edit these rules by dragging [[Code Blocks]] from their inventory to the object’s interface and vice versa. An energy meter limits the amount of [[Code Blocks]] a certain object can have, this parameter is private to each object. The [[Code Blocks]] in the player’s inventory are automatically arranged and divided in sections. The [[Code Blocks]] in the object’s chip can be arranged by the player but they will only be “called” when they are connected to a form of input.
+When the player selects an [[Editable Objects]] from their inventory in [[Engine Mode]], a pop-up UI element displays the inside logic of the objects and on what rules they are currently operating on. The player can freely edit these rules by dragging [[Code Blocks]] from their inventory to the object’s interface and vice versa. An energy meter limits the amount of [[Code Blocks]] a certain object can have, this parameter is private to each object's class. The [[Code Blocks]] in the player’s inventory are automatically arranged and divided in sections. The [[Code Blocks]] in the object’s chip can be arranged by the player but they will always start from the top, following downwards.
 
 ![image|600](https://user-images.githubusercontent.com/60530605/110259039-843b3d80-7f9d-11eb-9d21-2bf09d6945ed.png)
 

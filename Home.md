@@ -1,3 +1,8 @@
+ Welcome! You are reading the Design Wiki of Project Scrapped, developed by Hawthorne Games!
+ 
+ You should know this wiki has been written before and during the production of our first prototype, meaning that:
+ - Some features might be different in the Prototype from how they are described in the Wiki pages
+ - Hawthorne Games being a team of 8 Students, every developer fully owns every feature individually and most documentation's purpose is to provide a framework
 # General 
 - [[Golden Page]]  
 - [[Control Scheme]]  
