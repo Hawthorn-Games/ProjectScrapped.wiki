@@ -27,7 +27,7 @@
 		- [[Restoring Golems]]
 	- [[Buttons]]  
 	- [[WheelBarrows]]  
-	- [[Pillars]]  
+	- [[Pushable Blocks]]  
 	- [[Geometry Holes]]  
 	- [[Tree Stumps]]  
 	- [[Logs]] 

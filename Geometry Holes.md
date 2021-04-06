@@ -15,7 +15,7 @@ The table below shows what objects can fall in the Geometry Holes and where they
 | -------------------- | ------------------------------ |
 | [[Inley]] | Right next to the hole         |
 | [[Golems]]           | Original position in the level |
-| [[Pillars]]          | Original position in the level |
+| [[Pushable Blocks]]          | Original position in the level |
 ## Details
 | Parameter           | Value                     |
 | ------------------- | ------------------------- |

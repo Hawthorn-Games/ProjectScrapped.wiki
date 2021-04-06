@@ -21,7 +21,7 @@
 - [[Puzzle Design]]  
 	 - [[Buttons]]  
 	- [[WheelBarrows]]  
-	- [[Pillars]]  
+	- [[Pushable Blocks]]  
 	- [[Geometry Holes]]  
 	- [[Tree Stumps]]  
 	- [[Logs]] 

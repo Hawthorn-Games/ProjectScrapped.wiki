@@ -46,7 +46,7 @@ The table below shows what objects "accept" certain actions to be executed on th
 | Object                           | Grab | Push/Pull | Hit | Place | Change Color |
 | -------------------------------- | ---- | --------- | --- | ----- | ------------ |
 | [[Golems]]                       | X    | X         |     |       | X            |
-| [[Pillars]]                      | X    | X         |     |       |              |
+| [[Pushable Blocks]]                      | X    | X         |     |       |              |
 | [[Tree Stumps]]                  |      |           | X   |       |              |
 | [[Log Transporters]]             | X    | X         | X   | X     |              |
 | [[Logs]]                         | X    | X         | X   |       |              |
