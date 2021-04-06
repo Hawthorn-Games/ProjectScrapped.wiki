@@ -6,18 +6,23 @@
 When the player selects an [[Editable Objects]] from their inventory in [[Engine Mode]], a pop-up UI element displays the inside logic of the objects and on what rules they are currently operating on. The player can freely edit these rules by dragging [[Code Blocks]] from their inventory to the object’s interface and vice versa. An energy meter limits the amount of [[Code Blocks]] a certain object can have, this parameter is private to each object's class. The [[Code Blocks]] in the player’s inventory are automatically arranged and divided in sections. The [[Code Blocks]] in the object’s chip can be arranged by the player but they will always start from the top, following downwards.
 
 ![image|600](https://user-images.githubusercontent.com/60530605/110259039-843b3d80-7f9d-11eb-9d21-2bf09d6945ed.png)
-
-## V0.1.1.0
-The [[Code Blocks]] will not need to be connected to any form of input, they will connect automatically as long as they are in the object's chip
-## V0.1.2.0
-We are switching to an holistic "[[Engine Mode]]", from which the player can open every object's chip. The player won't be interacting with objects directly anymore. 
 # Constraints
 - This is the foundational mechanic of the game and will drive the rest of development. This needs to "work" before many other processes start
 # Reference
-[Dreams (PS4)](https://www.youtube.com/watch?v=2PEKbFi-aWo&t=298s) (Opening Chips displays their internal logic)  
-[Glitchspace](https://www.youtube.com/watch?v=YVHuoW42c_E) (Opening Chips displays their internal logic)  
-[Rabbids Coding](https://www.youtube.com/watch?v=0SpiiPRYjWo&t=1484s) ([[Code Blocks]] that are arranged to give commands to objects)  
-[Scratch](https://scratch.mit.edu/projects/editor/?tutorial=getStarted) (Engine with [[Code Blocks]] that can be arranged to give commands)  
+## Opening Chips displays their internal logic
+### Dreams
+<iframe width="560" height="315" src="https://www.youtube.com/embed/2PEKbFi-aWo?start=289" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+### Glitchspace
+<iframe width="560" height="315" src="https://www.youtube.com/embed/YVHuoW42c_E" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+## [[Code Blocks]] that are arranged to give commands to objects
+### Rabbids Coding
+<iframe width="560" height="315" src="https://www.youtube.com/embed/0SpiiPRYjWo?start=1437" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+### Scratch
+ <iframe width="560" height="315" src="https://www.youtube.com/embed/1jHvXakt1qw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
 # Extentions Ideas
 - When the player imparts a new action to [[Golems]], a UI overlay is displayed on the ground that previews their entire programming
 - The player can save snippets of codes that they created as their own [[Code Blocks]] for later re-use
