@@ -7,7 +7,7 @@ In the latest slice of gameplay the main character is tasked with fixing the art
 
 Previous releases can be downloaded from the [Releases](https://github.com/Hawthorn-Games/ProjectScrapped/releases) page. You can download the [README](https://github.com/Hawthorn-Games/ProjectScrapped/releases/download/0.2.0.2/README.txt) for more details on the game!
 
-After playtesting the game it would be greatly appreciated if you could take the time to fill out our [Feedback Form](https://docs.google.com/forms/d/e/1FAIpQLSc3dsN3d-oWniwnHVhknZcjDYkD37ZlBbRCxe4IlBsUMw3_iw/viewform?usp=sf_link) to help us improve on the game and tell us how your experience with the game was: 
+After playtesting the game it would be greatly appreciated if you could take the time to fill out our [Feedback Form](https://docs.google.com/forms/d/e/1FAIpQLSc3dsN3d-oWniwnHVhknZcjDYkD37ZlBbRCxe4IlBsUMw3_iw/viewform?usp=sf_link) to help us improve on the game and tell us how your experience with the game was.
 
 ## Bug Reporting
 To report any bugs found during your playtest please download the Project Scrapped Bug Report Form and fill out the document with the bug found. Then email it to hawthorngames.dev@gmail.com for it to be logged by our team. Visit the [[Bug Reporting]] page or download the Testing Kit for more details.
