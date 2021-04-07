@@ -6,7 +6,7 @@ The player can approach an object in the world and press the Interaction Key (se
 | Object                    | Implementation                                                                                     | Notes                            |
 | ------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------- |
 | [[Non Player Characters]] | Start [[Dialogue System]]                                                                          |                                  |
-| Dormient Golem            | Unlock new [[Code Blocks]], see [[Gaining Access to a new Code Block]]                                                           |                                  |
+| Dormant Golem             | Unlock new [[Code Blocks]], see [[Gaining Access to a new Code Block]]                             |                                  |
 | [[Challenge Doors]]       | Try to open Door                                                                                   |                                  |
 | Shortcut                  | An object that the player can interact with to create shortcuts by sliding it down elevated places | Can only be interacted with once |
 | Campfire                  | The player can turn the fire on and off                                                            |                                  |
