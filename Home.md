@@ -5,9 +5,10 @@
  - Hawthorne Games being a team of 8 Students and communication happening on a daily basis, most documentation's purpose is to provide a framework from which to start development but is in no way a detailed document from which fully implement a feature
 # General 
 - [[Golden Page]]  
-- [[Control Scheme]]  
 - [[Bug Reporting]]  
 - [[Feedback]]  
+- [[Control Scheme]]  
+- [[Try the game]]
 # Characters
 - [[Inley]]  
 	- [[Player Movement]]    
