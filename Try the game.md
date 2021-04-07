@@ -10,10 +10,10 @@ You can download the [README](https://github.com/Hawthorn-Games/ProjectScrapped/
 
 ## Controls
 Visit the [[Control Scheme]] page for more details
-- Move Character - [WASD]
-- Interact - [F]
-- Access Engine Mode (Logic Editing) - [TAB]
-- Pause Game - [P]
+- Move Character - `[WASD]`
+- Interact - `[F]`
+- Access Engine Mode (Logic Editing) - `[TAB]`
+- Pause Game - `[P]`
 
 ## Bug Reporting
 To report any bugs found during your playtest please download the Project Scrapped Bug Report Form and fill out the document with the bug found. Then email it to hawthorngames.dev@gmail.com for it to be logged by our team. Visit the [[Bug Reporting]] page for more details.
