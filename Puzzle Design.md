@@ -17,6 +17,4 @@ After the puzzle is completed, the player will receive a certain amount of "Effi
 The player can then use the Efficiency Score to open [[Challenge Doors]].
 
 # Reference
-## Opus Magnum
-Open-Ended puzzle design where the player turns inputs and manipulates them into different outputs in the most efficient way possible
-<iframe width="560" height="315" src="https://www.youtube.com/embed/Uj689znjxpg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+[Opus Magnum](https://www.youtube.com/embed/Uj689znjxpg): Open-Ended puzzle design where the player turns inputs and manipulates them into different outputs in the most efficient way possible

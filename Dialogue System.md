@@ -47,9 +47,7 @@ The dialogue box will simply appear above the character's head showing the entir
 - The dialogue line should not be skipped if it is not finished, instead it should just speed up to reach the end sooner. The dialogue should also be skipped by pressing F and there should be no exit button for the dialogue
 # Reference
 ## Full Dialogue System
-### Hades
-<iframe width="560" height="315" src="https://www.youtube.com/embed/-2b7GGWNz54?start=643" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+[Hades](https://www.youtube.com/embed/-2b7GGWNz54?start=643)
 
 ## Tertiary NPCs Dialogue System
-### World To The West
-<iframe width="560" height="315" src="https://www.youtube.com/embed/e1olgt39Jjs?start=3" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+[World To The West](https://www.youtube.com/embed/e1olgt39Jjs?start=3)

@@ -19,5 +19,4 @@ The player can approach an object in the world and press the Interaction Key (se
 - A popup informs the player when an interaction is possible
 ## B Features (Desired)
 # Reference
-## World to the West
-<iframe width="560" height="315" src="https://www.youtube.com/embed/e1olgt39Jjs?start=60" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+[World to the West](https://www.youtube.com/embed/e1olgt39Jjs?start=60)

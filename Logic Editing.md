@@ -10,18 +10,12 @@ When the player selects an [[Editable Objects]] from their inventory in [[Engine
 - This is the foundational mechanic of the game and will drive the rest of development. This needs to "work" before many other processes start
 # Reference
 ## Opening Chips displays their internal logic
-### Dreams
-<iframe width="560" height="315" src="https://www.youtube.com/embed/2PEKbFi-aWo?start=289" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-
-### Glitchspace
-<iframe width="560" height="315" src="https://www.youtube.com/embed/YVHuoW42c_E" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+[Dreams](https://www.youtube.com/embed/2PEKbFi-aWo?start=2899)
+[Glitchspace](https://www.youtube.com/embed/YVHuoW42c_E)
 
 ## [[Code Blocks]] that are arranged to give commands to objects
-### Rabbids Coding
-<iframe width="560" height="315" src="https://www.youtube.com/embed/0SpiiPRYjWo?start=1437" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-
-### Scratch
- <iframe width="560" height="315" src="https://www.youtube.com/embed/1jHvXakt1qw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+[Rabbids Coding](https://www.youtube.com/embed/0SpiiPRYjWo?start=1437)
+[Scratch](https://www.youtube.com/embed/1jHvXakt1qw)
 
 # Extentions Ideas
 - When the player imparts a new action to [[Golems]], a UI overlay is displayed on the ground that previews their entire programming

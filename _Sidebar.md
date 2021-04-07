@@ -1,9 +1,9 @@
 # General 
-- [[Home]]
 - [[Golden Page]]  
-- [[Control Scheme]]  
 - [[Bug Reporting]]  
 - [[Feedback]]  
+- [[Control Scheme]]  
+- [[Try the game]]
 # Characters
 - [[Inley]]  
 	- [[Player Movement]]    
@@ -13,13 +13,15 @@
 # Engine Mode
 - [[Engine Mode]]  
 - [[Logic Editing]]  
-	- [[Code Blocks]]  
-	- [[Editable Objects]]  
+	- [[Code Blocks]] 
 	- [[Gaining Access to a new Code Block]] 
-	- [[Golems]]  
+	- [[Editable Objects]] 
 # Puzzle Design
+- [[Puzzle Research]]
 - [[Puzzle Design]]  
-	 - [[Buttons]]  
+	- [[Golems]]
+		- [[Restoring Golems]]
+	- [[Buttons]]  
 	- [[WheelBarrows]]  
 	- [[Pushable Blocks]]  
 	- [[Geometry Holes]]  
@@ -29,12 +31,13 @@
 	- [[Log Intakes]] 
 # Level Design
 - [[World Design]] 
-	- [[Crossroads]]  
+ 	- [[Crossroads]]  
 	- [[Village]]  
 	- [[Woods]]  
 	- [[Lumbermill]] 
 - [[Area Connections]]
 - [[Challenge Doors]]  
+
 # Tutorial
 - [[Tutorial Research]]
 - [[Tutorial Design]]
