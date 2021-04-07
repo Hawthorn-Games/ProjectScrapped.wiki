@@ -1,7 +1,7 @@
 # Download
 | Version        |                                                                                            |
 | -------------- | ------------------------------------------------------------------------------------------ |
-| Alpha v0.2.0.2 | [Release v0.2.0.2](https://github.com/Hawthorn-Games/ProjectScrapped/releases/tag/0.2.0.2) |
+| Alpha v0.2.0.2 | [Release v0.2.0.2](https://github.com/Hawthorn-Games/ProjectScrapped/releases/download/0.2.0.2/v0.2.0.2.rar) |
 
 In the latest slice of gameplay the main character is tasked by a friendly Witch with fixing the AI of Golems to help the inhabitants of the world and reach the ominous Lumbermill!
 Previous releases can be downloaded from the [Releases](https://github.com/Hawthorn-Games/ProjectScrapped/releases) page.
