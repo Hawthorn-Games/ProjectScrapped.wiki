@@ -16,4 +16,9 @@ Visit the [[Control Scheme]] page for more details
 - Pause Game - `[P]`
 
 ## Bug Reporting
-To report any bugs found during your playtest please download the Project Scrapped Bug Report Form and fill out the document with the bug found. Then email it to hawthorngames.dev@gmail.com for it to be logged by our team. Visit the [[Bug Reporting]] page for more details.
+To report any bugs found during your playtest please download the Project Scrapped Bug Report Form and fill out the document with the bug found. Then email it to hawthorngames.dev@gmail.com for it to be logged by our team. Visit the [[Bug Reporting]] page for more details or download the Testing Kit.
+
+| Documents                                                                                                                            |
+| ------------------------------------------------------------------------------------------------------------------------------------ |
+| [Testing Kit](https://github.com/Hawthorn-Games/ProjectScrapped/releases/download/0.2.0.1/Test.Kit.pdf)                              |
+| [Bug Report Form](https://github.com/Hawthorn-Games/ProjectScrapped/releases/download/0.2.0.1/Project.Scrapped.Bug.Report.Form.docx) |
