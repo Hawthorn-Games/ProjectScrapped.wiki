@@ -1,7 +1,7 @@
 # Download
 | Version        |                                                                                                              |                                                                                                 |
 | -------------- | ------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------- |
-| Alpha v0.2.0.2 | [Release v0.2.0.2](https://github.com/Hawthorn-Games/ProjectScrapped/releases/download/0.2.0.2/v0.2.0.2.rar) | [README](https://github.com/Hawthorn-Games/ProjectScrapped/releases/download/0.2.0.2/README.txt) |
+| Alpha v0.2.0.2 | [Release v0.2.0.2](https://github.com/Hawthorn-Games/ProjectScrapped/releases/download/v0.2.0.3/0.2.0.3.zip) | [README](https://github.com/Hawthorn-Games/ProjectScrapped/releases/download/0.2.0.2/README.txt) |
 
 In the latest slice of gameplay the main character is tasked with fixing the artificial intelligence of Golems by a friendly Witch! Assist Inley in helping the inhabitants of the world by programming!
 
