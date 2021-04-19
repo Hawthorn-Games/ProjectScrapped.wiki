@@ -52,4 +52,20 @@
 - [[Adaptive Hint System]]
 # Other Mechanics
 - [[Developer Messages]]  
-- [[Archery]]  
+- [[Archery]] 
+
+# Technical
+
+- [[Game Manager]]
+- [[Puzzle Manager]]
+- [[Programmable Component]]
+- [[Interactable System]]
+	- [[Base Interactable]]
+		- [[Base Pogrammable]]
+	- [[User Interface]]
+		- [[Edit Mode UI]]
+			- [[Programming Sidebar]]
+			- [[Inventory Sidebar]]
+			- [[Top Sidebar]]
+		- [[Interaction Popup]]
+		- [[Puzzle Progress]]
