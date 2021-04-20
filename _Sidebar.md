@@ -57,10 +57,10 @@
 - [[Interactable System]]
 	- [[Base Interactable]]
 		- [[Base Pogrammable]]
-	- [[User Interface]]
+	- User Interface
 		- [[Edit Mode UI]]
 			- [[Programming Sidebar]]
-			- [[Inventory Sidebar]]
+			- [[Programming Sidebar]]
 			- [[Top Sidebar]]
 		- [[Interaction Popup]]
 		- [[Puzzle Progress]]
