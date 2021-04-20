@@ -1,7 +1,6 @@
 # Download
-As the tutorial is currently in the workings we made two builds, one that includes the tutorial and one that doesn't. If you run into any issue while playing the tutorial, you can skip it by downloading the other version of the build.
 
-| Version        | Tutorial Included                                                                                                                     |                                                                                                  |
+| Version        |                                                                                                                     |                                                                                                  |
 | -------------- | ------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
 | Alpha v0.2.1.0 | [Release v0.2.1.0](https://github.com/Hawthorn-Games/ProjectScrapped/releases/download/0.2.1.0/ProjectScrapped_V0.2.1.0.Tutorial.rar) | [README](https://github.com/Hawthorn-Games/ProjectScrapped/releases/download/0.2.0.2/README.txt) |
 
