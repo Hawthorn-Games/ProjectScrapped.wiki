@@ -9,16 +9,15 @@ Some pages in this wiki will be referring to keys generically, like "Interaction
 | Engine Mode     | TAB                |
 
 # Basic
-|            Key             | Condition                    | Result              |
-|:--------------------------:| ---------------------------- | ------------------- |
-|             W              |                              | Move Up             |
-|             S              |                              | Move Down           |
-|             A              |                              | Move Left           |
-|             D              |                              | Move Right          |
-|             F              | Close to interactable object | Interact            |
-|  Hold Right Mouse Button   | Character has arrow          | Start charging shot |
-| Release Right Mouse Button | Character is aiming          | Shoot Arrow         |
-|            TAB             |                              | Toggle Engine Mode    | 
+| Key | Condition                    | Result             |
+|:---:| ---------------------------- | ------------------ |
+|  W  |                              | Move Up            |
+|  S  |                              | Move Down          |
+|  A  |                              | Move Left          |
+|  D  |                              | Move Right         |
+|  M  |                              | Toggle Map         |
+|  F  | Close to interactable object | Interact           |
+| TAB |                              | Toggle Engine Mode |
 
 # Dialogue
 |    Key     | Condition                                        | Result          |
