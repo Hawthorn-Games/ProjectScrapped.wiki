@@ -1,12 +1,12 @@
 # Download
 
-| Version        |                                                                                                                     |                                                                                                  |
-| -------------- | ------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
-| Alpha v0.3 | [Release v0.3](https://github.com/Hawthorn-Games/ProjectScrapped/releases/download/0.3/ProjectScrappedv0.3.rar) | [README](https://github.com/Hawthorn-Games/ProjectScrapped/releases/download/0.3/README.txt) |
+| Version    |                                                                                                                 |                                                                                              |
+| ---------- | --------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| Alpha v0.4 | [Release v0.4](https://github.com/Hawthorn-Games/ProjectScrapped/releases/download/0.4/ProjectScrappedv0.4.rar) | [README](https://github.com/Hawthorn-Games/ProjectScrapped/releases/download/0.4/README.txt) |
 
 In the latest slice of gameplay the main character is tasked with fixing the artificial intelligence of Golems by a friendly Witch! Assist Inley in helping the inhabitants of the world by programming!
 
-Previous releases can be downloaded from the [Releases](https://github.com/Hawthorn-Games/ProjectScrapped/releases) page. You can download the [README](https://github.com/Hawthorn-Games/ProjectScrapped/releases/download/0.2.0.2/README.txt) for more details on the game!
+Previous releases can be downloaded from the [Releases](https://github.com/Hawthorn-Games/ProjectScrapped/releases) page. You can download the [README](https://github.com/Hawthorn-Games/ProjectScrapped/releases/download/0.4/README.txt) for more details on the game!
 
 After playtesting the game it would be greatly appreciated if you could take the time to fill out our [Feedback Form](https://docs.google.com/forms/d/e/1FAIpQLSc3dsN3d-oWniwnHVhknZcjDYkD37ZlBbRCxe4IlBsUMw3_iw/viewform?usp=sf_link) to help us improve on it and tell us more about your experience.
 
