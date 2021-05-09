@@ -1,8 +1,10 @@
 # Download
 
-| Version    |                                                                                                                 |                                                                                              |
-| ---------- | --------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
-| Prototype v1.0 | [Release v1.0](https://github.com/Hawthorn-Games/ProjectScrapped/releases/download/1.0/ProjectScrappedv1.0.rar) | [README](https://github.com/Hawthorn-Games/ProjectScrapped/releases/download/0.4/README.txt) |
+| Items             | Links                                                                                                           | Notes                                    |
+| ----------------- | --------------------------------------------------------------------------------------------------------------- | ---------------------------------------- |
+| Release           | [Release_v1.0](https://github.com/Hawthorn-Games/ProjectScrapped/releases/download/1.0/ProjectScrappedv1.0.rar) | For Players!                             |
+| Development Build | [Development Build_v0.1](https://github.com/Hawthorn-Games/ProjectScrapped/releases/download/1.0/DevelopmentBuild.rar)                                                                                                              | For testers and developers               |
+| README            | [README](https://github.com/Hawthorn-Games/ProjectScrapped/releases/download/0.4/README.txt)                    | Information on the build and how to play |
 
 In the latest slice of gameplay the main character is tasked with fixing the artificial intelligence of Golems by a friendly Witch! Assist Inley in helping the inhabitants of the world by programming!
 
