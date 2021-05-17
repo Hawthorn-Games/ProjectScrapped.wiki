@@ -13,4 +13,4 @@ __Used instead of "AddToViewport"__
 | text: Hint      | The hint that should appear                                                                  |
 | float: Duration | How long the tooltip should stay expanded before minimizing. Set to 0 for unlimited duration |
 
-> Duration is not implemented yet
+> Duration does not work correctly

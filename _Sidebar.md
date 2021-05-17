@@ -61,6 +61,6 @@
 		- [[Edit Mode UI]]
 			- [[Programming Sidebar]]
 			- [[Programming Sidebar]]
-			- [[Top Sidebar]]
+			- [[Top Bar]]
 		- [[Interaction Popup]]
 		- [[Puzzle Progress]]

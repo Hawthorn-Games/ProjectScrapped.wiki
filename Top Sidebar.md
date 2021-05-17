@@ -1,5 +1,0 @@
-# Important Components
-
-# Variables
-
-# Functions

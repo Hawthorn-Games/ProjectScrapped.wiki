@@ -5,7 +5,7 @@
 | -UserWidgetObj    | currentWidget | Current HUD widget reference |
 | -EHUD             | HUDState      | Current HUD state            |
 | -PuzzleManagerObj | currentPuzzle | Current active puzzle        |
-| -bool             | bIsPaused     | Status of the custom update  | 
+| -bool             | bIsPaused     | Status of the custom update  |
 
 # Functions
 ## ApplyHUDChanges()
