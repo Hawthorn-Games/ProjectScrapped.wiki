@@ -29,3 +29,23 @@ In this page is collected all major feedback given to us from mentors, players a
 - The states are confusing: you should either be in play mode or edit mode
 - Building content is easy, but getting the execution of ideas right is the hard part
 - No one cares about our 3 hour experience, if its crap. Better to have a 15 minute kickass game
+# Various
+-   Even when puzzles are pre-programmed, many players take out the blocks and even add them back in rather than slotting a single code block inbetween lines.
+    -   This could imply that it takes more effort to understand someone elses code to "re-code" it rather than just scrap the code already there and start from scratch.
+    -   OR it could imply that we need to try and get the player into the habit of playtesting the puzzle first and pressing play to see where the code has gone wrong to get them used to re-programming.
+-   Missing blocking volumes in
+    -   Large bridge puzzle (can get stuck behind rock or fall into water and not get back)
+    -   Ruins, at the end gate no blocking volume. Can fall off the map
+    -   you can get blocked behind the tree next to the first puzzle straight after the non-tutorial puzzle
+-   The new cinematic was mentioned to be awkward in the orthographic view (Perphaps too close?)
+-   Persistent bug were people would not be able to place code blocks into the editor window and would have close and open it again for it to work.
+-   Many players steer off from using if statements and first attempt to complete the puzzle mostly with repeats and standard code blocks
+-   Play button highlight is persistently not disappearing for many players for an unknown reason during the tutorial. Does not disappear and is stuck
+-   Many players do not notice dormant golems, even on occasions running completely past them
+-   Some puzzles intimidate most players just by their layout, steering them away from that certain challenge
+-   In Tutorial Zone 2, code block can be picked up without going down the beach
+-   Single move code block in the tutorial is confusing player whenever the objective tells them to ''find the move code block''
+-   Some players seemed to be unsure if the buttons are golem specific at first but later grasped that they are not.
+-   Push/Pull node is not clear - Also the fact that pull also moves golems backwards throws players off.
+-   Some players found the blue golem to be looking similar to the green golem with the post process during the tutorial.
+-   A tester was not sure for a long time whether golems react to the same code or if you have to program each golem individually.
