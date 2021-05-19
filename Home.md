@@ -68,3 +68,19 @@
 			- [[Top Bar]]
 		- [[Interaction Popup]]
 		- [[Hint Tooltips]]
+-NPC's/Dialogue
+-[[MainUI_Dialogue]]
+	- [[NPC_Base]]
+	- [[NPC_Witch]]
+		- [[Witch_Locations]]
+		- [[WitchRelocator]]
+- Tutorial
+	- [[TutorialController]]
+		- [[Movement Tutorial]]
+		- [[Puzzle Zone 1]]
+		- [[Puzzle Zone 2]]
+		- [[Puzzle Zone 3]]
+			-[[Objectives_UI Widget]]
+-VFX
+	-[[Virtual Effects Overview]]
+		-[[Wind Construction]]
