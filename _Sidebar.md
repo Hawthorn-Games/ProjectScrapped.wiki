@@ -1,4 +1,5 @@
 # General 
+- [[Home]]
 - [[Golden Page]]  
 - [[Bug Reporting]]  
 - [[Feedback]]  
