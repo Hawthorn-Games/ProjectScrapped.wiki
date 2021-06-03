@@ -2,7 +2,6 @@
 - [[Home]]
 - [[Golden Page]]  
 - [[Bug Reporting]]  
-- [[Feedback]]  
 - [[Control Scheme]]  
 - [[Try the game]]
 # Characters
