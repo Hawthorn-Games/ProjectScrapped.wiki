@@ -47,7 +47,7 @@
 - [[Adaptive Hint System]]
 # Other Mechanics
 - [[Developer Messages]]  
-- [[Archery]]  
+- [[Archery]] 
 
 # Technical
 
@@ -55,15 +55,14 @@
 - [[Puzzle Manager]]
 - [[Programmable Component]]
 - [[Interactable System]]
-	- [[Base Interactable]]
-		- [[Base Pogrammable]]
+- [[Base Interactable]]
 	- User Interface
 		- [[Edit Mode UI]]
-			- [[Programming Sidebar]]
+			- [[Inventory Sidebar]]
 			- [[Programming Sidebar]]
 			- [[Top Bar]]
 		- [[Interaction Popup]]
-		- [[Puzzle Progress]]
+		- [[Hint Tooltips]]
 -NPC's/Dialogue
 -[[MainUI_Dialogue]]
 	- [[NPC_Base]]

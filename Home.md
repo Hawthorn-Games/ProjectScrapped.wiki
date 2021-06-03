@@ -1,86 +1,13 @@
- Welcome! You are reading the Design Wiki of Project Scrapped, developed by Hawthorne Games!
- 
- You should know this wiki has been written before and during the production of our first prototype, meaning that:
- - Some features might be different in the Prototype from how they are described in the Wiki pages
- - Hawthorne Games being a team of 8 Students and communication happening on a daily basis, most documentation's purpose is to provide a framework from which to start development but is in no way a detailed document from which fully implement a feature
-# General 
-- [[Golden Page]]  
-- [[Bug Reporting]]  
-- [[Feedback]]  
-- [[Control Scheme]]  
-- [[Try the game]]
-# Characters
-- [[Inley]]  
-	- [[Player Movement]]    
-	- [[Player Interaction]]  
-- [[Non Player Characters]]  
-	- [[Dialogue System]]  
-# Engine Mode
-- [[Engine Mode]]  
-- [[Logic Editing]]  
-	- [[Code Blocks]] 
-	- [[Gaining Access to a new Code Block]] 
-	- [[Editable Objects]] 
-# Puzzle Design
-- [[Puzzle Research]]
-- [[Puzzle Design]]  
-	- [[Golems]]
-		- [[Restoring Golems]]
-	- [[Buttons]]  
-	- [[WheelBarrows]]  
-	- [[Pushable Blocks]]  
-	- [[Geometry Holes]]  
-	- [[Tree Stumps]]  
-	- [[Logs]] 
-	- [[Log Transporters]] 
-	- [[Log Intakes]] 
-# Level Design
-- [[World Design]] 
- 	- [[Crossroads]]  
-	- [[Village]]  
-	- [[Woods]]  
-	- [[Lumbermill]] 
-- [[Area Connections]]
-- [[Challenge Doors]]  
+ Welcome! You are reading the Design Wiki of Project Scrapped, developed by Hawthorne Games. Navigate contents using the sidebar on the right!
 
-# Tutorial
-- [[Tutorial Research]]
-- [[Tutorial Design]]
-	- [[Tutorial Puzzle 1]]
-	- [[Tutorial Puzzle 2]]
-	- [[Tutorial Puzzle 3]]
-- [[Adaptive Hint System]]
-# Other Mechanics
-- [[Developer Messages]]  
-- [[Archery]] 
+ ![Promo art 2](https://user-images.githubusercontent.com/60530605/120705394-ac104380-c4af-11eb-98e8-7cba8a30cf5c.jpg)
 
-# Technical
+ # Downloads
 
-- [[Game Manager]]
-- [[Puzzle Manager]]
-- [[Programmable Component]]
-- [[Interactable System]]
-- [[Base Interactable]]
-	- User Interface
-		- [[Edit Mode UI]]
-			- [[Inventory Sidebar]]
-			- [[Programming Sidebar]]
-			- [[Top Bar]]
-		- [[Interaction Popup]]
-		- [[Hint Tooltips]]
--NPC's/Dialogue
--[[MainUI_Dialogue]]
-	- [[NPC_Base]]
-	- [[NPC_Witch]]
-		- [[Witch_Locations]]
-		- [[WitchRelocator]]
-- Tutorial
-	- [[TutorialController]]
-		- [[Movement Tutorial]]
-		- [[Puzzle Zone 1]]
-		- [[Puzzle Zone 2]]
-		- [[Puzzle Zone 3]]
-			-[[Objectives_UI Widget]]
--VFX
-	-[[Virtual Effects Overview]]
-		-[[Wind Construction]]
+| Items             | Links                                                                                                           | Notes                                    |
+| ----------------- | --------------------------------------------------------------------------------------------------------------- | ---------------------------------------- |
+| Release           | [Release_v1.0](https://github.com/Hawthorn-Games/ProjectScrapped/releases/download/1.0/ProjectScrappedv1.0.rar) | For Players!                             |
+| Development Build | [Development Build_v0.1](https://github.com/Hawthorn-Games/ProjectScrapped/releases/download/1.0/DevelopmentBuild.rar)                                                                                                              | For testers and developers               |
+| README            | [README](https://github.com/Hawthorn-Games/ProjectScrapped/releases/download/0.4/README.txt)                    | Information on the build and how to play |
+
+Find more details in the "[[Try the game]]" page!
