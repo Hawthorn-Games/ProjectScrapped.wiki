@@ -1,6 +1,6 @@
 # General 
 - [[Home]]
-- [[Golden Page]]  
+- [[Game Overview]]  
 - [[Bug Reporting]]  
 - [[Control Scheme]]  
 - [[Try the game]]
