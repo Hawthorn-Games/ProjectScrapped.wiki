@@ -13,4 +13,5 @@ Play as a curious adventurer embarking on their most eye-opening journey as they
 ![image](https://user-images.githubusercontent.com/60530605/110259059-a03edf00-7f9d-11eb-9bf6-0d859e211071.png)
 
 # Notes
-Watch the [Pitch Video](https://www.youtube.com/embed/rUh5E54KqAg)
+Watch the game's trailer: https://youtu.be/xnkuksCUB7I
+Watch the gameplay overview: https://youtu.be/H-z-n31MBlQ?list=TLPQMDMwNjIwMjE1nCnkRRTQQQ
