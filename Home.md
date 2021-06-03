@@ -1,5 +1,8 @@
  Welcome! You are reading the Design Wiki of Project Scrapped, developed by Hawthorne Games. Navigate contents using the sidebar on the right!
 
+Watch the game's trailer: https://youtu.be/xnkuksCUB7I
+Watch the gameplay overview: https://youtu.be/H-z-n31MBlQ?list=TLPQMDMwNjIwMjE1nCnkRRTQQQ
+
  ![Promo art 2](https://user-images.githubusercontent.com/60530605/120705394-ac104380-c4af-11eb-98e8-7cba8a30cf5c.jpg)
 
  # Downloads
