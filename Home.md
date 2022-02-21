@@ -10,7 +10,7 @@
 | Items             | Links                                                                                                           | Notes                                    |
 | ----------------- | --------------------------------------------------------------------------------------------------------------- | ---------------------------------------- |
 | Release           | [Release_v1.0](https://github.com/Hawthorn-Games/ProjectScrapped/releases/download/1.0/ProjectScrappedv1.0.zip) | For Players!                             |
-| Development Build | [Development Build_v0.1](https://github.com/Hawthorn-Games/ProjectScrapped/releases/download/1.0/DevelopmentBuild.zip)                                                                                                              | For testers and developers               |
+| Development Build | [Development Build_v0.1](https://github.com/Hawthorn-Games/ProjectScrapped/releases/download/1.0/DevelopmentBuild.rar)                                                                                                              | For testers and developers               |
 | README            | [README](https://github.com/Hawthorn-Games/ProjectScrapped/releases/download/0.4/README.txt)                    | Information on the build and how to play |
 
 Find more details in the "[[Try the game]]" page!
